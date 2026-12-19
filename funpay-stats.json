@@ -1,6 +1,6 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 16:58 UTC",
+  "updatedAt": "2026-12-19 17:00 UTC",
   "rating": "5.0",
   "exportSource": "file:orders_seller_latest.jsonl",
   "ordersCount": 1332,
@@ -17957,6 +17957,22 @@
       "stars": 5,
       "date": "",
       "text": "Все быстро"
+    },
+    {
+      "id": "Покупатель|||294",
+      "author": "Покупатель",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "",
+      "text": ""
+    },
+    {
+      "id": "Покупатель|||295",
+      "author": "Покупатель",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "",
+      "text": ""
     }
   ]
 }
