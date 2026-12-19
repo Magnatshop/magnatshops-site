@@ -2,53 +2,37 @@ name: Sync FunPay Stats
 
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "0 6 * * *"
   workflow_dispatch:
+    inputs:
+      local_only:
+        description: "Пересчитать только из сохранённого файла exports/"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
 
-concurrency:
-  group: sync-funpay-stats
-  cancel-in-progress: false
-
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          ref: main
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Run sync script
+          python-version: "3.12"
+      - name: Run sync_funpay.py
         env:
           FUNPAY_PROFILE_ID: "8106160"
           FUNPAY_GOLDEN_KEY: ${{ secrets.FUNPAY_GOLDEN_KEY }}
           FUNPAY_OUT_PATH: "funpay-stats.json"
-          FUNPAY_MAX_BATCHES: "500"
-          FUNPAY_REQUEST_DELAY: "2.5"
-          FUNPAY_ONLY_CLOSED_ORDERS: "1"
+          FUNPAY_EXPORTS_DIR: "exports"
+          FUNPAY_ONLY_LOCAL_EXPORT: ${{ inputs.local_only }}
         run: python sync_funpay.py
-
       - name: Commit updated stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add funpay-stats.json
-          if git diff --staged --quiet; then
-            echo "No changes"
-            exit 0
-          fi
-          git commit -m "chore: sync funpay stats"
-          for attempt in 1 2 3; do
-            git pull --rebase origin main && git push origin main && exit 0
-            sleep 5
-          done
-          exit 1
+          git add funpay-stats.json exports/
+          git diff --staged --quiet || git commit -m "chore: sync funpay stats"
+          git push
