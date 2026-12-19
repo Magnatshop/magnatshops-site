@@ -56,7 +56,7 @@ def make_hash(prefix: str, *parts: str) -> str:
 
 def extract_balanced_divs(chunk_html: str, class_substr: str) -> list[str]:
     blocks: list[str] = []
-    pattern = re.compile(rf'<div\b[^>]*class="[^"]*{re.escape(class_substr)}[^"]*"[^>]*>', re.I)
+    pattern = re.compile(rf'<div\b(?=[^>]*\bclass=["\'][^"\']*{re.escape(class_substr)}[^"\']*["\'])[^>]*>', re.I)
     tag_re = re.compile(r"</?div\b[^>]*>", re.I)
 
     pos = 0
@@ -105,101 +105,113 @@ def extract_profile_counters(page_html: str) -> tuple[str, int | None]:
     return rating, declared_reviews
 
 
+def _attr(block: str, name: str) -> str:
+    m = re.search(rf'\b{re.escape(name)}=["\']([^"\']*)', block, re.I)
+    return html_lib.unescape(m.group(1)).strip() if m else ""
+
+
+def _class_content(block: str, class_name: str) -> str:
+    m = re.search(
+        rf'<(?:div|span)[^>]*class=["\'][^"\']*\b{re.escape(class_name)}\b[^"\']*["\'][^>]*>(.*?)</(?:div|span)>',
+        block, re.I | re.S
+    )
+    return clean_text(m.group(1)) if m else ""
+
+
 def parse_reviews(page_html: str) -> list[dict]:
-    blocks = extract_balanced_divs(page_html, "review-item")
+    blocks = extract_balanced_divs(page_html, "review-container")
     if not blocks:
-        blocks = re.findall(
-            r'<div[^>]*class="[^"]*review-item[^"]*"[^>]*>(.*?)(?=<div[^>]*class="[^"]*review-item[^"]*"|$)',
-            page_html,
-            flags=re.S,
-        )
-
-    result: list[dict] = []
+        blocks = extract_balanced_divs(page_html, "review-item")
+    result = []
     for block in blocks:
-        text_m = re.search(r'class="[^"]*review-item-text[^"]*"[^>]*>(.*)', block, flags=re.S)
-        text = clean_text(text_m.group(1)) if text_m else ""
-
-        author_m = re.search(r'class="[^"]*media-user-name[^"]*"[^>]*>(.*?)</', block, flags=re.S)
-        author = clean_text(author_m.group(1)) if author_m else "Покупатель FunPay"
-
-        item_m = re.search(r'class="[^"]*review-item-detail[^"]*"[^>]*>(.*?)</', block, flags=re.S)
-        item = clean_text(item_m.group(1)) if item_m else "Заказ FunPay"
-
-        date_m = re.search(r'class="[^"]*review-item-date[^"]*"[^>]*>(.*?)</', block, flags=re.S)
-        date = clean_text(date_m.group(1)) if date_m else "недавно"
-
-        if not text and not item:
-            continue
-
-        stars = 5
-        stars_m = re.search(r"rating(\d)", block)
-        if stars_m:
-            stars = max(1, min(5, int(stars_m.group(1))))
-
-        rid_m = re.search(r'(?:data-id|data-review-id)="(\d+)"|id="review-(\d+)"', block)
-        rid = (rid_m.group(1) or rid_m.group(2)) if rid_m else make_hash("rev", author, date, item, text)
-
-        result.append({
-            "id": str(rid),
-            "author": author,
-            "item": item[:180],
-            "stars": stars,
-            "date": date,
-            "text": (text or item)[:600],
-        })
+        order_id = _attr(block, "data-order")
+        if not order_id:
+            m = re.search(r'#?(\d+)', _class_content(block, "review-item-order"))
+            order_id = m.group(1) if m else ""
+        text = _class_content(block, "review-item-text")
+        author = _class_content(block, "media-user-name") or "Покупатель FunPay"
+        item = _class_content(block, "review-item-detail") or "Заказ FunPay"
+        date = _class_content(block, "review-item-date") or "недавно"
+        rating_m = re.search(r'\brating([1-5])\b', block, re.I)
+        stars = int(rating_m.group(1)) if rating_m else None
+        reply = _class_content(block, "review-compiled-reply")
+        rid = order_id or _attr(block, "data-review-id") or _attr(block, "data-id")
+        if not rid:
+            rid = make_hash("rev", author, date, item, text, reply)
+        if text or reply or order_id or stars:
+            result.append({
+                "id": str(rid), "orderId": str(order_id) if order_id else None,
+                "author": author, "item": item[:180], "stars": stars,
+                "date": date, "text": (text or reply or item)[:600],
+                "reply": reply[:600],
+            })
     return result
 
 
-def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, int | None]:
-    base_url = f"https://funpay.com/users/{profile_id}/"
-    page_html = http_request(base_url, golden_key)
+def extract_reviews_cursor(page_html: str) -> tuple[str, str, str]:
+    def hidden(name: str) -> str:
+        m = re.search(
+            rf'<input\b(?=[^>]*\bname=["\']{re.escape(name)}["\'])(?=[^>]*\bvalue=["\']([^"\']*)["\'])[^>]*>',
+            page_html, re.I
+        )
+        return html_lib.unescape(m.group(1)).strip() if m else ""
+    return hidden("user_id"), hidden("filter"), hidden("continue")
+
+
+def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, int | None, bool]:
+    profile_url = f"https://funpay.com/users/{profile_id}/"
+    page_html = http_request(profile_url, golden_key)
     rating, declared_reviews = extract_profile_counters(page_html)
+    reviews_by_id = {r["id"]: r for r in parse_reviews(page_html)}
+    user_id, filter_value, cursor = extract_reviews_cursor(page_html)
+    user_id = user_id or profile_id
+    seen: set[str] = set()
+    partial = False
+    batch = 1
 
-    reviews_by_id: dict[str, dict] = {r["id"]: r for r in parse_reviews(page_html)}
-    print(f"REVIEWS_DEBUG: page 1 parsed={len(reviews_by_id)}, declared={declared_reviews}, rating={rating}")
-
-    empty_streak = 0
-    for page in range(2, MAX_BATCHES + 1):
-        if declared_reviews and len(reviews_by_id) >= declared_reviews:
+    while cursor:
+        if batch >= MAX_BATCHES or cursor in seen:
+            partial = True
+            print("REVIEWS_DEBUG: pagination stopped (batch limit/repeated cursor)")
             break
+        seen.add(cursor)
         time.sleep(REQUEST_DELAY)
-        page_reviews: list[dict] = []
-        for url in (
-            f"{base_url}?page={page}",
-            f"https://funpay.com/users/reviews?user_id={profile_id}&page={page}",
-        ):
-            try:
-                raw = http_request(url, golden_key)
-                if raw.lstrip().startswith("{"):
-                    data = json.loads(raw)
-                    chunk = str(data.get("html") or data.get("reviews") or "")
-                    page_reviews = parse_reviews(chunk)
-                else:
-                    page_reviews = parse_reviews(raw)
-                if page_reviews:
-                    break
-            except Exception:
-                continue
-
-        if not page_reviews:
-            empty_streak += 1
-            if empty_streak >= 2:
+        form = {"user_id": user_id, "continue": cursor}
+        if filter_value:
+            form["filter"] = filter_value
+        try:
+            raw = http_request(
+                "https://funpay.com/users/reviews", golden_key, method="POST",
+                data=urlencode(form).encode("utf-8"),
+                extra_headers={
+                    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                    "X-Requested-With": "XMLHttpRequest", "Referer": profile_url,
+                },
+            )
+            chunk, next_cursor = raw, ""
+            if raw.lstrip().startswith("{"):
+                data = json.loads(raw)
+                chunk = str(data.get("html") or data.get("content") or "")
+                next_cursor = str(data.get("continue") or "").strip()
+            page_reviews = parse_reviews(chunk)
+            for review in page_reviews:
+                reviews_by_id[review["id"]] = review
+            if not next_cursor:
+                _, _, next_cursor = extract_reviews_cursor(chunk)
+            print(f"REVIEWS_DEBUG: batch={batch + 1}, parsed={len(page_reviews)}, total={len(reviews_by_id)}")
+            if not next_cursor:
                 break
-            continue
+            cursor = next_cursor
+            batch += 1
+        except Exception as exc:
+            partial = True
+            print(f"REVIEWS_DEBUG: batch error: {exc}")
+            break
 
-        before = len(reviews_by_id)
-        for r in page_reviews:
-            reviews_by_id[r["id"]] = r
-        added = len(reviews_by_id) - before
-        print(f"REVIEWS_DEBUG: page {page} added={added}, total={len(reviews_by_id)}")
-        if added == 0:
-            empty_streak += 1
-            if empty_streak >= 2:
-                break
-        else:
-            empty_streak = 0
-
-    return list(reviews_by_id.values()), rating, declared_reviews
+    if declared_reviews and len(reviews_by_id) < declared_reviews:
+        partial = True
+    print(f"REVIEWS_DEBUG: collected={len(reviews_by_id)}, declared={declared_reviews}, partial={partial}")
+    return list(reviews_by_id.values()), rating, declared_reviews, partial
 
 
 def is_closed_status(status: str) -> bool:
@@ -456,8 +468,10 @@ def main() -> None:
     old_reviews = existing.get("reviews", []) if isinstance(existing.get("reviews"), list) else []
     old_orders = existing.get("orders", []) if isinstance(existing.get("orders"), list) else []
 
-    new_reviews, rating, declared_reviews = fetch_reviews(PROFILE_ID, GOLDEN_KEY)
-    reviews = merge_items(old_reviews, new_reviews, ("author", "date", "text")) or old_reviews
+    new_reviews, rating, declared_reviews, reviews_partial = fetch_reviews(PROFILE_ID, GOLDEN_KEY)
+    reviews = merge_items(old_reviews, new_reviews, ("author", "date", "text")) if reviews_partial else new_reviews
+    if reviews_partial and not reviews:
+        reviews = old_reviews
 
     new_orders, orders_partial = fetch_all_orders(GOLDEN_KEY)
     orders = merge_items(old_orders, new_orders, ("title", "status", "price")) or old_orders
@@ -473,16 +487,14 @@ def main() -> None:
         existing.get("soldByItem", []),
     )
 
-    reviews_count = max(
-        len(reviews),
-        declared_reviews or 0,
-        int(existing.get("reviewsCount") or 0),
+    reviews_count = len(reviews) if not reviews_partial else max(
+        len(reviews), declared_reviews or 0, int(existing.get("reviewsCount") or 0)
     )
 
     # Only publish a new total when the entire order history was fetched.
     # Otherwise keep the previous verified total and mark the result partial.
     prev_orders_count = int(existing.get("ordersCount") or 0)
-    orders_count = prev_orders_count if orders_partial else len(fresh_scoped_orders)
+    orders_count = None if orders_partial else len(fresh_scoped_orders)
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -493,6 +505,7 @@ def main() -> None:
         "ordersPartial": bool(orders_partial),
         "reviewsCount": reviews_count,
         "declaredReviewsCount": declared_reviews,
+        "reviewsPartial": bool(reviews_partial),
         "rating": rating or existing.get("rating", "5.0"),
         "soldByItem": sold_by_item,
         "salesSummary": sales_summary or existing.get("salesSummary", {}),
@@ -504,7 +517,7 @@ def main() -> None:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
     print(
-        f"Updated {OUT_PATH}: reviews={len(reviews)} (count={reviews_count}), "
+        f"Updated {OUT_PATH}: reviews={len(reviews)} (count={reviews_count}, partial={reviews_partial}), "
         f"closed_orders={len(closed_orders)}, orders_collected={len(orders)}, "
         f"orders_count={orders_count}, partial={orders_partial}"
     )
