@@ -320,7 +320,7 @@ def parse_reviews_chunk(chunk_html: str, chunk_tag: str = "") -> list[dict]:
 
         raw_author = invisible_re.sub("", clean(author_m.group(1))) if author_m else ""
         if not raw_author or re.fullmatch(r"[?\ufffd\s]+", raw_author):
-        author = "??????????"
+            author = "??????????"
         else:
             author = raw_author
 
