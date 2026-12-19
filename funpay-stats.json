@@ -1,13 +1,13 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 21:20 UTC",
+  "updatedAt": "2026-12-19 21:31 UTC",
   "rating": "5.0",
   "exportSource": "file:orders_seller_latest.jsonl",
   "ordersCount": 2668,
   "closedOrdersCount": 2668,
   "refundsCount": 590,
   "ordersCollected": 3260,
-  "reviewsCount": 567,
+  "reviewsCount": 638,
   "ordersPartial": false,
   "reviewsPartial": false,
   "soldByItem": [
@@ -29372,7 +29372,7 @@
   "reviews": [
     {
       "id": "16a0361e1be8c82c",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "В этом месяце",
@@ -29381,7 +29381,7 @@
     },
     {
       "id": "d67ed27f0c4b6c34",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29390,7 +29390,7 @@
     },
     {
       "id": "9dd50e40ec9cf4df",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 40 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29399,7 +29399,7 @@
     },
     {
       "id": "dc9ea5d69354e11c",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 40 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29408,7 +29408,7 @@
     },
     {
       "id": "8b1583b5732eb45f",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 40 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29417,7 +29417,7 @@
     },
     {
       "id": "854e6efcd1dd7a3e",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Discord, 100 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29426,7 +29426,7 @@
     },
     {
       "id": "8fe39fedb0f51c6f",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Discord, 100 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29435,7 +29435,7 @@
     },
     {
       "id": "da00d8c6d9ea52d1",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Discord, 100 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29444,7 +29444,7 @@
     },
     {
       "id": "3cb662b224685ccb",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Discord, 100 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29453,7 +29453,7 @@
     },
     {
       "id": "11b8b0c84d057c05",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29462,7 +29462,7 @@
     },
     {
       "id": "043af84e9b1baf39",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29471,7 +29471,7 @@
     },
     {
       "id": "36dcaf2c79114330",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29480,7 +29480,7 @@
     },
     {
       "id": "874d38ef3e7d960e",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29489,7 +29489,7 @@
     },
     {
       "id": "e390a35e3d4a9e6b",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29498,7 +29498,7 @@
     },
     {
       "id": "0c65bc530ea11026",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 30 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29507,7 +29507,7 @@
     },
     {
       "id": "0fbbce94eacbd45e",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 30 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29516,7 +29516,7 @@
     },
     {
       "id": "a01aad778fa2ad77",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 30 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29525,7 +29525,7 @@
     },
     {
       "id": "ee85453788cfb834",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29534,7 +29534,7 @@
     },
     {
       "id": "2d97c9e50654e0e8",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29543,7 +29543,7 @@
     },
     {
       "id": "6ddf6d6cb6bd9002",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "7 месяцев назад",
@@ -29552,7 +29552,7 @@
     },
     {
       "id": "b886bee014cc6062",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29561,7 +29561,7 @@
     },
     {
       "id": "1026d7ed42856845",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 100 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29570,7 +29570,7 @@
     },
     {
       "id": "364b04ad2a5a0174",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 100 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29579,7 +29579,7 @@
     },
     {
       "id": "ecf8a3ccd3a7f861",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 100 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29588,7 +29588,7 @@
     },
     {
       "id": "b248ce8f8d4be785",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 800 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29597,7 +29597,7 @@
     },
     {
       "id": "50d6a668f515a262",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 800 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29606,7 +29606,7 @@
     },
     {
       "id": "8933cb7dff4e2685",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 800 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29615,7 +29615,7 @@
     },
     {
       "id": "ac38989da622c88f",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29624,7 +29624,7 @@
     },
     {
       "id": "1d484824aec3c671",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29633,7 +29633,7 @@
     },
     {
       "id": "53d737dcdeb94305",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29642,7 +29642,7 @@
     },
     {
       "id": "25881561f35d11e6",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29651,7 +29651,7 @@
     },
     {
       "id": "9182ec01a713ade5",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29660,7 +29660,7 @@
     },
     {
       "id": "e06088f998aeb966",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29669,7 +29669,7 @@
     },
     {
       "id": "6973631350c1e46a",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29678,7 +29678,7 @@
     },
     {
       "id": "d1562f41ffce5f48",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29687,7 +29687,7 @@
     },
     {
       "id": "768e62a251ddcdce",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29696,7 +29696,7 @@
     },
     {
       "id": "d12f38fc40ebfe59",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29705,7 +29705,7 @@
     },
     {
       "id": "1f22c3abd5c91d54",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29714,7 +29714,7 @@
     },
     {
       "id": "7d21dcdb970451bf",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29723,7 +29723,7 @@
     },
     {
       "id": "fc74ba7bf72d811a",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29732,7 +29732,7 @@
     },
     {
       "id": "ca5e19a1950086ce",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29741,7 +29741,7 @@
     },
     {
       "id": "524370310e705062",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29750,7 +29750,7 @@
     },
     {
       "id": "c13d050266c96c5f",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29759,7 +29759,7 @@
     },
     {
       "id": "6a05b7d07d9e1bc8",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29768,7 +29768,7 @@
     },
     {
       "id": "e88f7a4b2797ae71",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29777,7 +29777,7 @@
     },
     {
       "id": "a300ec0f0f8b1f4f",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29786,7 +29786,7 @@
     },
     {
       "id": "3895efe7ce4a654e",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29795,7 +29795,7 @@
     },
     {
       "id": "f0044443ff1a4b71",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29804,7 +29804,7 @@
     },
     {
       "id": "80c06cebc6b41035",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29813,7 +29813,7 @@
     },
     {
       "id": "7d95fd2beb14fdc0",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29822,7 +29822,7 @@
     },
     {
       "id": "bc2bf96321e704aa",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29831,7 +29831,7 @@
     },
     {
       "id": "a9bdb14f22812958",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 500 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29840,7 +29840,7 @@
     },
     {
       "id": "4bb4c9e3ecea921f",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 500 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29849,7 +29849,7 @@
     },
     {
       "id": "1e9163e9f0d52aa9",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 500 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29858,7 +29858,7 @@
     },
     {
       "id": "c5d877131bdac445",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29867,7 +29867,7 @@
     },
     {
       "id": "cc96c950351c3992",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29876,7 +29876,7 @@
     },
     {
       "id": "5da9a07f3a703318",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29885,7 +29885,7 @@
     },
     {
       "id": "4f8abb0617f9a8fe",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29894,7 +29894,7 @@
     },
     {
       "id": "cc17bd555162c046",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29903,7 +29903,7 @@
     },
     {
       "id": "325c0ae629015e41",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29912,7 +29912,7 @@
     },
     {
       "id": "c4f554d9a51e62f8",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29921,7 +29921,7 @@
     },
     {
       "id": "fda802461a0ff8be",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29930,7 +29930,7 @@
     },
     {
       "id": "011a5e8f74c8d307",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29939,7 +29939,7 @@
     },
     {
       "id": "f20e45a4e324110b",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "Год назад",
@@ -29948,8 +29948,8 @@
     },
     {
       "id": "51e60ed97883070c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -29957,8 +29957,8 @@
     },
     {
       "id": "a27d63b24c164f94",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "В этом месяце",
       "text": "",
@@ -29966,7 +29966,7 @@
     },
     {
       "id": "3eb3b3cc9323fd14",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "",
@@ -29975,8 +29975,8 @@
     },
     {
       "id": "78aaba0ac32f4bea",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Четко спасибо ❤️",
@@ -29984,8 +29984,8 @@
     },
     {
       "id": "20f451bc76ea4fcd",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -29993,8 +29993,8 @@
     },
     {
       "id": "61c276e50aca4b9c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -30002,7 +30002,7 @@
     },
     {
       "id": "4a8fd0ec919de879",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 40 ₽",
       "stars": 5,
       "date": "",
@@ -30011,8 +30011,8 @@
     },
     {
       "id": "c107e52d21d382b5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Продрвец топ пользуюсь 3 раз ваще имба",
@@ -30020,7 +30020,7 @@
     },
     {
       "id": "0fe9913e44b6877e",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Discord, 100 ₽",
       "stars": 5,
       "date": "",
@@ -30029,8 +30029,8 @@
     },
     {
       "id": "3f89a7c4e51f6e0b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "топ",
@@ -30038,8 +30038,8 @@
     },
     {
       "id": "a1e7f37dd7785657",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30047,8 +30047,8 @@
     },
     {
       "id": "fc4a013bfb21cc6b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Топ",
@@ -30056,8 +30056,8 @@
     },
     {
       "id": "f0550a360aee08b2",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30065,8 +30065,8 @@
     },
     {
       "id": "a9fb212f3fea12e8",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "W",
@@ -30074,8 +30074,8 @@
     },
     {
       "id": "9b1cdc212252d30d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30083,8 +30083,8 @@
     },
     {
       "id": "37a72eb5b77baf05",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Спасибо все прошло отлично",
@@ -30092,8 +30092,8 @@
     },
     {
       "id": "37b692530bf3940f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30101,7 +30101,7 @@
     },
     {
       "id": "8853c059c6f6f077",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 30 ₽",
       "stars": 5,
       "date": "",
@@ -30110,8 +30110,8 @@
     },
     {
       "id": "57e3118f64955962",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Топ и продавец топ",
@@ -30119,8 +30119,8 @@
     },
     {
       "id": "b1f9331f212d6b98",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30128,8 +30128,8 @@
     },
     {
       "id": "53e1634b85ab88f6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Лучший,даже бонус дал",
@@ -30137,8 +30137,8 @@
     },
     {
       "id": "25f645e865ff474e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30146,8 +30146,8 @@
     },
     {
       "id": "85db46f6d58b059c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -30155,7 +30155,7 @@
     },
     {
       "id": "47fc66494e48d0ec",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 100 ₽",
       "stars": 5,
       "date": "",
@@ -30164,8 +30164,8 @@
     },
     {
       "id": "e0032ffb1b230877",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Пасибо",
@@ -30173,8 +30173,8 @@
     },
     {
       "id": "54d2b9be97f6f67d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30182,7 +30182,7 @@
     },
     {
       "id": "6e83f50ea47b44ea",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 800 ₽",
       "stars": 5,
       "date": "",
@@ -30191,8 +30191,8 @@
     },
     {
       "id": "1399ead7ce70d0ea",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Все класс",
@@ -30200,8 +30200,8 @@
     },
     {
       "id": "f9e45670c495abf9",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30209,7 +30209,7 @@
     },
     {
       "id": "0d40379040044245",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "",
@@ -30218,8 +30218,8 @@
     },
     {
       "id": "d2b76725d9743f11",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "СПС топ",
@@ -30227,8 +30227,8 @@
     },
     {
       "id": "f92f34a0d3a154f7",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30236,7 +30236,7 @@
     },
     {
       "id": "e8095e87e8483f5c",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "",
@@ -30245,8 +30245,8 @@
     },
     {
       "id": "ccc89c7a43d29f98",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "быстро",
@@ -30254,8 +30254,8 @@
     },
     {
       "id": "40ddfc98bbc9565f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30263,8 +30263,8 @@
     },
     {
       "id": "d0bee0956b7917c7",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "+",
@@ -30272,8 +30272,8 @@
     },
     {
       "id": "04f4cb855563b499",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30281,7 +30281,7 @@
     },
     {
       "id": "9fcc54d07694cff0",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "",
@@ -30290,8 +30290,8 @@
     },
     {
       "id": "c51b2904953d996e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "💗",
@@ -30299,8 +30299,8 @@
     },
     {
       "id": "c2b465218a88275a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30308,8 +30308,8 @@
     },
     {
       "id": "4b8b078ea7518355",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "kaif",
@@ -30317,8 +30317,8 @@
     },
     {
       "id": "8746efb3a1c23fe1",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30326,8 +30326,8 @@
     },
     {
       "id": "752cfac6dc6483dd",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Имба",
@@ -30335,8 +30335,8 @@
     },
     {
       "id": "de80d36c228f5685",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30344,8 +30344,8 @@
     },
     {
       "id": "18271f8e63ec5863",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Все быстро, авто выдача на высоте",
@@ -30353,8 +30353,8 @@
     },
     {
       "id": "02b0f28da58796c4",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30362,8 +30362,8 @@
     },
     {
       "id": "50e47c570610c883",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30371,7 +30371,7 @@
     },
     {
       "id": "6cbf233d58d11c03",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 500 ₽",
       "stars": 5,
       "date": "",
@@ -30380,8 +30380,8 @@
     },
     {
       "id": "b72ed858b0c6a288",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Легенда",
@@ -30389,8 +30389,8 @@
     },
     {
       "id": "3ce8de231e41e250",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30398,8 +30398,8 @@
     },
     {
       "id": "6feff4350e6fa447",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30407,8 +30407,8 @@
     },
     {
       "id": "3f0c746106936e59",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30416,8 +30416,8 @@
     },
     {
       "id": "76ac387a8d0bbb0f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Ай лев",
@@ -30425,8 +30425,8 @@
     },
     {
       "id": "0f04b6fc55a8b6ea",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30434,8 +30434,8 @@
     },
     {
       "id": "bf39a559fcbc2db2",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30443,8 +30443,8 @@
     },
     {
       "id": "5caf75ab1b565464",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд",
@@ -30453,7 +30453,7 @@
     {
       "id": "2d846eb69732f0d4",
       "author": "Magnat12",
-      "item": "????? FunPay",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30461,8 +30461,8 @@
     },
     {
       "id": "5abd08f0320051f2",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30470,8 +30470,8 @@
     },
     {
       "id": "47981ae36cb59ce6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30479,8 +30479,8 @@
     },
     {
       "id": "9a926f491c42ad0a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30488,8 +30488,8 @@
     },
     {
       "id": "24df4da2a4d70378",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30497,8 +30497,8 @@
     },
     {
       "id": "82fae47de21df756",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30506,8 +30506,8 @@
     },
     {
       "id": "607d296ac76a5b9b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "В этом месяце",
       "text": "",
@@ -30515,7 +30515,7 @@
     },
     {
       "id": "3f16dce4cf7dff2c",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "",
@@ -30524,8 +30524,8 @@
     },
     {
       "id": "506d6aa667fe5712",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30533,8 +30533,8 @@
     },
     {
       "id": "77f3a820d214edb8",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Четко спасибо ❤️",
@@ -30542,8 +30542,8 @@
     },
     {
       "id": "64f83d35d577a9c9",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30551,8 +30551,8 @@
     },
     {
       "id": "cb2e6c0b34cd121d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30560,8 +30560,8 @@
     },
     {
       "id": "c2b1a5e8f7f5bc46",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30569,8 +30569,8 @@
     },
     {
       "id": "a889aea1099ae02f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30578,8 +30578,8 @@
     },
     {
       "id": "049695c321cc1770",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30587,8 +30587,8 @@
     },
     {
       "id": "e861b47c17c5561f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30596,8 +30596,8 @@
     },
     {
       "id": "3eb528afd580a734",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30605,8 +30605,8 @@
     },
     {
       "id": "87145fbeb98dd9ba",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -30614,7 +30614,7 @@
     },
     {
       "id": "f4971de414489da3",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 40 ₽",
       "stars": 5,
       "date": "",
@@ -30623,8 +30623,8 @@
     },
     {
       "id": "969d895d983dab32",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30632,8 +30632,8 @@
     },
     {
       "id": "cc835cbe1e51715d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Продрвец топ пользуюсь 3 раз ваще имба",
@@ -30641,8 +30641,8 @@
     },
     {
       "id": "7098f57feec8095c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30650,8 +30650,8 @@
     },
     {
       "id": "1d622ea0fc1c3fe6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30659,8 +30659,8 @@
     },
     {
       "id": "96ebd745da315353",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30668,8 +30668,8 @@
     },
     {
       "id": "c8eca5e63642c09f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30677,8 +30677,8 @@
     },
     {
       "id": "20b7899505908103",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30686,8 +30686,8 @@
     },
     {
       "id": "0929b631a60e1631",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -30695,7 +30695,7 @@
     },
     {
       "id": "1ae24a3d68ca1953",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Discord, 100 ₽",
       "stars": 5,
       "date": "",
@@ -30704,8 +30704,8 @@
     },
     {
       "id": "77939f8a607896b0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30713,8 +30713,8 @@
     },
     {
       "id": "5e7498e7672334fc",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "топ",
@@ -30722,8 +30722,8 @@
     },
     {
       "id": "c0a95edee3b711b5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30731,8 +30731,8 @@
     },
     {
       "id": "023d02d6aad39535",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30740,8 +30740,8 @@
     },
     {
       "id": "ddc5e011685d569d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30749,8 +30749,8 @@
     },
     {
       "id": "a5bbe0b4961171df",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30758,8 +30758,8 @@
     },
     {
       "id": "9243fad1a87d89bb",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30767,8 +30767,8 @@
     },
     {
       "id": "78e619f94f46f2fe",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30776,8 +30776,8 @@
     },
     {
       "id": "def9bf909c5a59f6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30785,8 +30785,8 @@
     },
     {
       "id": "a05ef1afd95a9a6f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -30794,7 +30794,7 @@
     },
     {
       "id": "40aba75634d5044c",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Discord, 100 ₽",
       "stars": 5,
       "date": "",
@@ -30803,8 +30803,8 @@
     },
     {
       "id": "77023f82bb427087",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30812,8 +30812,8 @@
     },
     {
       "id": "ef58a6d98dd46add",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Топ",
@@ -30821,8 +30821,8 @@
     },
     {
       "id": "b6a53cd7c3d4a669",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30830,8 +30830,8 @@
     },
     {
       "id": "71dee29adb56602f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30839,8 +30839,8 @@
     },
     {
       "id": "d0e8230514645b51",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30848,8 +30848,8 @@
     },
     {
       "id": "2288cf1b29cad30f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30857,8 +30857,8 @@
     },
     {
       "id": "aa31bb1775e1c0a3",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30866,8 +30866,8 @@
     },
     {
       "id": "0c539b01f19dc1ae",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30875,8 +30875,8 @@
     },
     {
       "id": "10f9a86c82067b1b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30884,8 +30884,8 @@
     },
     {
       "id": "3226f1dc760bd70b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -30893,7 +30893,7 @@
     },
     {
       "id": "70bb0ea5e49e47ad",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "",
@@ -30902,8 +30902,8 @@
     },
     {
       "id": "60aa40cfb38e0af3",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30911,8 +30911,8 @@
     },
     {
       "id": "f09867f6048dadc4",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "W",
@@ -30920,8 +30920,8 @@
     },
     {
       "id": "ed5e42b17b44476d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30929,8 +30929,8 @@
     },
     {
       "id": "d692032f17b5b5b2",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30938,8 +30938,8 @@
     },
     {
       "id": "912873d8c30eeaad",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30947,8 +30947,8 @@
     },
     {
       "id": "a2b145410751fe7d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30956,8 +30956,8 @@
     },
     {
       "id": "2aad0de22424cad0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30965,8 +30965,8 @@
     },
     {
       "id": "20b47ecf6724e25a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30974,8 +30974,8 @@
     },
     {
       "id": "f31c312d147304ad",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -30983,8 +30983,8 @@
     },
     {
       "id": "45223e3f6542f952",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -30992,7 +30992,7 @@
     },
     {
       "id": "68124af9c8cf0490",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "",
@@ -31001,8 +31001,8 @@
     },
     {
       "id": "3960849068c7eeb5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31010,8 +31010,8 @@
     },
     {
       "id": "29ab831d661d923e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Спасибо все прошло отлично",
@@ -31019,8 +31019,8 @@
     },
     {
       "id": "e37504eaa8fa7ac9",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31028,8 +31028,8 @@
     },
     {
       "id": "2bc193d18477c748",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31037,8 +31037,8 @@
     },
     {
       "id": "27d70f2e39d15e80",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31046,8 +31046,8 @@
     },
     {
       "id": "c1f2bbe80b787587",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31055,8 +31055,8 @@
     },
     {
       "id": "51343633794a8132",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31064,8 +31064,8 @@
     },
     {
       "id": "ca2e590c095d2444",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31073,8 +31073,8 @@
     },
     {
       "id": "7ef6df976eee38d5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31082,8 +31082,8 @@
     },
     {
       "id": "1ce866e7fb35ac14",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -31091,7 +31091,7 @@
     },
     {
       "id": "b9127bb8e76b3137",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 30 ₽",
       "stars": 5,
       "date": "",
@@ -31100,8 +31100,8 @@
     },
     {
       "id": "a423a9465fc106ea",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31109,8 +31109,8 @@
     },
     {
       "id": "3756b50d7183ce57",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Топ и продавец топ",
@@ -31118,8 +31118,8 @@
     },
     {
       "id": "62fa18ec59f96d5c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31127,8 +31127,8 @@
     },
     {
       "id": "c0dd65db3227d04b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31136,8 +31136,8 @@
     },
     {
       "id": "7028147be6992446",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31145,8 +31145,8 @@
     },
     {
       "id": "1e4e50482f37353a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31154,8 +31154,8 @@
     },
     {
       "id": "ed8c533efcab0d13",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31163,8 +31163,8 @@
     },
     {
       "id": "1db04b99d52c905a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31172,8 +31172,8 @@
     },
     {
       "id": "7a176d67d57b61e3",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31181,8 +31181,8 @@
     },
     {
       "id": "5ee005797c80e348",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "7 месяцев назад",
       "text": "",
@@ -31190,7 +31190,7 @@
     },
     {
       "id": "8eb35e97ac21d32f",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Roblox, 10 ₽",
       "stars": 5,
       "date": "",
@@ -31199,8 +31199,8 @@
     },
     {
       "id": "ca107e3b252b8eb6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31208,8 +31208,8 @@
     },
     {
       "id": "31bd25d35278ca0e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Лучший,даже бонус дал",
@@ -31217,8 +31217,8 @@
     },
     {
       "id": "8306d61fad4319f0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31226,8 +31226,8 @@
     },
     {
       "id": "bce5d8cf65505420",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31235,8 +31235,8 @@
     },
     {
       "id": "169c90d0b78b6c7f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31244,8 +31244,8 @@
     },
     {
       "id": "1974fddfcf530254",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31253,8 +31253,8 @@
     },
     {
       "id": "9150c06f030ab0aa",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31262,8 +31262,8 @@
     },
     {
       "id": "ac0f0bb94c67dc53",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31271,8 +31271,8 @@
     },
     {
       "id": "5d3bb46378aa214e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31280,8 +31280,8 @@
     },
     {
       "id": "28e0d15bcee24887",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31289,7 +31289,7 @@
     },
     {
       "id": "cf82f489c9b2ddbc",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 100 ₽",
       "stars": 5,
       "date": "",
@@ -31298,8 +31298,8 @@
     },
     {
       "id": "2967644b23a1fea8",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31307,8 +31307,8 @@
     },
     {
       "id": "1ac09d19f811c52e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Пасибо",
@@ -31316,8 +31316,8 @@
     },
     {
       "id": "1c242bbba75f1013",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31325,8 +31325,8 @@
     },
     {
       "id": "e6f2caa6b3d762ff",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31334,8 +31334,8 @@
     },
     {
       "id": "dc35d944ebea11b9",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31343,8 +31343,8 @@
     },
     {
       "id": "8af16112225923e5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31352,8 +31352,8 @@
     },
     {
       "id": "4bd1ebad7ee2e690",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31361,8 +31361,8 @@
     },
     {
       "id": "8c877a5271d5631e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31370,8 +31370,8 @@
     },
     {
       "id": "f031d216f821e977",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31379,8 +31379,8 @@
     },
     {
       "id": "e75e55b1b9f21a34",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31388,7 +31388,7 @@
     },
     {
       "id": "fdfb63a5245e01ee",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 800 ₽",
       "stars": 5,
       "date": "",
@@ -31397,8 +31397,8 @@
     },
     {
       "id": "60a64ea627a2c188",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31406,8 +31406,8 @@
     },
     {
       "id": "59252ed4693b3e4f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Все класс",
@@ -31415,8 +31415,8 @@
     },
     {
       "id": "4606b85e079b884c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31424,8 +31424,8 @@
     },
     {
       "id": "e54ea1718ad7c777",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31433,8 +31433,8 @@
     },
     {
       "id": "72ea4579fd5faaad",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31442,8 +31442,8 @@
     },
     {
       "id": "45165fd86333765b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31451,8 +31451,8 @@
     },
     {
       "id": "618fd7533050b795",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31460,8 +31460,8 @@
     },
     {
       "id": "08ec242b9b5b03af",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31469,8 +31469,8 @@
     },
     {
       "id": "2817e9b00975429c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31478,8 +31478,8 @@
     },
     {
       "id": "e472f65f666ecf6f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31487,7 +31487,7 @@
     },
     {
       "id": "e70ac36422b94b60",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "",
@@ -31496,8 +31496,8 @@
     },
     {
       "id": "9fec51db99c74491",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31505,8 +31505,8 @@
     },
     {
       "id": "627add3ef33c87f3",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "СПС топ",
@@ -31514,8 +31514,8 @@
     },
     {
       "id": "0b7e91658c5b4b8b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31523,8 +31523,8 @@
     },
     {
       "id": "bf48af7cd84fc772",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31532,8 +31532,8 @@
     },
     {
       "id": "a1e0bc33960721ce",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31541,8 +31541,8 @@
     },
     {
       "id": "a91484bae08cb344",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31550,8 +31550,8 @@
     },
     {
       "id": "71154f62cd49617f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31559,8 +31559,8 @@
     },
     {
       "id": "7cd945f2519970f0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31568,8 +31568,8 @@
     },
     {
       "id": "bfdb58e2cccfc376",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31577,8 +31577,8 @@
     },
     {
       "id": "ddb8b315bb9802aa",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31586,7 +31586,7 @@
     },
     {
       "id": "76f9ae1e334525cf",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "",
@@ -31595,8 +31595,8 @@
     },
     {
       "id": "bf9817f19664f2d8",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31604,8 +31604,8 @@
     },
     {
       "id": "8e525599dbcec116",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "быстро",
@@ -31613,8 +31613,8 @@
     },
     {
       "id": "7ae6a5f9bc1f8c71",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31622,8 +31622,8 @@
     },
     {
       "id": "5d5717b161d0e5f8",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31631,8 +31631,8 @@
     },
     {
       "id": "ddf1397ad7343d8e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31640,8 +31640,8 @@
     },
     {
       "id": "6eb1988303c10d2f",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31649,8 +31649,8 @@
     },
     {
       "id": "89225c8d749783d5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31658,8 +31658,8 @@
     },
     {
       "id": "9b6e7af6797b84d2",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31667,8 +31667,8 @@
     },
     {
       "id": "30c1bfe94a12b1f8",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31676,8 +31676,8 @@
     },
     {
       "id": "bcb4b2cddf2576d1",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31685,7 +31685,7 @@
     },
     {
       "id": "d1a7b7db7675cc00",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "",
@@ -31694,8 +31694,8 @@
     },
     {
       "id": "7a3ba2014380af79",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31703,8 +31703,8 @@
     },
     {
       "id": "8cbfd3a7a6cf5895",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "+",
@@ -31712,8 +31712,8 @@
     },
     {
       "id": "ba952f37caf382fa",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31721,8 +31721,8 @@
     },
     {
       "id": "65b5bd886a67366b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31730,8 +31730,8 @@
     },
     {
       "id": "a6c88270b51f0adc",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31739,8 +31739,8 @@
     },
     {
       "id": "0c0441b77e72e526",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31748,8 +31748,8 @@
     },
     {
       "id": "7e45f7cfabf9a2d2",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31757,8 +31757,8 @@
     },
     {
       "id": "bfd5a17f02a820b7",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31766,8 +31766,8 @@
     },
     {
       "id": "3d581641dc430249",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31775,8 +31775,8 @@
     },
     {
       "id": "abc2096496233472",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31784,7 +31784,7 @@
     },
     {
       "id": "ba9d30e873dc39ff",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "",
@@ -31793,8 +31793,8 @@
     },
     {
       "id": "8de3be34715d4091",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31802,8 +31802,8 @@
     },
     {
       "id": "62197a0c922fe5f6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "💗",
@@ -31811,8 +31811,8 @@
     },
     {
       "id": "3cf1d698e2398f1e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31820,8 +31820,8 @@
     },
     {
       "id": "a3cf65da0dd5ddac",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31829,8 +31829,8 @@
     },
     {
       "id": "7bb8df5b39a9a797",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31838,8 +31838,8 @@
     },
     {
       "id": "104eed560300dba7",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31847,8 +31847,8 @@
     },
     {
       "id": "cb59f0687baf3699",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31856,8 +31856,8 @@
     },
     {
       "id": "d687fb1b7e814150",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31865,8 +31865,8 @@
     },
     {
       "id": "b963cfcc22ebef8c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31874,8 +31874,8 @@
     },
     {
       "id": "75e7ae987d597574",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31883,7 +31883,7 @@
     },
     {
       "id": "5d1e5dcab87c3b80",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "",
@@ -31892,8 +31892,8 @@
     },
     {
       "id": "d45c24acf7f033b1",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31901,8 +31901,8 @@
     },
     {
       "id": "94222462e4d4f42d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "kaif",
@@ -31910,8 +31910,8 @@
     },
     {
       "id": "6c04e77e8c4b373c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31919,8 +31919,8 @@
     },
     {
       "id": "29fcba43650011de",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31928,8 +31928,8 @@
     },
     {
       "id": "6509cd2b7b5cbacb",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31937,8 +31937,8 @@
     },
     {
       "id": "3db8ac4b642ec477",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31946,8 +31946,8 @@
     },
     {
       "id": "94f1559ef2738338",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31955,8 +31955,8 @@
     },
     {
       "id": "f8c332584e06c16a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31964,8 +31964,8 @@
     },
     {
       "id": "f5cdfd3d8762fbbc",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -31973,8 +31973,8 @@
     },
     {
       "id": "1c71c07040a5b38c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -31982,7 +31982,7 @@
     },
     {
       "id": "edebca59a23898db",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "",
@@ -31991,8 +31991,8 @@
     },
     {
       "id": "da1af92788192aed",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32000,8 +32000,8 @@
     },
     {
       "id": "42045d6e9349e22d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Имба",
@@ -32009,8 +32009,8 @@
     },
     {
       "id": "406df39949bc29e9",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32018,8 +32018,8 @@
     },
     {
       "id": "9cbbef08fa9d9ad4",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32027,8 +32027,8 @@
     },
     {
       "id": "0551c029843b6242",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32036,8 +32036,8 @@
     },
     {
       "id": "5887c33ada2d627b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32045,8 +32045,8 @@
     },
     {
       "id": "20673ff49b64e2e0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32054,8 +32054,8 @@
     },
     {
       "id": "5100df8b4ff01016",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32063,8 +32063,8 @@
     },
     {
       "id": "0af42ef1a3c93f47",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32072,8 +32072,8 @@
     },
     {
       "id": "e4de868452e49404",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32081,7 +32081,7 @@
     },
     {
       "id": "0ba92b79f77f220c",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "",
@@ -32090,8 +32090,8 @@
     },
     {
       "id": "c082c19e7c034c01",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32099,8 +32099,8 @@
     },
     {
       "id": "2c1a99c4f3ec6b01",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "топ",
@@ -32108,8 +32108,8 @@
     },
     {
       "id": "951793279f1350bf",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32117,8 +32117,8 @@
     },
     {
       "id": "a0955da0ab0b1f0b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32126,8 +32126,8 @@
     },
     {
       "id": "df15f91d9eb8e584",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32135,8 +32135,8 @@
     },
     {
       "id": "991733a8e8977f75",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32144,8 +32144,8 @@
     },
     {
       "id": "f40403d76552ce67",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32153,8 +32153,8 @@
     },
     {
       "id": "76d07904e28f81ba",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32162,7 +32162,7 @@
     },
     {
       "id": "070ec2a488de7445",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 400 ₽",
       "stars": 5,
       "date": "",
@@ -32171,8 +32171,8 @@
     },
     {
       "id": "c2eb33e7bba8a3b6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32180,8 +32180,8 @@
     },
     {
       "id": "b261abb4b6a6af70",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Все быстро, авто выдача на высоте",
@@ -32189,8 +32189,8 @@
     },
     {
       "id": "80c6168a8e4801f7",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32198,8 +32198,8 @@
     },
     {
       "id": "d3dd1f24d6dc30aa",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32207,8 +32207,8 @@
     },
     {
       "id": "4416fadd702ffe80",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32216,8 +32216,8 @@
     },
     {
       "id": "daad0db37fe789b3",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32225,8 +32225,8 @@
     },
     {
       "id": "9ec7c5f83829978e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32234,8 +32234,8 @@
     },
     {
       "id": "7c3d4775b5c50562",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32243,8 +32243,8 @@
     },
     {
       "id": "37ed6eef000c53fc",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32252,8 +32252,8 @@
     },
     {
       "id": "f7ef34e74eb89c47",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32261,7 +32261,7 @@
     },
     {
       "id": "fac44545e914d7a4",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "",
@@ -32270,8 +32270,8 @@
     },
     {
       "id": "a5b7f9df6fa5c4c0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32279,8 +32279,8 @@
     },
     {
       "id": "7223f6ff479b4f3d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "💗",
@@ -32288,8 +32288,8 @@
     },
     {
       "id": "060ad92568010d3a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32297,8 +32297,8 @@
     },
     {
       "id": "a2911050e060d1fd",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32306,8 +32306,8 @@
     },
     {
       "id": "514b0d09f8f63cec",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32315,8 +32315,8 @@
     },
     {
       "id": "fb118605716cb3dc",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32324,8 +32324,8 @@
     },
     {
       "id": "52ef9f784887edfe",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32333,8 +32333,8 @@
     },
     {
       "id": "b18cf8e4bf94a073",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32342,8 +32342,8 @@
     },
     {
       "id": "62bd6f06a2a3527e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32351,8 +32351,8 @@
     },
     {
       "id": "29f039937c22560c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32360,7 +32360,7 @@
     },
     {
       "id": "fd2fec9f39e078d3",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 500 ₽",
       "stars": 5,
       "date": "",
@@ -32369,8 +32369,8 @@
     },
     {
       "id": "f4ca2d775bd05b18",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32378,8 +32378,8 @@
     },
     {
       "id": "c733ca1b53db35ca",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Легенда",
@@ -32387,8 +32387,8 @@
     },
     {
       "id": "d7bb9a51d43354b0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32396,8 +32396,8 @@
     },
     {
       "id": "7b28ccfbb7bbfbcf",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32405,8 +32405,8 @@
     },
     {
       "id": "f418c2856a5bce6d",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32414,8 +32414,8 @@
     },
     {
       "id": "5c57025602cb138a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32423,8 +32423,8 @@
     },
     {
       "id": "dfece80f487bb468",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32432,8 +32432,8 @@
     },
     {
       "id": "fe2993a16c7332d7",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32441,8 +32441,8 @@
     },
     {
       "id": "1a57dba4d32b5d35",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32450,8 +32450,8 @@
     },
     {
       "id": "82b85d510111aec4",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32459,7 +32459,7 @@
     },
     {
       "id": "0cd9fa7e499d8c69",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "",
@@ -32468,8 +32468,8 @@
     },
     {
       "id": "d63afdb8723a17ab",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32477,8 +32477,8 @@
     },
     {
       "id": "f9e50df70fa3f68b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Топ",
@@ -32486,8 +32486,8 @@
     },
     {
       "id": "839b35804ed58218",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32495,8 +32495,8 @@
     },
     {
       "id": "a2a86e64881ce351",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32504,8 +32504,8 @@
     },
     {
       "id": "6aab6eabeddf888a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32513,8 +32513,8 @@
     },
     {
       "id": "d2337920b7ef3115",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32522,8 +32522,8 @@
     },
     {
       "id": "405e39b134c0195b",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32531,8 +32531,8 @@
     },
     {
       "id": "efcf7be1ab281381",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32540,8 +32540,8 @@
     },
     {
       "id": "4e699c829b75a426",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32549,8 +32549,8 @@
     },
     {
       "id": "057bd828a9b74791",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32558,7 +32558,7 @@
     },
     {
       "id": "7b3287e93a0fd7ce",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "",
@@ -32567,8 +32567,8 @@
     },
     {
       "id": "35c13f61a765a554",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32576,8 +32576,8 @@
     },
     {
       "id": "85e4eb9cf6994684",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Топ",
@@ -32585,8 +32585,8 @@
     },
     {
       "id": "66856eb9948a0aa6",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32594,8 +32594,8 @@
     },
     {
       "id": "84ae6d300969555a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32603,8 +32603,8 @@
     },
     {
       "id": "645cdeff661b2dbe",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32612,8 +32612,8 @@
     },
     {
       "id": "dbfb43f80d98a896",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32621,8 +32621,8 @@
     },
     {
       "id": "8fec73e936a8376a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32630,8 +32630,8 @@
     },
     {
       "id": "dba91cfbfb6a46fe",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32639,8 +32639,8 @@
     },
     {
       "id": "25839e157fe3d8a5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32648,8 +32648,8 @@
     },
     {
       "id": "6713848ed2ec1bee",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32657,7 +32657,7 @@
     },
     {
       "id": "68321bb1bb0537f6",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 300 ₽",
       "stars": 5,
       "date": "",
@@ -32666,8 +32666,8 @@
     },
     {
       "id": "53b6651bdb007a11",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32675,8 +32675,8 @@
     },
     {
       "id": "655e0eb8d03ad09a",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Ай лев",
@@ -32684,8 +32684,8 @@
     },
     {
       "id": "8389cf76fecfda97",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32693,8 +32693,8 @@
     },
     {
       "id": "b8f2e75ed9c98cd0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32702,8 +32702,8 @@
     },
     {
       "id": "91f113f0d37b7ce9",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32711,8 +32711,8 @@
     },
     {
       "id": "923e131a47c9c6c0",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32720,8 +32720,8 @@
     },
     {
       "id": "b667f19ff456fd1c",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32729,8 +32729,8 @@
     },
     {
       "id": "e56654159ead98f3",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32738,8 +32738,8 @@
     },
     {
       "id": "ceb9d4ea435ff012",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32747,8 +32747,8 @@
     },
     {
       "id": "7cc9c41b8cadb5a8",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32756,7 +32756,7 @@
     },
     {
       "id": "fd83af7eb72a71aa",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "",
@@ -32765,8 +32765,8 @@
     },
     {
       "id": "960f0df740430ef7",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32774,8 +32774,8 @@
     },
     {
       "id": "1ee415c1b1747ca2",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "быстро",
@@ -32783,8 +32783,8 @@
     },
     {
       "id": "c35491d19c130aae",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32792,8 +32792,8 @@
     },
     {
       "id": "f9cb1b199ab8ffdd",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32801,8 +32801,8 @@
     },
     {
       "id": "c701438f65d0ca20",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32810,8 +32810,8 @@
     },
     {
       "id": "4289fb340dbe46e5",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32819,8 +32819,8 @@
     },
     {
       "id": "de4d54792734c02e",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32828,8 +32828,8 @@
     },
     {
       "id": "f969fdeda6d2b0c9",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32837,8 +32837,8 @@
     },
     {
       "id": "7ed02b996d907125",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32846,8 +32846,8 @@
     },
     {
       "id": "791cfe4b08b64280",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "Год назад",
       "text": "",
@@ -32855,7 +32855,7 @@
     },
     {
       "id": "8f7d03b2f0e646c5",
-      "author": "??????????",
+      "author": "Покупатель",
       "item": "Telegram, 200 ₽",
       "stars": 5,
       "date": "",
@@ -32864,8 +32864,8 @@
     },
     {
       "id": "7d270812d2513b66",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32873,8 +32873,8 @@
     },
     {
       "id": "81dbc96dde6658cc",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд",
@@ -32882,8 +32882,8 @@
     },
     {
       "id": "41fc6d9d3f554c14",
-      "author": "??????????",
-      "item": "????? FunPay",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",
@@ -32892,7 +32892,2221 @@
     {
       "id": "fccbb1c19f18bbdd",
       "author": "Magnat12",
-      "item": "????? FunPay",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку DivanLcola, товар: 150 звёзд, По username"
+    },
+    {
+      "id": "12530df0f4296833",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "652e963455acdfa8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "5f89409b58db04a6",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "5823ea70c0be6ecb",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ccb21782183c7599",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d51b4b796a219a26",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "В этом месяце",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "e659d08c8685cc98",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a14b480efc0443f4",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Четко спасибо ❤️",
+      "reply": ""
+    },
+    {
+      "id": "bcc05be4338a8caf",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "db07582a32fe331c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Telegramstarshop, товар: 🤖 [АВТОВЫДАЧА 24/7] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+2 ЧАСА ЗА ОТЗЫВ] 🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵"
+    },
+    {
+      "id": "9a15e867927b55ed",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0a99a8e6e26d8b90",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "4154f49c92b96f7a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "97f4a36658f8a1b8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "dd1856d72dd07f58",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "aac2c473d43ecbfa",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "7 месяцев назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "fa4fa52abcdbbdf8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "f203a540741d47e6",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Продрвец топ пользуюсь 3 раз ваще имба",
+      "reply": ""
+    },
+    {
+      "id": "0552d3eca178bfbd",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "210952f9cd7b343e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "f9dcf147a394d03a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "372a5854d0944eef",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d922bd29911d0c20",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "fa72c40fa1572c3b",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "7 месяцев назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "9c1d9d438329772f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "422ee2be5410f4db",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "топ",
+      "reply": ""
+    },
+    {
+      "id": "ee836fb8c29c1361",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "70121769743d268c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку BibaBobaX, товар: 🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀"
+    },
+    {
+      "id": "d47d90eb49351803",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2bc546009deb61da",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "718474ce2b3dcd60",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a755beb21bce54da",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "579a39c4f6fd92c2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "43f90e0053a83b49",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "7 месяцев назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d46afd46da6917e2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "3dcfa403b7895ec8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Топ",
+      "reply": ""
+    },
+    {
+      "id": "f620314dbd2742b0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "8894a152a0092981",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку DeMarco10, товар: 🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀"
+    },
+    {
+      "id": "95b1eaad7dbf2bda",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "8f230f381e5d5825",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2fd734bfc8ffca51",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "e6bf48b180f09a09",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "4fc1a43d21bab200",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "7c55ddcf1bfbbebc",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "7 месяцев назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a38087d9e75a4866",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2bee3599110ca75f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "W",
+      "reply": ""
+    },
+    {
+      "id": "45c0f70a0ef9f4c0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "70b1883c84527050",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку mot9k, товар: 🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵"
+    },
+    {
+      "id": "989d7de48747ef47",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "607d55d3ddb85616",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "51fc4db09cca0c68",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "7bf4873b52c66ab3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "92e366171c87cc3e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "26946fd66645c714",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "7 месяцев назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ec43edabf8d7f153",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "6c6a87a047f35892",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Спасибо все прошло отлично",
+      "reply": ""
+    },
+    {
+      "id": "925520ca073e72b1",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ff82576abbd258b3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "(づ ◕‿◕ )づ 🛍 [💸ИГРОВАЯ ВАЛЮТА💸 ЦЕНА ЗА 100M$]"
+    },
+    {
+      "id": "43fcbdd4cac40184",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "35ba39a4cedab702",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a5ad144e3ed5f708",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "45ec36803a972e10",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "fa9f9399e2cc9946",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ac0755541b02e464",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "7 месяцев назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2d0cab547344c2de",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "489e04da2c8ffe84",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Топ и продавец топ",
+      "reply": ""
+    },
+    {
+      "id": "995f0b05fa4a60c7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "74f98a51a2526312",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку ASASIN6273, товар: 🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵"
+    },
+    {
+      "id": "f178e83575fc9954",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a1e431bd1dfcedbc",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "de4dd85ae3e83046",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "edc33f7d3fb34824",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "c198e52be3d0d07a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "644bbdc7ed7eba16",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "7 месяцев назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "5b086ba3fad700f3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "8b618bc7e872a95e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Лучший,даже бонус дал",
+      "reply": ""
+    },
+    {
+      "id": "8966c38004b060ee",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a2fadfad80e78235",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Ragim516735, товар: 🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵"
+    },
+    {
+      "id": "a601e32640e0abb4",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "3bae31019fab1824",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "e24b1ce6cd7f6b3c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "bebebbc413afb23e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "5cf7e2c5eff162a7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "61cc815653c7150b",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "7d866706b9fa87b2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0eb742c11bd73df3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Пасибо",
+      "reply": ""
+    },
+    {
+      "id": "9db25a82af17e570",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "9c5075252cab68e3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Cookieshops, товар: 50 звёзд, По username"
+    },
+    {
+      "id": "194ef9caa6b1d829",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "39a12a6702638826",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "cad9d023c2f56cb9",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "98f03f1127fdd582",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "fac3585c9d3ba61c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "7a299dcdbd523a67",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d13abab66bcf8a48",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ec78425f75338bd1",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Все класс",
+      "reply": ""
+    },
+    {
+      "id": "898a739224911d97",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "77a9a0c32a1b3166",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Mavrvor, товар: 500 звёзд, По username"
+    },
+    {
+      "id": "86229ef89059b279",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "cfbcb4f9d057d10f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "076a89d7ff5887e8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "35df0723d88d9596",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "3211d3b11b4a48ec",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "3395207892e4bb0e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d893570ce14ecbe7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "fc5fb0adbe8580f2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "СПС топ",
+      "reply": ""
+    },
+    {
+      "id": "eb26e0dcdeea7b1d",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "413192399b3c31d7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку sdsdsdasdasd22, товар: 150 звёзд, По username"
+    },
+    {
+      "id": "465b11805657e6f9",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "c8dc8a8b388b9a74",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "179f3c5f2f75cde8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0542cd1bee6d1602",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "70e6b3e1e0b56625",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "4d91afa98d812986",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2650653e2b17c9e2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "c76a1937805525f8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "быстро",
+      "reply": ""
+    },
+    {
+      "id": "4040a857629bd1e4",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ada26fa0e182f787",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Vertubass001, товар: 250 звёзд, По username"
+    },
+    {
+      "id": "2e583c1047b6e2b6",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "8faf63c0ab8ce8aa",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2a79ec25e9358f82",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "e381870c39ceebd7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "bbc442ccb9147ed6",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "6d8a5094db8dcb36",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "20efa4d777dc1b2d",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2ef326de4f785b96",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "+",
+      "reply": ""
+    },
+    {
+      "id": "b65eb6bfea51f415",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "465321a18e165037",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Ment1koo, товар: 250 звёзд, По username"
+    },
+    {
+      "id": "04422e47a50fc10e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "4e915a7878fe240b",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "8548e6513878441f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "577bea14726dc05a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "46a48c990e94a774",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "b50af7e60396e523",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "80328f0235cdd6ee",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ceef2e5c55893665",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "💗",
+      "reply": ""
+    },
+    {
+      "id": "4601708f18d83ee3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "43c3b3ab1579eb81",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку A1m4ik4888, товар: 200 звёзд, По username"
+    },
+    {
+      "id": "de28401f6bad7e69",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "f1e43392c0bfe729",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "87814752e0b84e37",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "155b8c16a6f670af",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "5e4aaa0ed1f89311",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "e311825647736a0e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "28c42a7c70929d46",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "fdc989633f4c9fb7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "kaif",
+      "reply": ""
+    },
+    {
+      "id": "195282d1a109a94f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "960cfc0acfcd9b5a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку KyoskoShop, товар: 150 звёзд, По username"
+    },
+    {
+      "id": "a1ef8b0b79f9d447",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "01385ac1eb3bbc49",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2b96a8a676563896",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "46bb21d626df5f4d",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "9ee6ca3b007dadb2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "c2bd8895abcd0a91",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "1ad7450072a509e4",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d15a79b4ed26abd0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Имба",
+      "reply": ""
+    },
+    {
+      "id": "b6029ea94bbe4ee4",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "26cf3ca55d6349c8",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Katsuro052, товар: 150 звёзд, По username"
+    },
+    {
+      "id": "b13a435b2163161a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "b8ffa17d1e9ee33c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "533926c87465b528",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0430334d6ff2400a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "25036b4958f562e9",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "64d90aa58b5503c1",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "33e53d82133d4a73",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "c7f21ade156c6a3e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "топ",
+      "reply": ""
+    },
+    {
+      "id": "977646a7181c8cac",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0f5dd82bfc2578de",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2348100adbbee0c6",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "e08e4712afe76ca3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "3de629392da72183",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "e30153cf2aad9ff9",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0355ea0e19f370ac",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "496d5f9d03bdcf2c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Все быстро, авто выдача на высоте",
+      "reply": ""
+    },
+    {
+      "id": "ea1dff6a8f24f8bb",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "34aa0795611da395",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Muradk22, товар: 250 звёзд, По username"
+    },
+    {
+      "id": "636e2a5a910fb4e0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ef8e5ea057797bf0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d0ca5b7c6d2dee65",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "760f3144b34bb619",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "9428890bbcd4d348",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "471c548342c30e8c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "3d41e61148fb971e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "233581631234d604",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "💗",
+      "reply": ""
+    },
+    {
+      "id": "fa7580cfdc0380c2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "504fb893b7eb37fc",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Arbuzik829, товар: 200 звёзд, По username"
+    },
+    {
+      "id": "c701f38751fc44c7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "9ff982abb7298072",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "c25ce2c8101380ee",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "90228fb7d92f001f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d046f83d0988081d",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "f7df5b9678fdb115",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0ce849bbeab6ae59",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "30c7e879042be18d",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Легенда",
+      "reply": ""
+    },
+    {
+      "id": "0bb055d91e6e44bd",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d2591d7897a5d5fa",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Oalio58, товар: 300 звёзд, По username"
+    },
+    {
+      "id": "483366b79f94db22",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a86770caa8aa30f9",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "9c8b58bb6acbe3a2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "4387ae55a9d25c93",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d395bb3f69aa002e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "438aff1d78f20d0f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "7fd49cf07b916701",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "fd2ed69bbeb96457",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Топ",
+      "reply": ""
+    },
+    {
+      "id": "d2f01efdbcb97a6e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "51530e9e3e6d0764",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку s1mpled1ma, товар: 200 звёзд, По username"
+    },
+    {
+      "id": "65038e383a1b72fd",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ac747495f884daa0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0f67dd7c3fdf2ffa",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "b19b907a479f1230",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "221a9b192f1194f9",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "74874b36d3a0b248",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ee2a981931c368d3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "6c6e1ef1757e14cb",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Топ",
+      "reply": ""
+    },
+    {
+      "id": "2502b19ddd5b3d41",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "953ea337affea88b",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку GCSHKINSHEAT5, товар: 200 звёзд, По username"
+    },
+    {
+      "id": "2ad8a6c637d12961",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "90c8e224be81ab1c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "0ffb093ac4f0f0ae",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "93d70e680980d9d4",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "57322d67dcfa86f2",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d1dcacc85058a0c6",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "a72f5ce018ec019a",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "b52be6a55c4a8400",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Ай лев",
+      "reply": ""
+    },
+    {
+      "id": "2938bb7e9bad02ea",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "5ff93de7d8bc2727",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку Klaustt, товар: 200 звёзд, По username"
+    },
+    {
+      "id": "4002f9ecd27fb81f",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "d7dd7ba004b07a5d",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "1a45abd8dbcc35e0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "9da2be23cf1f5774",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "bd6352f7719af6f7",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "8dbffd19fc011adb",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "674850909f4498b6",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "05a5c4098d186d6c",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "быстро",
+      "reply": ""
+    },
+    {
+      "id": "be9dec95c699d5ad",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "070f31fb4744cc61",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": "Спасибо за покупку ABSENT7, товар: 150 звёзд, По username"
+    },
+    {
+      "id": "af233e18274d282e",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "7ecde710971af504",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "75af9900b97f3f23",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "56974dfbbbc58a87",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "2d67c311d9e259f5",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "8e467a9c86291dda",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "Год назад",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "ba8dde88a07b04b3",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "82ab58be64cdcdd0",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд",
+      "reply": ""
+    },
+    {
+      "id": "172ee80ae8d2bb17",
+      "author": "Покупатель",
+      "item": "Товар FunPay",
+      "stars": 5,
+      "date": "",
+      "text": "",
+      "reply": ""
+    },
+    {
+      "id": "39d07667969be313",
+      "author": "Magnat12",
+      "item": "Товар FunPay",
       "stars": 5,
       "date": "",
       "text": "",

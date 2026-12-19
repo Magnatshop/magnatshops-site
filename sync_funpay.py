@@ -1,3 +1,4 @@
+import hashlib
 import html
 import io
 import json
@@ -11,7 +12,6 @@ import zipfile
 from datetime import date, datetime, timedelta, timezone
 from http.cookiejar import CookieJar
 from pathlib import Path
-import hashlib
 
 PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160").strip()
 GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "").strip()
@@ -35,6 +35,7 @@ USER_AGENT = (
 )
 
 COOKIE_JAR = CookieJar()
+INVISIBLE_RE = re.compile(r"[\u200b-\u200f\u2060-\u2064\ufeff]")
 
 
 def build_opener() -> urllib.request.OpenerDirector:
@@ -95,6 +96,31 @@ def req(
 
 def clean(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def sanitize_author(value: str | None) -> str:
+    s = INVISIBLE_RE.sub("", str(value or "")).strip()
+    if not s or re.fullmatch(r"[?\ufffd\s]+", s):
+        return "Покупатель"
+    return s
+
+
+def sanitize_item(value: str | None) -> str:
+    s = INVISIBLE_RE.sub("", str(value or "")).strip()
+    if not s or re.fullmatch(r"[?\ufffd\s]+", s) or ("?" in s and "FunPay" in s):
+        return "Товар FunPay"
+    return s
+
+
+def normalize_review_record(review: dict) -> dict:
+    item = dict(review)
+    item["author"] = sanitize_author(item.get("author"))
+    item["item"] = sanitize_item(item.get("item"))
+    item["text"] = INVISIBLE_RE.sub("", str(item.get("text") or "")).strip()
+    item["reply"] = INVISIBLE_RE.sub("", str(item.get("reply") or "")).strip()
+    item["date"] = INVISIBLE_RE.sub("", str(item.get("date") or "")).strip()
+    item["stars"] = max(1, min(5, int(item.get("stars") or 5)))
+    return item
 
 
 def load_existing(path: Path) -> dict:
@@ -190,7 +216,9 @@ def save_export_archive(zip_bytes: bytes) -> Path:
     if SAVE_DATED_EXPORTS:
         stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         (EXPORTS_DIR / f"orders_seller_{stamp}.zip").write_bytes(zip_bytes)
-        (EXPORTS_DIR / f"orders_seller_{stamp}.jsonl").write_text(merged_jsonl + ("\n" if merged_jsonl else ""), encoding="utf-8")
+        (EXPORTS_DIR / f"orders_seller_{stamp}.jsonl").write_text(
+            merged_jsonl + ("\n" if merged_jsonl else ""), encoding="utf-8"
+        )
     return latest_jsonl
 
 
@@ -269,7 +297,9 @@ def normalize_export_orders(raw_rows: list[dict]) -> list[dict]:
     out = []
     for idx, row in enumerate(raw_rows):
         oid = str(row.get("id") or row.get("order_id") or row.get("number") or f"exp-{idx}")
-        title = str(row.get("description") or row.get("title") or row.get("offer") or row.get("subcategory") or "Заказ FunPay").strip()
+        title = str(
+            row.get("description") or row.get("title") or row.get("offer") or row.get("subcategory") or "Заказ FunPay"
+        ).strip()
         status = str(row.get("status") or "closed").strip().lower()
         out.append({
             "id": oid,
@@ -292,7 +322,6 @@ def is_closed_order(status: str) -> bool:
 
 
 def parse_reviews_chunk(chunk_html: str, chunk_tag: str = "") -> list[dict]:
-    invisible_re = re.compile(r"[\u200b-\u200f\u2060-\u2064\ufeff]")
     reviews = []
     matches = list(re.finditer(r"<div[^>]*class=[\"\'][^\"\']*review-item[^\"\']*[\"\'][^>]*>", chunk_html))
     for idx, item_match in enumerate(matches):
@@ -318,19 +347,16 @@ def parse_reviews_chunk(chunk_html: str, chunk_tag: str = "") -> list[dict]:
         star_m = re.search(r'rating-(\d)', block)
         rid_m = re.search(r'data-id=["\']?(\d+)', block)
 
-        raw_author = invisible_re.sub("", clean(author_m.group(1))) if author_m else ""
-        if not raw_author or re.fullmatch(r"[?\ufffd\s]+", raw_author):
-            author = "??????????"
-        else:
-            author = raw_author
+        raw_author = clean(author_m.group(1)) if author_m else ""
+        author = sanitize_author(raw_author)
 
-        text = invisible_re.sub("", clean(text_m.group(1))) if text_m else ""
-        item = invisible_re.sub("", clean(item_m.group(1))) if item_m else ""
-        if re.fullmatch(r"[?\ufffd\s]+", item):
-            item = ""
+        text = INVISIBLE_RE.sub("", clean(text_m.group(1))) if text_m else ""
+        raw_item = clean(item_m.group(1)) if item_m else ""
+        item = sanitize_item(raw_item)
+
         reply_src = re.sub(r"<br\s*/?>", " ", reply_m.group(1), flags=re.I) if reply_m else ""
-        reply = invisible_re.sub("", clean(reply_src)) if reply_src else ""
-        date_str = invisible_re.sub("", clean(date_m.group(1))) if date_m else ""
+        reply = INVISIBLE_RE.sub("", clean(reply_src)) if reply_src else ""
+        date_str = INVISIBLE_RE.sub("", clean(date_m.group(1))) if date_m else ""
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
 
         digest = hashlib.sha1(
@@ -341,13 +367,14 @@ def parse_reviews_chunk(chunk_html: str, chunk_tag: str = "") -> list[dict]:
         reviews.append({
             "id": rid,
             "author": author,
-            "item": item or "????? FunPay",
+            "item": item,
             "stars": stars,
             "date": date_str,
             "text": text,
             "reply": reply,
         })
     return reviews
+
 
 def extract_reviews_continuation(blob: str) -> str:
     if not blob:
@@ -377,7 +404,7 @@ def post_reviews_page(user_id: str, cont: str, filter_val: str = "", referer: st
     headers = {
         "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
         "X-Requested-With": "XMLHttpRequest",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "User-Agent": USER_AGENT,
     }
     if referer:
         headers["Referer"] = referer
@@ -437,7 +464,10 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
         added = len(reviews_by_id) - before
         next_cont = extract_reviews_continuation(chunk) or next_cont
         if batch % 5 == 0 or added == 0:
-            print(f"REVIEWS_BATCH: batch={batch} parsed={len(parsed)} added={added} total={len(reviews_by_id)} next={bool(next_cont)}")
+            print(
+                f"REVIEWS_BATCH: batch={batch} parsed={len(parsed)} added={added} "
+                f"total={len(reviews_by_id)} next={bool(next_cont)}"
+            )
         if not next_cont:
             break
         if not parsed and added == 0:
@@ -452,12 +482,14 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
     return rating, list(reviews_by_id.values()), declared, partial
 
 
-def merge_by_id(old_items: list[dict], new_items: list[dict]) -> list[dict]:
+def merge_by_id(old_items: list[dict], new_items: list[dict], is_review: bool = False) -> list[dict]:
     merged: dict[str, dict] = {}
     for idx, item in enumerate(old_items or []):
-        merged[str(item.get("id") or f"old-{idx}")] = item
+        rec = normalize_review_record(item) if is_review and isinstance(item, dict) else item
+        merged[str(rec.get("id") or f"old-{idx}")] = rec
     for idx, item in enumerate(new_items or []):
-        merged[str(item.get("id") or f"new-{idx}")] = item
+        rec = normalize_review_record(item) if is_review and isinstance(item, dict) else item
+        merged[str(rec.get("id") or f"new-{idx}")] = rec
     return list(merged.values())
 
 
@@ -478,14 +510,14 @@ def build_sold_by_item(rows: list[dict]) -> list[dict]:
 def main() -> None:
     existing = load_existing(OUT_PATH)
     rating = existing.get("rating") or "5.0"
-    merged_reviews = existing.get("reviews") or []
+    merged_reviews = [normalize_review_record(r) for r in (existing.get("reviews") or []) if isinstance(r, dict)]
     reviews_count = int(existing.get("reviewsCount") or 0)
     reviews_partial = False
 
     if not ONLY_LOCAL_EXPORT:
         try:
             rating, new_reviews, declared_reviews, reviews_partial = fetch_profile_and_reviews()
-            merged_reviews = merge_by_id(merged_reviews, new_reviews)
+            merged_reviews = merge_by_id(merged_reviews, new_reviews, is_review=True)
             reviews_count = max(declared_reviews or 0, len(merged_reviews), reviews_count)
         except Exception as exc:
             print(f"REVIEWS_SKIP: {type(exc).__name__}: {exc}")
@@ -552,7 +584,10 @@ def main() -> None:
         "reviews": merged_reviews,
     }
     OUT_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"DONE: source={export_source}, closed={closed_count}, orders={orders_count}, reviews={len(merged_reviews)}/{reviews_count}")
+    print(
+        f"DONE: source={export_source}, closed={closed_count}, orders={orders_count}, "
+        f"reviews={len(merged_reviews)}/{reviews_count}"
+    )
 
 
 if __name__ == "__main__":
