@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19 11:21 UTC",
+  "updatedAt": "2026-12-19 11:37 UTC",
   "profileId": "8106160",
-  "ordersCount": null,
+  "ordersCount": 566,
   "closedOrdersCount": 64,
   "ordersCollected": 200,
   "ordersPartial": true,
@@ -12,25 +12,23 @@
   "soldByItem": [
     {
       "title": "Telegram Stars",
-      "count": 53,
-      "share": "53%"
+      "count": 40,
+      "share": "62%"
     },
     {
       "title": "Discord Boost",
       "count": 11,
-      "share": "11%"
+      "share": "17%"
     },
     {
       "title": "Прочие товары",
-      "count": 36,
-      "share": "36%"
+      "count": 13,
+      "share": "20%"
     }
   ],
   "salesSummary": {
-    "totalCollectedOrders": 100,
+    "totalCollectedOrders": 64,
     "byStatus": {
-      "Оплачен": 1,
-      "Возврат": 35,
       "Закрыт": 64
     },
     "topItems": [
@@ -39,40 +37,12 @@
         "count": 11
       },
       {
-        "title": "50 звёзд, По username, Mag_nat1",
-        "count": 4
-      },
-      {
-        "title": "Другое количество, 51 звёзд, По username, Mag_nat1",
-        "count": 2
-      },
-      {
         "title": "100 звёзд, По username, @HGRWQS",
         "count": 2
       },
       {
         "title": "200 звёзд, По username, @Harumics",
         "count": 2
-      },
-      {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT)] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+2 ЧАСА ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., wasab1",
-        "count": 1
-      },
-      {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., iLazero777",
-        "count": 1
-      },
-      {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., immortaL_guy777",
-        "count": 1
-      },
-      {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., ca",
-        "count": 1
-      },
-      {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵, VIP-сервер, 1 шт., DJsigma1x1x1x1Hacker",
-        "count": 1
       },
       {
         "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., MagBat",
@@ -91,14 +61,6 @@
         "count": 1
       },
       {
-        "title": "🤤 BUNNY TRALALA 270К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
-        "count": 1
-      },
-      {
-        "title": "🤤 TRALALERO TRALALA 50К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
-        "count": 1
-      },
-      {
         "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., SteeLABrianrot85",
         "count": 1
       },
@@ -111,19 +73,7 @@
         "count": 1
       },
       {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., MabiLa882",
-        "count": 1
-      },
-      {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., georgii55557",
-        "count": 1
-      },
-      {
         "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., pvp_motya",
-        "count": 1
-      },
-      {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., Six seven",
         "count": 1
       },
       {
@@ -151,7 +101,55 @@
         "count": 1
       },
       {
-        "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., TeLegramstarshop",
+        "title": "50 звёзд, По username, Mag_nat1",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, @zanesenYirecviemom",
+        "count": 1
+      },
+      {
+        "title": "100 звёзд, По username, @Khimatow",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, @zanecenYiRekviem",
+        "count": 1
+      },
+      {
+        "title": "50 звёзд, По username, @mavr_vor",
+        "count": 1
+      },
+      {
+        "title": "500 звёзд, По username, @mavr_vor",
+        "count": 1
+      },
+      {
+        "title": "250 звёзд, По username, @kr69099",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, nik_0990",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, @TyLerderden200",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, @wicixai",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, @Ssswweq",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, @saviikkk",
+        "count": 1
+      },
+      {
+        "title": "150 звёзд, По username, @hahahahahapeLsinciki",
         "count": 1
       }
     ]
