@@ -1,13 +1,13 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 19:10 UTC",
+  "updatedAt": "2026-12-19 19:23 UTC",
   "rating": "5.0",
   "exportSource": "file:orders_seller_latest.jsonl",
-  "ordersCount": 1397,
+  "ordersCount": 1729,
   "closedOrdersCount": 1397,
   "refundsCount": 295,
   "ordersCollected": 1729,
-  "reviewsCount": 416,
+  "reviewsCount": 423,
   "ordersPartial": false,
   "reviewsPartial": false,
   "soldByItem": [
@@ -20646,6 +20646,62 @@
       "item": "Roblox",
       "stars": 5,
       "date": "Сегодня в 22:01, 9 минут назад",
+      "text": "Четко спасибо ❤️"
+    },
+    {
+      "id": "Telegramstarshop|Сегодня в 22:01, 22 минуты назад|Четко спасибо ❤️|0",
+      "author": "Telegramstarshop",
+      "item": "Roblox",
+      "stars": 5,
+      "date": "Сегодня в 22:01, 22 минуты назад",
+      "text": "Четко спасибо ❤️"
+    },
+    {
+      "id": "Telegramstarshop|Сегодня в 22:01, 22 минуты назад|Четко спасибо ❤️|1",
+      "author": "Telegramstarshop",
+      "item": "Roblox",
+      "stars": 5,
+      "date": "Сегодня в 22:01, 22 минуты назад",
+      "text": "Четко спасибо ❤️"
+    },
+    {
+      "id": "Telegramstarshop|Сегодня в 22:01, 22 минуты назад|Четко спасибо ❤️|2",
+      "author": "Telegramstarshop",
+      "item": "Roblox",
+      "stars": 5,
+      "date": "Сегодня в 22:01, 22 минуты назад",
+      "text": "Четко спасибо ❤️"
+    },
+    {
+      "id": "Telegramstarshop|Сегодня в 22:01, 22 минуты назад|Четко спасибо ❤️|3",
+      "author": "Telegramstarshop",
+      "item": "Roblox",
+      "stars": 5,
+      "date": "Сегодня в 22:01, 22 минуты назад",
+      "text": "Четко спасибо ❤️"
+    },
+    {
+      "id": "Telegramstarshop|Сегодня в 22:01, 22 минуты назад|Четко спасибо ❤️|4",
+      "author": "Telegramstarshop",
+      "item": "Roblox",
+      "stars": 5,
+      "date": "Сегодня в 22:01, 22 минуты назад",
+      "text": "Четко спасибо ❤️"
+    },
+    {
+      "id": "Kaakak228|Сегодня в 22:01, 22 минуты назад|Четко спасибо ❤️|5",
+      "author": "Kaakak228",
+      "item": "Roblox",
+      "stars": 5,
+      "date": "Сегодня в 22:01, 22 минуты назад",
+      "text": "Четко спасибо ❤️"
+    },
+    {
+      "id": "Kaakak228|Сегодня в 22:01, 22 минуты назад|Четко спасибо ❤️|6",
+      "author": "Kaakak228",
+      "item": "Roblox",
+      "stars": 5,
+      "date": "Сегодня в 22:01, 22 минуты назад",
       "text": "Четко спасибо ❤️"
     }
   ]
