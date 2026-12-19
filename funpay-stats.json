@@ -1,9 +1,9 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 11:59 UTC",
+  "updatedAt": "2026-12-19 13:20 UTC",
   "rating": "5.0",
   "ordersCount": 566,
-  "closedOrdersCount": 64,
+  "closedOrdersCount": 200,
   "ordersCollected": 200,
   "reviewsCount": 566,
   "ordersPartial": true,
@@ -11,141 +11,23 @@
   "soldByItem": [
     {
       "title": "Telegram Stars",
-      "count": 143,
-      "share": "48%"
+      "count": 106,
+      "share": "53%"
     },
     {
       "title": "Discord Boost",
-      "count": 53,
-      "share": "18%"
+      "count": 22,
+      "share": "11%"
     },
     {
       "title": "Прочие товары",
-      "count": 105,
-      "share": "35%"
+      "count": 72,
+      "share": "36%"
     }
   ],
   "salesSummary": {
-    "source": "reviews_fallback",
-    "totalAnalyzed": 301,
-    "topItems": [
-      {
-        "title": "Заказ FunPay",
-        "count": 85
-      },
-      {
-        "title": "Telegram, 100 ₽",
-        "count": 41
-      },
-      {
-        "title": "Telegram, 200 ₽",
-        "count": 25
-      },
-      {
-        "title": "Telegram, 70 ₽",
-        "count": 21
-      },
-      {
-        "title": "Telegram, 300 ₽",
-        "count": 18
-      },
-      {
-        "title": "Discord, 10 ₽",
-        "count": 18
-      },
-      {
-        "title": "Telegram, 400 ₽",
-        "count": 12
-      },
-      {
-        "title": "Discord, 60 ₽",
-        "count": 12
-      },
-      {
-        "title": "Telegram, 80 ₽",
-        "count": 9
-      },
-      {
-        "title": "Roblox, 10 ₽",
-        "count": 8
-      },
-      {
-        "title": "Telegram, 500 ₽",
-        "count": 6
-      },
-      {
-        "title": "Discord, 200 ₽",
-        "count": 6
-      },
-      {
-        "title": "Discord, 300 ₽",
-        "count": 5
-      },
-      {
-        "title": "Discord, 100 ₽",
-        "count": 4
-      },
-      {
-        "title": "Telegram, 800 ₽",
-        "count": 4
-      },
-      {
-        "title": "Telegram, 700 ₽",
-        "count": 4
-      },
-      {
-        "title": "Discord, 400 ₽",
-        "count": 4
-      },
-      {
-        "title": "Roblox, 40 ₽",
-        "count": 2
-      },
-      {
-        "title": "Roblox, 30 ₽",
-        "count": 2
-      },
-      {
-        "title": "Fortnite, 10 ₽",
-        "count": 2
-      },
-      {
-        "title": "Fortnite, 40 ₽",
-        "count": 2
-      },
-      {
-        "title": "Discord, 70 ₽",
-        "count": 2
-      },
-      {
-        "title": "Telegram, 40 ₽",
-        "count": 2
-      },
-      {
-        "title": "Discord, 80 ₽",
-        "count": 2
-      },
-      {
-        "title": "Telegram, 2000 ₽",
-        "count": 1
-      },
-      {
-        "title": "GTA 5 RP, SAMP, 10 ₽",
-        "count": 1
-      },
-      {
-        "title": "Black Russia, 10 ₽",
-        "count": 1
-      },
-      {
-        "title": "Steam, 10 ₽",
-        "count": 1
-      },
-      {
-        "title": "Xbox, 50 ₽",
-        "count": 1
-      }
-    ]
+    "source": "orders",
+    "totalAnalyzed": 200
   },
   "orders": [
     {
