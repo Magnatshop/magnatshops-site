@@ -291,6 +291,7 @@ def is_closed_order(status: str) -> bool:
 
 
 def parse_reviews_chunk(chunk_html: str) -> list[dict]:
+    invisible_re = re.compile(r"[​-‏⁠-⁤﻿]")
     reviews = []
     for idx, m in enumerate(re.finditer(r'class="[^"]*review-item[^"]*"', chunk_html)):
         block = chunk_html[m.start() : m.start() + 3500]
@@ -313,11 +314,17 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
         star_m = re.search(r'rating-(\d)', block)
         rid_m = re.search(r'data-id=["\']?(\d+)', block)
 
-        author = clean(author_m.group(1)) if author_m else "??????????"
-        text = clean(text_m.group(1)) if text_m else ""
-        item = clean(item_m.group(1)) if item_m else ""
-        reply = clean(re.sub(r"<br\s*/?>", " ", reply_m.group(1), flags=re.I)) if reply_m else ""
-        date_str = clean(date_m.group(1)) if date_m else ""
+        raw_author = invisible_re.sub("", clean(author_m.group(1))) if author_m else ""
+        if not raw_author or set(raw_author) <= {"?", "\ufffd"}:
+            author = "??????????"
+        else:
+            author = raw_author
+
+        text = invisible_re.sub("", clean(text_m.group(1))) if text_m else ""
+        item = invisible_re.sub("", clean(item_m.group(1))) if item_m else ""
+        reply_src = re.sub(r"<br\s*/?>", " ", reply_m.group(1), flags=re.I) if reply_m else ""
+        reply = invisible_re.sub("", clean(reply_src)) if reply_src else ""
+        date_str = invisible_re.sub("", clean(date_m.group(1))) if date_m else ""
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
         rid = rid_m.group(1) if rid_m else f"{author}|{date_str}|{text[:40]}|{idx}"
 
