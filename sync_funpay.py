@@ -5,14 +5,16 @@ import os
 import re
 import time
 from datetime import datetime, timezone
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160")
 GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "").strip()
 OUT_PATH = os.getenv("FUNPAY_OUT_PATH", "funpay-stats.json")
-MAX_BATCHES = int(os.getenv("FUNPAY_MAX_BATCHES", "300"))
-REQUEST_DELAY = float(os.getenv("FUNPAY_REQUEST_DELAY", "1.0"))
+MAX_BATCHES = int(os.getenv("FUNPAY_MAX_BATCHES", "400"))
+REQUEST_DELAY = float(os.getenv("FUNPAY_REQUEST_DELAY", "2.5"))
+BASE_ORDERS_OFFSET = int(os.getenv("FUNPAY_BASE_ORDERS_OFFSET", "0"))
 
 
 def http_request(
@@ -30,7 +32,7 @@ def http_request(
         ),
         "Accept": "text/html,application/json,application/xhtml+xml,*/*;q=0.8",
         "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8",
-        "Referer": f"https://funpay.com/users/{PROFILE_ID}/",
+        "Referer": "https://funpay.com/orders/trade",
     }
     if golden_key:
         headers["Cookie"] = f"golden_key={golden_key}"
@@ -53,7 +55,6 @@ def make_hash(prefix: str, *parts: str) -> str:
 
 
 def extract_balanced_divs(chunk_html: str, class_substr: str) -> list[str]:
-    """Достаёт блоки <div ... class='...class_substr...'> с учётом вложенных <div>."""
     blocks: list[str] = []
     pattern = re.compile(rf'<div\b[^>]*class="[^"]*{re.escape(class_substr)}[^"]*"[^>]*>', re.I)
     tag_re = re.compile(r"</?div\b[^>]*>", re.I)
@@ -88,8 +89,7 @@ def extract_profile_counters(page_html: str) -> tuple[str, int | None]:
         flags=re.I,
     )
     if rating_m:
-        raw_r = rating_m.group(1) or rating_m.group(2) or "5.0"
-        rating = raw_r.replace(",", ".")
+        rating = (rating_m.group(1) or rating_m.group(2) or "5.0").replace(",", ".")
 
     declared_reviews: int | None = None
     for pat in (
@@ -99,11 +99,9 @@ def extract_profile_counters(page_html: str) -> tuple[str, int | None]:
         m = re.search(pat, page_html, flags=re.I)
         if m:
             digits = re.sub(r"\D", "", m.group(1))
-            if digits:
-                val = int(digits)
-                if val >= 10:
-                    declared_reviews = val
-                    break
+            if digits and int(digits) >= 10:
+                declared_reviews = int(digits)
+                break
     return rating, declared_reviews
 
 
@@ -139,36 +137,17 @@ def parse_reviews(page_html: str) -> list[dict]:
             stars = max(1, min(5, int(stars_m.group(1))))
 
         rid_m = re.search(r'(?:data-id|data-review-id)="(\d+)"|id="review-(\d+)"', block)
-        rid = (
-            (rid_m.group(1) or rid_m.group(2))
-            if rid_m
-            else make_hash("rev", author, date, item, text)
-        )
+        rid = (rid_m.group(1) or rid_m.group(2)) if rid_m else make_hash("rev", author, date, item, text)
 
-        result.append(
-            {
-                "id": str(rid),
-                "author": author,
-                "item": item[:180],
-                "stars": stars,
-                "date": date,
-                "text": (text or item)[:600],
-            }
-        )
+        result.append({
+            "id": str(rid),
+            "author": author,
+            "item": item[:180],
+            "stars": stars,
+            "date": date,
+            "text": (text or item)[:600],
+        })
     return result
-
-
-def extract_reviews_cursor(html_chunk: str) -> str:
-    for pat in (
-        r'data-next-page="([^"]+)"',
-        r'data-offset="([^"]+)"',
-        r'name="offset"[^>]*value="([^"]+)"',
-        r'"nextPage"\s*:\s*"?([^",}]+)"?',
-    ):
-        m = re.search(pat, html_chunk, flags=re.I)
-        if m and m.group(1).strip():
-            return m.group(1).strip()
-    return ""
 
 
 def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, int | None]:
@@ -176,96 +155,49 @@ def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, in
     page_html = http_request(base_url, golden_key)
     rating, declared_reviews = extract_profile_counters(page_html)
 
-    reviews_by_id: dict[str, dict] = {}
-    for r in parse_reviews(page_html):
-        reviews_by_id[r["id"]] = r
+    reviews_by_id: dict[str, dict] = {r["id"]: r for r in parse_reviews(page_html)}
     print(f"REVIEWS_DEBUG: page 1 parsed={len(reviews_by_id)}, declared={declared_reviews}, rating={rating}")
 
-    seen_cursors: set[str] = set()
-    cursor = extract_reviews_cursor(page_html)
     empty_streak = 0
-
-    # 1) Пробуем добирать через курсор/AJAX, если есть
-    for batch in range(2, MAX_BATCHES + 1):
-        if not cursor or cursor in seen_cursors:
+    for page in range(2, MAX_BATCHES + 1):
+        if declared_reviews and len(reviews_by_id) >= declared_reviews:
             break
-        seen_cursors.add(cursor)
         time.sleep(REQUEST_DELAY)
-        candidates = (
-            f"https://funpay.com/users/reviews?user_id={profile_id}&offset={cursor}",
-            f"https://funpay.com/users/reviews?user_id={profile_id}&page={cursor}",
-        )
-        chunk_reviews: list[dict] = []
-        next_cursor = ""
-        for url in candidates:
+        page_reviews: list[dict] = []
+        for url in (
+            f"{base_url}?page={page}",
+            f"https://funpay.com/users/reviews?user_id={profile_id}&page={page}",
+        ):
             try:
-                raw = http_request(url, golden_key, extra_headers={"X-Requested-With": "XMLHttpRequest"})
+                raw = http_request(url, golden_key)
                 if raw.lstrip().startswith("{"):
                     data = json.loads(raw)
                     chunk = str(data.get("html") or data.get("reviews") or "")
-                    next_cursor = str(data.get("next") or data.get("offset") or "").strip()
-                    chunk_reviews = parse_reviews(chunk)
+                    page_reviews = parse_reviews(chunk)
                 else:
-                    next_cursor = extract_reviews_cursor(raw)
-                    chunk_reviews = parse_reviews(raw)
-                if chunk_reviews:
+                    page_reviews = parse_reviews(raw)
+                if page_reviews:
                     break
             except Exception:
                 continue
-        if not chunk_reviews:
-            break
+
+        if not page_reviews:
+            empty_streak += 1
+            if empty_streak >= 2:
+                break
+            continue
+
         before = len(reviews_by_id)
-        for r in chunk_reviews:
+        for r in page_reviews:
             reviews_by_id[r["id"]] = r
         added = len(reviews_by_id) - before
-        print(f"REVIEWS_DEBUG: cursor batch {batch} added={added}, total={len(reviews_by_id)}")
+        print(f"REVIEWS_DEBUG: page {page} added={added}, total={len(reviews_by_id)}")
         if added == 0:
             empty_streak += 1
             if empty_streak >= 2:
                 break
         else:
             empty_streak = 0
-        cursor = next_cursor
-
-    # 2) Запасной проход по ?page=N, если по курсору не добрали до заявленного числа
-    if declared_reviews is None or len(reviews_by_id) < declared_reviews:
-        empty_streak = 0
-        for page in range(2, MAX_BATCHES + 1):
-            time.sleep(REQUEST_DELAY)
-            page_reviews: list[dict] = []
-            for url in (
-                f"{base_url}?page={page}",
-                f"https://funpay.com/users/reviews?user_id={profile_id}&page={page}",
-            ):
-                try:
-                    raw = http_request(url, golden_key)
-                    if raw.lstrip().startswith("{"):
-                        data = json.loads(raw)
-                        chunk = str(data.get("html") or data.get("reviews") or "")
-                        page_reviews = parse_reviews(chunk)
-                    else:
-                        page_reviews = parse_reviews(raw)
-                    if page_reviews:
-                        break
-                except Exception:
-                    continue
-            if not page_reviews:
-                empty_streak += 1
-                if empty_streak >= 2:
-                    break
-                continue
-
-            before = len(reviews_by_id)
-            for r in page_reviews:
-                reviews_by_id[r["id"]] = r
-            added = len(reviews_by_id) - before
-            print(f"REVIEWS_DEBUG: page {page} added={added}, total={len(reviews_by_id)}")
-            if added == 0:
-                empty_streak += 1
-                if empty_streak >= 2:
-                    break
-            else:
-                empty_streak = 0
 
     return list(reviews_by_id.values()), rating, declared_reviews
 
@@ -285,14 +217,12 @@ def parse_orders_rows(chunk_html: str) -> list[dict]:
         price = clean_text(price_m.group(1)) if price_m else ""
         key = oid or make_hash("ord", title, status, price)
 
-        orders.append(
-            {
-                "id": key,
-                "title": title[:180],
-                "status": status[:40],
-                "price": price[:30],
-            }
-        )
+        orders.append({
+            "id": key,
+            "title": title[:180],
+            "status": status[:40],
+            "price": price[:30],
+        })
     return orders
 
 
@@ -319,17 +249,17 @@ def extract_next_cursor(page_html: str) -> tuple[str, str, str]:
     return cursor_key, cursor_val, csrf
 
 
-def fetch_all_orders(golden_key: str) -> list[dict]:
+def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
     if not golden_key:
         print("ORDERS_DEBUG: no golden_key")
-        return []
+        return [], False
 
     orders_by_id: dict[str, dict] = {}
     first_html = http_request("https://funpay.com/orders/trade", golden_key)
     has_login = "auth/login" in first_html or "Вход" in first_html[:4000]
     print(f"ORDERS_DEBUG: batch 1 len={len(first_html)}, has_login_form={has_login}")
     if has_login:
-        return []
+        return [], False
 
     first_batch = parse_orders_rows(first_html)
     for o in first_batch:
@@ -338,31 +268,47 @@ def fetch_all_orders(golden_key: str) -> list[dict]:
 
     cursor_key, cursor_val, csrf = extract_next_cursor(first_html)
     seen_cursors: set[str] = set()
-    used_post = False
+    rate_limited = False
     empty_streak = 0
 
     batch = 2
     while batch <= MAX_BATCHES and cursor_val and cursor_val not in seen_cursors:
         seen_cursors.add(cursor_val)
-        used_post = True
-        time.sleep(REQUEST_DELAY)
-        form = {cursor_key or "continue": cursor_val}
-        if csrf:
-            form["csrf_token"] = csrf
-        payload = urlencode(form).encode("utf-8")
-        try:
-            raw = http_request(
-                "https://funpay.com/orders/trade",
-                golden_key,
-                method="POST",
-                data=payload,
-                extra_headers={
-                    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                    "X-Requested-With": "XMLHttpRequest",
-                },
-            )
-        except Exception as exc:
-            print(f"ORDERS_DEBUG: post batch {batch} error: {exc}")
+        wait = REQUEST_DELAY
+        raw = ""
+        success = False
+
+        for attempt in range(3):
+            time.sleep(wait)
+            form = {cursor_key or "continue": cursor_val}
+            if csrf:
+                form["csrf_token"] = csrf
+            payload = urlencode(form).encode("utf-8")
+            try:
+                raw = http_request(
+                    "https://funpay.com/orders/trade",
+                    golden_key,
+                    method="POST",
+                    data=payload,
+                    extra_headers={
+                        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                        "X-Requested-With": "XMLHttpRequest",
+                    },
+                )
+                success = True
+                break
+            except HTTPError as exc:
+                print(f"ORDERS_DEBUG: post batch {batch} attempt {attempt+1} HTTP {exc.code}")
+                if exc.code == 428:
+                    rate_limited = True
+                    wait *= 2.5
+                    continue
+                break
+            except Exception as exc:
+                print(f"ORDERS_DEBUG: post batch {batch} error: {exc}")
+                break
+
+        if not success:
             break
 
         chunk_html = raw
@@ -399,30 +345,7 @@ def fetch_all_orders(golden_key: str) -> list[dict]:
         cursor_val = next_cursor
         batch += 1
 
-    if not used_post and len(orders_by_id) >= 50:
-        empty_streak = 0
-        for page in range(2, MAX_BATCHES + 1):
-            time.sleep(REQUEST_DELAY)
-            try:
-                raw = http_request(f"https://funpay.com/orders/trade?page={page}", golden_key)
-            except Exception:
-                break
-            batch_orders = parse_orders_rows(raw)
-            if not batch_orders:
-                break
-            before = len(orders_by_id)
-            for o in batch_orders:
-                orders_by_id[o["id"]] = o
-            added = len(orders_by_id) - before
-            print(f"ORDERS_DEBUG: page {page} parsed={len(batch_orders)}, added={added}, total_unique={len(orders_by_id)}")
-            if added == 0:
-                empty_streak += 1
-                if empty_streak >= 2:
-                    break
-            else:
-                empty_streak = 0
-
-    return list(orders_by_id.values())
+    return list(orders_by_id.values()), rate_limited
 
 
 def merge_items(old_list: list[dict], new_list: list[dict], keys: tuple[str, ...]) -> list[dict]:
@@ -488,33 +411,34 @@ def main() -> None:
     old_orders = existing.get("orders", []) if isinstance(existing.get("orders"), list) else []
 
     new_reviews, rating, declared_reviews = fetch_reviews(PROFILE_ID, GOLDEN_KEY)
-    reviews = merge_items(old_reviews, new_reviews, ("author", "date", "text"))
+    reviews = merge_items(old_reviews, new_reviews, ("author", "date", "text")) or old_reviews
 
-    new_orders = fetch_all_orders(GOLDEN_KEY)
-    orders = merge_items(old_orders, new_orders, ("title", "status", "price"))
-
-    # Не затираем историю, если FunPay отдал пустой ответ из-за антибота/куки
-    if not reviews and old_reviews:
-        reviews = old_reviews
-    if not orders and old_orders:
-        orders = old_orders
+    new_orders, orders_rate_limited = fetch_all_orders(GOLDEN_KEY)
+    orders = merge_items(old_orders, new_orders, ("title", "status", "price")) or old_orders
 
     sold_by_item, sales_summary = build_sales_stats(orders, existing.get("soldByItem", []))
 
     reviews_count = max(
         len(reviews),
         declared_reviews or 0,
-        int(existing.get("reviewsCount") or 0) if not new_reviews else len(reviews),
+        int(existing.get("reviewsCount") or 0),
     )
+
+    # Нижняя оценка всех заказов: не ниже собранных, не ниже накопленного счётчика,
+    # не ниже отзывов и ручной базы (если FunPay режет пагинацию по 428)
     orders_count = max(
         len(orders),
-        int(existing.get("ordersCount") or 0) if not new_orders else len(orders),
+        reviews_count,
+        BASE_ORDERS_OFFSET,
+        int(existing.get("ordersCount") or 0),
     )
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "profileId": PROFILE_ID,
         "ordersCount": orders_count,
+        "ordersCollected": len(orders),
+        "ordersPartial": bool(orders_rate_limited),
         "reviewsCount": reviews_count,
         "declaredReviewsCount": declared_reviews,
         "rating": rating or existing.get("rating", "5.0"),
@@ -527,7 +451,10 @@ def main() -> None:
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"Updated {OUT_PATH}: {len(reviews)} reviews (count={reviews_count}), {len(orders)} orders (count={orders_count})")
+    print(
+        f"Updated {OUT_PATH}: reviews={len(reviews)} (count={reviews_count}), "
+        f"orders_collected={len(orders)} (count={orders_count}, rate_limited={orders_rate_limited})"
+    )
 
 
 if __name__ == "__main__":
