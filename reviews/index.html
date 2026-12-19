@@ -20,7 +20,9 @@
 .metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.metric{background:#111;border:1px solid var(--line);border-radius:16px;padding:20px}.metric strong{display:block;font-size:clamp(26px,3.2vw,38px);letter-spacing:-.05em;margin-bottom:6px}.metric span{font-size:12px;color:var(--muted)}
 .block{padding:28px 0 36px;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin-bottom:18px;flex-wrap:wrap}.section-head h2{font-size:24px;letter-spacing:-.04em;margin:0}.section-head p{margin:0;color:#969696;font-size:13px}
 .items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.item{background:#111;border:1px solid var(--line);border-radius:16px;padding:20px}.item strong{display:block;font-size:16px;margin-bottom:8px}.item .count{font-size:26px;font-weight:800;letter-spacing:-.04em}.item .share{font-size:12px;color:var(--muted);margin-top:4px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.filter-btn{padding:9px 15px;border-radius:11px;border:1px solid #2e2e2e;background:#141414;color:#b5b5b5;font-size:13px;font-weight:650;transition:background .2s,color .2s,border-color .2s}.filter-btn:hover{background:#222;color:#fff}.filter-btn.active{background:#f5f5f5;color:#080808;border-color:#f5f5f5}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.filters,.sort-bar{display:flex;gap:8px;flex-wrap:wrap}
+.filter-btn{padding:9px 15px;border-radius:11px;border:1px solid #2e2e2e;background:#141414;color:#b5b5b5;font-size:13px;font-weight:650;transition:background .2s,color .2s,border-color .2s}.filter-btn:hover{background:#222;color:#fff}.filter-btn.active{background:#f5f5f5;color:#080808;border-color:#f5f5f5}
 .reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:#111;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}.meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);flex-wrap:wrap}.card p{margin:0;font-size:14px;line-height:1.6;color:#ececec;white-space:pre-wrap;word-break:break-word}
 .reply-box{border-left:2px solid #444;padding:8px 12px;background:#151515;border-radius:0 10px 10px 0;font-size:13px;line-height:1.5;color:#c9c9c9;white-space:pre-wrap;word-break:break-word}.reply-box strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#8e8e8e;margin-bottom:3px}
 .card-footer{margin-top:auto;padding-top:8px;border-top:1px solid #ffffff0d;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#9b9b9b}.badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.subtag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:8px;background:#181818;border:1px solid #2c2c2c;color:#e2e2e2;font-weight:600}.price-tag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:8px;background:#1d1d1d;border:1px solid #3a3a3a;color:#f5f5f5;font-weight:700}
@@ -93,7 +95,14 @@
 </section>
 <section class="block">
   <div class="section-head"><h2>Отзывы покупателей</h2><p id="reviewsSub">Фильтрация по категории</p></div>
-  <div class="filters" id="filters"></div>
+  <div class="toolbar">
+    <div class="filters" id="filters"></div>
+    <div class="sort-bar" id="sortBar">
+      <button class="filter-btn active" type="button" data-sort="recent">Недавние</button>
+      <button class="filter-btn" type="button" data-sort="newest">Сначала новые</button>
+      <button class="filter-btn" type="button" data-sort="oldest">Сначала старые</button>
+    </div>
+  </div>
   <div class="reviews" id="reviews"></div>
   <div class="pager-wrap" id="pager"></div>
 </section>
@@ -123,7 +132,7 @@
   }
   const BASE_CATEGORIES=["Telegram","Discord","Roblox"];
   const PAGE_SIZE=50;
-  const MAX_REVIEWS=null; // поставь 300, если нужен лимит на последние 300 отзывов
+  const MAX_REVIEWS=null;
   const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
   const fmtNum=(val,partial)=>val===null||val===undefined||val===""?"—":`${val}${partial?"+":""}`;
 
@@ -161,9 +170,9 @@
   const detectProductName=r=>{
     const raw=pickRawItem(r);
     const hint=`${raw} ${r?.text||""} ${pickReply(r)}`.toLowerCase();
+    if(/(stars|звёзд|звезд)/i.test(hint))return "Stars";
     if(/(nitro|нитро)/i.test(hint))return "Nitro";
     if(/(boost|буст)/i.test(hint))return "Буст";
-    if(/(stars|звёзд|звезд)/i.test(hint))return "Звёзды";
     if(/(premium|премиум)/i.test(hint))return "Premium";
     if(/(аккаунт|account|accs|акк)/i.test(hint))return "Аккаунты";
     if(raw.includes(",")){
@@ -229,15 +238,15 @@
     return null;
   };
 
-  const sortNewestFirst=list=>list
-    .map((r,idx)=>({r,idx,ts:parseDateScore(r.date)}))
-    .sort((a,b)=>{
-      if(a.ts!==null&&b.ts!==null&&b.ts!==a.ts)return b.ts-a.ts;
+  const sortReviews=(list,mode)=>{
+    if(mode==="recent")return [...list];
+    return list.map((r,idx)=>({r,idx,ts:parseDateScore(r.date)})).sort((a,b)=>{
+      if(a.ts!==null&&b.ts!==null&&b.ts!==a.ts)return mode==="oldest"?a.ts-b.ts:b.ts-a.ts;
       if(a.ts!==null&&b.ts===null)return -1;
       if(a.ts===null&&b.ts!==null)return 1;
-      return a.idx-b.idx;
-    })
-    .map(x=>x.r);
+      return mode==="oldest"?b.idx-a.idx:a.idx-b.idx;
+    }).map(x=>x.r);
+  };
 
   const dedupeById=list=>{
     const seen=new Set();
@@ -278,7 +287,7 @@
     }));
   };
 
-  let allReviews=[],activeItem="Все",visibleCount=PAGE_SIZE;
+  let allReviews=[],totalCacheCount=0,activeItem="Все",activeSort="recent",visibleCount=PAGE_SIZE;
 
   const getCategoryList=counts=>{
     const dynamicCats=Object.keys(counts)
@@ -307,12 +316,13 @@
   };
 
   const renderReviews=()=>{
-    const list=activeItem==="Все"
+    const filtered=activeItem==="Все"
       ?allReviews
       :allReviews.filter(r=>detectPlatform(r)===activeItem);
-    const slice=list.slice(0,visibleCount);
-    document.getElementById("reviewsSub").textContent=list.length
-      ?`Показано ${slice.length} из ${list.length} текстовых отзывов`
+    const sorted=sortReviews(filtered,activeSort);
+    const slice=sorted.slice(0,visibleCount);
+    document.getElementById("reviewsSub").textContent=sorted.length
+      ?`Показано ${slice.length} из ${sorted.length} текстовых отзывов (всего в кэше: ${totalCacheCount})`
       :"В этой категории пока нет текстовых отзывов";
     document.getElementById("reviews").innerHTML=slice.length
       ?slice.map(r=>{
@@ -330,9 +340,9 @@
           <p>${esc(cleanText(r.text||""))}</p>
           ${replyHtml}
           <div class="card-footer">
-            <span>Категория: ${esc(cat)}</span>
+            <span>Товар: ${esc(product)}</span>
             <div class="badges">
-              <span class="subtag">${esc(product)}</span>
+              <span class="subtag">${esc(cat)}</span>
               <span class="price-tag">${esc(price)}</span>
             </div>
           </div>
@@ -341,8 +351,8 @@
       :`<article class="card"><p>Текстовых отзывов в категории «${esc(activeItem)}» пока нет.</p></article>`;
 
     const pager=document.getElementById("pager");
-    if(list.length>visibleCount){
-      const rest=list.length-visibleCount;
+    if(sorted.length>visibleCount){
+      const rest=sorted.length-visibleCount;
       pager.innerHTML=`<button class="btn btn-secondary" type="button" id="loadMoreBtn">Показать ещё (осталось ${rest})</button>`;
       document.getElementById("loadMoreBtn").addEventListener("click",()=>{
         visibleCount+=PAGE_SIZE;
@@ -353,14 +363,21 @@
     }
   };
 
+  document.querySelectorAll("#sortBar button").forEach(b=>b.addEventListener("click",()=>{
+    activeSort=b.dataset.sort;
+    document.querySelectorAll("#sortBar button").forEach(x=>x.classList.toggle("active",x===b));
+    visibleCount=PAGE_SIZE;
+    renderReviews();
+  }));
+
   renderFilters();
   fetch("/funpay-stats.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
     if(!d)throw new Error("no json");
     const ordersVal=d.closedOrdersCount??d.ordersCount??d.ordersCollected??0;
     const rawReviews=Array.isArray(d.reviews)?d.reviews:[];
-    const reviewsVal=d.reviewsCount??rawReviews.length??0;
+    totalCacheCount=d.reviewsCount??rawReviews.length??0;
     document.getElementById("orders").textContent=fmtNum(ordersVal,Boolean(d.ordersPartial));
-    document.getElementById("reviewsCount").textContent=fmtNum(reviewsVal,Boolean(d.reviewsPartial));
+    document.getElementById("reviewsCount").textContent=fmtNum(totalCacheCount,Boolean(d.reviewsPartial));
     document.getElementById("rating").textContent=d.rating||"5.0";
     const meta=[`Профиль #${d.profileId||"8106160"}`,`Обновлено: ${d.updatedAt||"кэш"}`];
     if(d.closedOrdersCount!==undefined)meta.push(`закрытых: ${d.closedOrdersCount}`);
@@ -372,8 +389,8 @@
     document.getElementById("itemsSub").textContent=soldSum?`По выборке из ${soldSum} заказов`:`Разбивка из кэша`;
     document.getElementById("items").innerHTML=sold.map(x=>`<div class="item"><strong>${esc(x.title)}</strong><div class="count">${esc(x.count)} шт.</div><div class="share">Доля: ${esc(x.share||"—")}</div></div>`).join("");
 
-    const sorted=sortNewestFirst(dedupeById(rawReviews));
-    allReviews=typeof MAX_REVIEWS==="number"?sorted.slice(0,MAX_REVIEWS):sorted;
+    const deduped=dedupeById(rawReviews);
+    allReviews=typeof MAX_REVIEWS==="number"?deduped.slice(0,MAX_REVIEWS):deduped;
     renderFilters();
     renderReviews();
   }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить /funpay-stats.json";});
