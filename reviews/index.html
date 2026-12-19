@@ -156,7 +156,7 @@
       ?`Показано ${slice.length} из ${list.length} текстовых отзывов`
       :"В этой категории пока нет текстовых отзывов";
     document.getElementById("reviews").innerHTML=slice.length
-      ?slice.map(r=>`<article class="card"><div class="meta"><span>${esc(r.author||"Покупатель")} • ${esc(normCat(r.item))}</span><span>${"★".repeat(Math.min(5,Math.max(1,Number(r.stars)||5)))} • ${esc(r.date||"")}</span></div><p>${esc(r.text||"")}</p></article>`).join("")
+      ?slice.map(r=>`<article class="card"><div class="meta"><span>${esc(r.author||"Покупатель")} • ${esc(normCat(r.item))}</span><span>${"★".repeat(Math.min(5,Math.max(1,Number(r.stars)||5)))}${r.date?` • ${esc(r.date)}`:""} • ${esc(r.date||"")}</span></div><p>${esc(r.text||"")}</p></article>`).join("")
       :`<article class="card"><p>Текстовых отзывов в категории «${esc(activeItem)}» пока нет.</p></article>`;
 
     const pager=document.getElementById("pager");
