@@ -304,7 +304,9 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
             or re.search(r'class="[^"]*review-item-order[^"]*"[^>]*>(.*?)</div>', block, re.S)
         )
         reply_m = (
-            re.search(r'class="[^"]*review-item-reply[^"]*"[^>]*>(.*?)</div>', block, re.S)
+            re.search(r'class="[^"]*review-item-answer[^"]*"[^>]*>\s*<div[^>]*>(.*?)</div>', block, re.S)
+            or re.search(r'class="[^"]*review-item-answer[^"]*"[^>]*>(.*?)</div>', block, re.S)
+            or re.search(r'class="[^"]*review-item-reply[^"]*"[^>]*>(.*?)</div>', block, re.S)
             or re.search(r'class="[^"]*review-reply[^"]*"[^>]*>(.*?)</div>', block, re.S)
         )
         date_m = re.search(r'class="[^"]*review-item-date[^"]*"[^>]*>(.*?)</div>', block, re.S)
@@ -314,7 +316,7 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
         author = clean(author_m.group(1)) if author_m else "??????????"
         text = clean(text_m.group(1)) if text_m else ""
         item = clean(item_m.group(1)) if item_m else ""
-        reply = clean(reply_m.group(1)) if reply_m else ""
+        reply = clean(re.sub(r"<br\s*/?>", " ", reply_m.group(1), flags=re.I)) if reply_m else ""
         date_str = clean(date_m.group(1)) if date_m else ""
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
         rid = rid_m.group(1) if rid_m else f"{author}|{date_str}|{text[:40]}|{idx}"
