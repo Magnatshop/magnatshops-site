@@ -120,7 +120,7 @@
     }
   }
   const CATEGORIES=["Все","Telegram Stars","Discord Boost","Прочие товары"];
-  const PAGE_SIZE=20;
+  const PAGE_SIZE=50;
   const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
   const fmtNum=(val,partial)=>val===null||val===undefined||val===""?"—":`${val}${partial?"+":""}`;
   const normCat=item=>{
@@ -128,6 +128,11 @@
     if(v==="telegram stars"||v==="звёзды telegram"||v==="звезды telegram")return "Telegram Stars";
     if(v==="discord boost"||v==="буст discord")return "Discord Boost";
     return "Прочие товары";
+  };
+  const pickAuthor=r=>{
+    const raw=r?.author??r?.user??r?.username??r?.buyer??r?.nick??r?.name??"";
+    const clean=String(raw).trim();
+    return clean||"Покупатель";
   };
   const parseDateScore=raw=>{
     if(!raw)return null;
@@ -181,7 +186,7 @@
       ?slice.map(r=>{
         const stars="★".repeat(Math.min(5,Math.max(1,Number(r.stars)||5)));
         const datePart=r.date?` • ${esc(r.date)}`:"";
-        return `<article class="card"><div class="meta"><span>${esc(r.author||"Покупатель")} • ${esc(normCat(r.item))}</span><span>${stars}${datePart}</span></div><p>${esc(r.text||"")}</p></article>`;
+        return `<article class="card"><div class="meta"><span>${esc(pickAuthor(r))} • ${esc(normCat(r.item))}</span><span>${stars}${datePart}</span></div><p>${esc(r.text||"")}</p></article>`;
       }).join("")
       :`<article class="card"><p>Текстовых отзывов в категории «${esc(activeItem)}» пока нет.</p></article>`;
 
