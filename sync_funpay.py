@@ -398,10 +398,6 @@ def main() -> None:
         req(f"{BASE_URL}/", referer=BASE_URL)
         exp_code, exp_html = req(f"{BASE_URL}/exports/", referer=BASE_URL)
         csrf = get_csrf_token(str(exp_html)) if exp_code == 200 else ""
-        print(f"EXPORTS_PAGE: status={exp_code}, has_csrf={bool(csrf)}")
-        if not csrf and exp_code == 200:
-            hints = re.findall(r'[^<>\n]{0,40}csrf[^<>\n]{0,40}', html.unescape(str(exp_html)), re.I)
-            print("CSRF_HINTS:", hints[:5])
         if csrf:
             created: list[str] = []
             try:
@@ -410,6 +406,8 @@ def main() -> None:
                 export_source = "live_export"
             except Exception as exc:
                 print(f"EXPORT_SKIP: {type(exc).__name__}: {exc}")
+        else:
+            print(f"EXPORT_NO_CSRF: status={exp_code}, using local/cache fallback")
 
     if export_source == "none":
         saved_file = find_saved_export_file()
