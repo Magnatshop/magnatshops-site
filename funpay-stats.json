@@ -1,13 +1,13 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 18:52 UTC",
+  "updatedAt": "2026-12-19 18:58 UTC",
   "rating": "5.0",
   "exportSource": "file:orders_seller_latest.jsonl",
   "ordersCount": 1396,
   "closedOrdersCount": 1396,
   "refundsCount": 295,
   "ordersCollected": 1728,
-  "reviewsCount": 516,
+  "reviewsCount": 115,
   "ordersPartial": false,
   "reviewsPartial": false,
   "soldByItem": [
@@ -16311,6 +16311,8 @@
     {
       "id": "KQU795ZT",
       "title": "🤖 [АВТОВЫДАЧА 24/7] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+2 ЧАСА ЗА ОТЗЫВ] 🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 10 шт., @neZimakotik",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "9.9",
       "currency": "RUB",
@@ -16319,6 +16321,8 @@
     {
       "id": "S31DP1MF",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT)] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+2 ЧАСА ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., wasab1",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "1.98",
       "currency": "RUB",
@@ -16327,6 +16331,8 @@
     {
       "id": "BYCD2W9U",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., iLazero777",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "15.0",
       "currency": "RUB",
@@ -16335,6 +16341,8 @@
     {
       "id": "MHRUYE34",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., immortaL_guy777",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "9.0",
       "currency": "RUB",
@@ -16343,6 +16351,8 @@
     {
       "id": "LL89AU2J",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., ca",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "6.0",
       "currency": "RUB",
@@ -16351,6 +16361,8 @@
     {
       "id": "R89UZGNE",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵, VIP-сервер, 1 шт., DJsigma1x1x1x1Hacker",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "60.0",
       "currency": "RUB",
@@ -16359,6 +16371,8 @@
     {
       "id": "P9ZGS2X3",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., MagBat",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "9.0",
       "currency": "RUB",
@@ -16367,6 +16381,8 @@
     {
       "id": "JQA2R4JY",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 12 шт., makso_525252",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "36.0",
       "currency": "RUB",
@@ -16375,6 +16391,8 @@
     {
       "id": "J218CUL5",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., sadskgojjnfdsoigf",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "3.0",
       "currency": "RUB",
@@ -16383,6 +16401,8 @@
     {
       "id": "QTS2B6AR",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16391,6 +16411,8 @@
     {
       "id": "KVEBHUGW",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., makso_525252",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "3.0",
       "currency": "RUB",
@@ -16399,6 +16421,8 @@
     {
       "id": "XABS3EFN",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16407,6 +16431,8 @@
     {
       "id": "QTSSLXKQ",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16415,6 +16441,8 @@
     {
       "id": "AC1SP3HC",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16423,6 +16451,8 @@
     {
       "id": "KV1EVK4B",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16431,6 +16461,8 @@
     {
       "id": "YB1FNS9H",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16439,6 +16471,8 @@
     {
       "id": "WLBTR382",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16447,6 +16481,8 @@
     {
       "id": "RQPMDTGB",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16455,6 +16491,8 @@
     {
       "id": "CC7ZUAXG",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16463,6 +16501,8 @@
     {
       "id": "R1A72Z99",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16471,6 +16511,8 @@
     {
       "id": "ZN1Z2S91",
       "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "item": "Discord, Nitro",
+      "category": "Discord, Nitro",
       "status": "закрыт",
       "amount": "91.0",
       "currency": "RUB",
@@ -16479,6 +16521,8 @@
     {
       "id": "MNV1CZ3K",
       "title": "🤤 BUNNY TRALALA 270К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "21.0",
       "currency": "RUB",
@@ -16487,6 +16531,8 @@
     {
       "id": "QA7WTR6V",
       "title": "🤤 TRALALERO TRALALA 50К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "5.0",
       "currency": "RUB",
@@ -16495,6 +16541,8 @@
     {
       "id": "R6X8K5FC",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., SteeLABrianrot85",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "2.0",
       "currency": "RUB",
@@ -16503,6 +16551,8 @@
     {
       "id": "HMPRP512",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., eeee12_111",
+      "item": "Roblox, War Tycoon",
+      "category": "Roblox, War Tycoon",
       "status": "закрыт",
       "amount": "5.0",
       "currency": "RUB",
@@ -16511,6 +16561,8 @@
     {
       "id": "SEWWRUKJ",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., лв",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "3.0",
       "currency": "RUB",
@@ -16519,6 +16571,8 @@
     {
       "id": "VLKB8WYY",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., MabiLa882",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "2.0",
       "currency": "RUB",
@@ -16527,6 +16581,8 @@
     {
       "id": "YVQQ3LJV",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., georgii55557",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "10.0",
       "currency": "RUB",
@@ -16535,6 +16591,8 @@
     {
       "id": "K74C56B2",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., pvp_motya",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "5.0",
       "currency": "RUB",
@@ -16543,6 +16601,8 @@
     {
       "id": "ALUFK5SV",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., Six seven",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "10.0",
       "currency": "RUB",
@@ -16551,6 +16611,8 @@
     {
       "id": "Y36BJVX4",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., dsawdq2214235",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "2.0",
       "currency": "RUB",
@@ -16559,6 +16621,8 @@
     {
       "id": "HP5R3A94",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., makso_525252",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "10.0",
       "currency": "RUB",
@@ -16567,6 +16631,8 @@
     {
       "id": "PT9VU91A",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 12 шт., Mirm3035",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "12.0",
       "currency": "RUB",
@@ -16575,6 +16641,8 @@
     {
       "id": "GZTJWEAD",
       "title": "💸ИГРОВАЯ ВАЛЮТА💸 ЦЕНА ЗА 100M$, Валюта, 5 шт., TeLegramstarshop",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "2.5",
       "currency": "RUB",
@@ -16583,6 +16651,8 @@
     {
       "id": "G7G53L15",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵, VIP-сервер, 1 шт., KiLer74386473",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "24.0",
       "currency": "RUB",
@@ -16591,6 +16661,8 @@
     {
       "id": "DA59V7BN",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., Лыдыдвдв",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "закрыт",
       "amount": "1.0",
       "currency": "RUB",
@@ -16599,6 +16671,8 @@
     {
       "id": "ZNK8FNJA",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., TeLegramstarshop",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "1.0",
       "currency": "RUB",
@@ -16607,6 +16681,8 @@
     {
       "id": "HTT2K126",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., ProCLawVenom",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "1.0",
       "currency": "RUB",
@@ -16615,6 +16691,8 @@
     {
       "id": "JDBLX6WT",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 6 шт., TeLegramstarshop",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "6.0",
       "currency": "RUB",
@@ -16623,6 +16701,8 @@
     {
       "id": "GDVC7W11",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., Magnat12_fupay",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "5.0",
       "currency": "RUB",
@@ -16631,6 +16711,8 @@
     {
       "id": "MAJW2866",
       "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., Magnat12_fupay",
+      "item": "Roblox, Steal a Brainrot",
+      "category": "Roblox, Steal a Brainrot",
       "status": "открыт",
       "amount": "10.0",
       "currency": "RUB",
@@ -16639,6 +16721,8 @@
     {
       "id": "E1ZB5N83",
       "title": "50 звёзд, По username, Mag_nat1",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "100.0",
       "currency": "RUB",
@@ -16647,6 +16731,8 @@
     {
       "id": "XR2KC1TX",
       "title": "RUB🔥, По логину🔥, 60 шт., mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "65.4",
       "currency": "RUB",
@@ -16655,6 +16741,8 @@
     {
       "id": "ULYN7JSA",
       "title": "RUB🔥, По логину🔥, 65 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "70.85",
       "currency": "RUB",
@@ -16663,6 +16751,8 @@
     {
       "id": "A2QZGVY2",
       "title": "RUB🔥, По логину🔥, 80 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "87.2",
       "currency": "RUB",
@@ -16671,6 +16761,8 @@
     {
       "id": "HP16UCNW",
       "title": "RUB🔥, По логину🔥, 50 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "54.5",
       "currency": "RUB",
@@ -16679,6 +16771,8 @@
     {
       "id": "MCAJHXD7",
       "title": "RUB🔥, По логину🔥, 30 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "32.7",
       "currency": "RUB",
@@ -16687,6 +16781,8 @@
     {
       "id": "F6SZ597X",
       "title": "RUB🔥, По логину🔥, 20 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "21.8",
       "currency": "RUB",
@@ -16695,6 +16791,8 @@
     {
       "id": "UETXYBGH",
       "title": "RUB🔥, По логину🔥, 15 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "16.35",
       "currency": "RUB",
@@ -16703,6 +16801,8 @@
     {
       "id": "A9MLC34D",
       "title": "RUB🔥, По логину🔥, 10 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "10.9",
       "currency": "RUB",
@@ -16711,6 +16811,8 @@
     {
       "id": "JZPZXJ7P",
       "title": "RUB🔥, По логину🔥, 9 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "9.81",
       "currency": "RUB",
@@ -16719,6 +16821,8 @@
     {
       "id": "WS7GU1W6",
       "title": "RUB🔥, По логину🔥, 1 шт., Mag_nat5",
+      "item": "Steam, Пополнение",
+      "category": "Steam, Пополнение",
       "status": "открыт",
       "amount": "1.09",
       "currency": "RUB",
@@ -16727,6 +16831,8 @@
     {
       "id": "CMK58JA6",
       "title": "50 звёзд, По username, Mag_nat1",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "100.0",
       "currency": "RUB",
@@ -16735,6 +16841,8 @@
     {
       "id": "F737LKAE",
       "title": "50 звёзд, По username, Mag_nat1",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "100.0",
       "currency": "RUB",
@@ -16743,6 +16851,8 @@
     {
       "id": "PNQP2CWS",
       "title": "50 звёзд, По username, Mag_nat1",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "100.0",
       "currency": "RUB",
@@ -16751,6 +16861,8 @@
     {
       "id": "X3XJMWPS",
       "title": "150 звёзд, По username, @zanesenYirecviemom",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16759,6 +16871,8 @@
     {
       "id": "DFPHTVPL",
       "title": "Другое количество, 51 звёзд, По username, Mag_nat1",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "100.0",
       "currency": "RUB",
@@ -16767,6 +16881,8 @@
     {
       "id": "D6NA2GVW",
       "title": "Другое количество, 51 звёзд, По username, Mag_nat1",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "100.0",
       "currency": "RUB",
@@ -16775,6 +16891,8 @@
     {
       "id": "CEKTM7KJ",
       "title": "100 звёзд, По username, @Khimatow",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "135.0",
       "currency": "RUB",
@@ -16783,6 +16901,8 @@
     {
       "id": "GQ4FMC6S",
       "title": "150 звёзд, По username, @zanecenYiRekviem",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16791,6 +16911,8 @@
     {
       "id": "KGMJ7BKC",
       "title": "250 звёзд, По username, arzik32",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "337.5",
       "currency": "RUB",
@@ -16799,6 +16921,8 @@
     {
       "id": "WS58AKB2",
       "title": "100 звёзд, По username, @wishe_dee",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "135.0",
       "currency": "RUB",
@@ -16807,6 +16931,8 @@
     {
       "id": "EP27HNPZ",
       "title": "100 звёзд, По username, @HGRWQS",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "135.0",
       "currency": "RUB",
@@ -16815,6 +16941,8 @@
     {
       "id": "HMS2KREX",
       "title": "50 звёзд, По username, @mavr_vor",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "67.5",
       "currency": "RUB",
@@ -16823,6 +16951,8 @@
     {
       "id": "MTHA8ARR",
       "title": "500 звёзд, По username, @mavr_vor",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "675.0",
       "currency": "RUB",
@@ -16831,6 +16961,8 @@
     {
       "id": "MWN64AVA",
       "title": "250 звёзд, По username, @kr69099",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "337.5",
       "currency": "RUB",
@@ -16839,6 +16971,8 @@
     {
       "id": "EWDXDSRS",
       "title": "150 звёзд, По username, nik_0990",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16847,6 +16981,8 @@
     {
       "id": "P8V4DK8Q",
       "title": "150 звёзд, По username, @TyLerderden200",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16855,6 +16991,8 @@
     {
       "id": "B641SDB2",
       "title": "150 звёзд, По username, @wicixai",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16863,6 +17001,8 @@
     {
       "id": "H1J2MUB8",
       "title": "150 звёзд, По username, @Ssswweq",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16871,6 +17011,8 @@
     {
       "id": "ZBXW6VS7",
       "title": "150 звёзд, По username, @saviikkk",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16879,6 +17021,8 @@
     {
       "id": "W9JEJM1N",
       "title": "150 звёзд, По username, @hahahahahapeLsinciki",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16887,6 +17031,8 @@
     {
       "id": "G764GPDX",
       "title": "150 звёзд, По username, @Simikvxkx",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16895,6 +17041,8 @@
     {
       "id": "VWU74TPZ",
       "title": "250 звёзд, По username, @bayerhosteL",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "337.5",
       "currency": "RUB",
@@ -16903,6 +17051,8 @@
     {
       "id": "WJCM7Z4A",
       "title": "100 звёзд, По username, @HGRWQS",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "135.0",
       "currency": "RUB",
@@ -16911,6 +17061,8 @@
     {
       "id": "TNZDFW9K",
       "title": "100 звёзд, По username, @erne77st",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "135.0",
       "currency": "RUB",
@@ -16919,6 +17071,8 @@
     {
       "id": "RY1JUBD6",
       "title": "200 звёзд, По username, @niCEM3N",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -16927,6 +17081,8 @@
     {
       "id": "CV65F6AD",
       "title": "200 звёзд, По username, @Dokse1r",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -16935,6 +17091,8 @@
     {
       "id": "QUFHA1J7",
       "title": "150 звёзд, По username, @rezpts190",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16943,6 +17101,8 @@
     {
       "id": "A5E49WKV",
       "title": "250 звёзд, По username, @esxda2",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "337.5",
       "currency": "RUB",
@@ -16951,6 +17111,8 @@
     {
       "id": "JY5B977X",
       "title": "150 звёзд, По username, @AXYELA777",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16959,6 +17121,8 @@
     {
       "id": "QY44XUQG",
       "title": "150 звёзд, По username, @Bounty1352",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -16967,6 +17131,8 @@
     {
       "id": "K3P97VQZ",
       "title": "300 звёзд, По username, @Gagunishe",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "405.0",
       "currency": "RUB",
@@ -16975,6 +17141,8 @@
     {
       "id": "RXU43AQH",
       "title": "200 звёзд, По username, @Ghost_Shadow_11",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -16983,6 +17151,8 @@
     {
       "id": "NNAXT97R",
       "title": "200 звёзд, По username, @a1m4888",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -16991,6 +17161,8 @@
     {
       "id": "N2Q4H5WW",
       "title": "300 звёзд, По username, LportaLL",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "открыт",
       "amount": "405.0",
       "currency": "RUB",
@@ -16999,6 +17171,8 @@
     {
       "id": "Y23LK7NR",
       "title": "150 звёзд, По username, @qiszcm",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -17007,6 +17181,8 @@
     {
       "id": "D9S3LS3B",
       "title": "150 звёзд, По username, @mixsizq",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -17015,6 +17191,8 @@
     {
       "id": "DYLTNPWL",
       "title": "200 звёзд, По username, Artyusha777",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17023,6 +17201,8 @@
     {
       "id": "X2KGZDNJ",
       "title": "250 звёзд, По username, mirir114",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "337.5",
       "currency": "RUB",
@@ -17031,6 +17211,8 @@
     {
       "id": "JWVTSEL2",
       "title": "200 звёзд, По username, pimpachimpa",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17039,6 +17221,8 @@
     {
       "id": "KLGJ8XTX",
       "title": "200 звёзд, По username, @KCRUHSKA",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17047,6 +17231,8 @@
     {
       "id": "L1DVESAD",
       "title": "300 звёзд, По username, @NOGDiL",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "405.0",
       "currency": "RUB",
@@ -17055,6 +17241,8 @@
     {
       "id": "T9MT9AJX",
       "title": "200 звёзд, По username, @erne77st",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17063,6 +17251,8 @@
     {
       "id": "QWRZV6VE",
       "title": "200 звёзд, По username, @Harumics",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17071,6 +17261,8 @@
     {
       "id": "EFXUKQHD",
       "title": "200 звёзд, По username, @s1mpLed1ma",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17079,6 +17271,8 @@
     {
       "id": "V42MEP33",
       "title": "200 звёзд, По username, @ALeksandriuss777",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17087,6 +17281,8 @@
     {
       "id": "M7MK2EMB",
       "title": "200 звёзд, По username, @Harumics",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17095,6 +17291,8 @@
     {
       "id": "MBE4L8UC",
       "title": "200 звёзд, По username, antibuka_ww",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "270.0",
       "currency": "RUB",
@@ -17103,6 +17301,8 @@
     {
       "id": "FYHSL9R7",
       "title": "150 звёзд, По username, @MikLi567",
+      "item": "Telegram, Звёзды",
+      "category": "Telegram, Звёзды",
       "status": "закрыт",
       "amount": "202.5",
       "currency": "RUB",
@@ -17125,14 +17325,6 @@
       "stars": 5,
       "date": "",
       "text": "топ"
-    },
-    {
-      "id": "Покупатель||Топ|9",
-      "author": "Покупатель",
-      "item": "Прочие товары",
-      "stars": 5,
-      "date": "",
-      "text": "Топ"
     },
     {
       "id": "Покупатель||W|13",
@@ -17215,14 +17407,6 @@
       "text": "Имба"
     },
     {
-      "id": "Покупатель||топ|61",
-      "author": "Покупатель",
-      "item": "Прочие товары",
-      "stars": 5,
-      "date": "",
-      "text": "топ"
-    },
-    {
       "id": "Покупатель||Все быстро, авто выдача на высоте|64",
       "author": "Покупатель",
       "item": "Прочие товары",
@@ -17239,36 +17423,12 @@
       "text": "Легенда"
     },
     {
-      "id": "Покупатель||Топ|76",
-      "author": "Покупатель",
-      "item": "Прочие товары",
-      "stars": 5,
-      "date": "",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель||Топ|80",
-      "author": "Покупатель",
-      "item": "Прочие товары",
-      "stars": 5,
-      "date": "",
-      "text": "Топ"
-    },
-    {
       "id": "Покупатель||Ай лев|84",
       "author": "Покупатель",
       "item": "Прочие товары",
       "stars": 5,
       "date": "",
       "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель||быстро|88",
-      "author": "Покупатель",
-      "item": "Прочие товары",
-      "stars": 5,
-      "date": "",
-      "text": "быстро"
     },
     {
       "id": "Покупатель||Хуйня магазин, берите выдают быстро очен|92",
@@ -17295,47 +17455,7 @@
       "text": "Продрвец топ пользуюсь 3 раз ваще имба"
     },
     {
-      "id": "Kaakak228|25 апреля в 18:55, 8 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|1",
-      "author": "Kaakak228",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "25 апреля в 18:55, 8 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Kaakak228|25 апреля в 18:55, 8 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|2",
-      "author": "Kaakak228",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "25 апреля в 18:55, 8 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Kaakak228|25 апреля в 18:55, 8 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|3",
-      "author": "Kaakak228",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "25 апреля в 18:55, 8 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Kaakak228|25 апреля в 18:55, 8 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|4",
-      "author": "Kaakak228",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "25 апреля в 18:55, 8 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
       "id": "BibaBobaX|25 апреля в 18:55, 8 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|5",
-      "author": "BibaBobaX",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "25 апреля в 18:55, 8 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "BibaBobaX|25 апреля в 18:55, 8 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|6",
       "author": "BibaBobaX",
       "item": "Roblox",
       "stars": 5,
@@ -17359,47 +17479,7 @@
       "text": "Продрвец топ пользуюсь 3 раз ваще имба"
     },
     {
-      "id": "BibaBobaX|21 апреля в 10:27, 8 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|9",
-      "author": "BibaBobaX",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 10:27, 8 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
       "id": "BibaBobaX|21 апреля в 10:27, 8 месяцев назад|топ|10",
-      "author": "BibaBobaX",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 10:27, 8 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "BibaBobaX|21 апреля в 10:27, 8 месяцев назад|топ|11",
-      "author": "BibaBobaX",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 10:27, 8 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "BibaBobaX|21 апреля в 10:27, 8 месяцев назад|топ|12",
-      "author": "BibaBobaX",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 10:27, 8 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "BibaBobaX|21 апреля в 10:27, 8 месяцев назад|топ|13",
-      "author": "BibaBobaX",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 10:27, 8 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "BibaBobaX|21 апреля в 10:27, 8 месяцев назад|топ|14",
       "author": "BibaBobaX",
       "item": "Discord",
       "stars": 5,
@@ -17415,14 +17495,6 @@
       "text": "топ"
     },
     {
-      "id": "DeMarco10|21 апреля в 10:27, 8 месяцев назад|топ|16",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 10:27, 8 месяцев назад",
-      "text": "топ"
-    },
-    {
       "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|топ|17",
       "author": "DeMarco10",
       "item": "Discord",
@@ -17431,87 +17503,7 @@
       "text": "топ"
     },
     {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|топ|18",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|топ|19",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|Топ|20",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|Топ|21",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|Топ|22",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|Топ|23",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|Топ|24",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|Топ|25",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "DeMarco10|21 апреля в 7:29, 8 месяцев назад|Топ|26",
-      "author": "DeMarco10",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
       "id": "mot9k|21 апреля в 7:29, 8 месяцев назад|Топ|27",
-      "author": "mot9k",
-      "item": "Discord",
-      "stars": 5,
-      "date": "21 апреля в 7:29, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "mot9k|21 апреля в 7:29, 8 месяцев назад|Топ|28",
       "author": "mot9k",
       "item": "Discord",
       "stars": 5,
@@ -17535,63 +17527,7 @@
       "text": "Топ"
     },
     {
-      "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|Топ|31",
-      "author": "mot9k",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "Топ"
-    },
-    {
       "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|W|32",
-      "author": "mot9k",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|W|33",
-      "author": "mot9k",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|W|34",
-      "author": "mot9k",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|W|35",
-      "author": "mot9k",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|W|36",
-      "author": "mot9k",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|W|37",
-      "author": "mot9k",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "mot9k|18 апреля в 21:38, 8 месяцев назад|W|38",
       "author": "mot9k",
       "item": "Roblox",
       "stars": 5,
@@ -17607,31 +17543,7 @@
       "text": "W"
     },
     {
-      "id": "Telegramstarshop|18 апреля в 21:38, 8 месяцев назад|W|40",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 21:38, 8 месяцев назад",
-      "text": "W"
-    },
-    {
       "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|W|41",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|W|42",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|W|43",
       "author": "Telegramstarshop",
       "item": "Roblox",
       "stars": 5,
@@ -17647,63 +17559,7 @@
       "text": "Спасибо все прошло отлично"
     },
     {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|45",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|46",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|47",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|48",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|49",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Telegramstarshop|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|50",
-      "author": "Telegramstarshop",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
       "id": "ASASIN6273|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|51",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 19:01, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 19:01, 8 месяцев назад|Спасибо все прошло отлично|52",
       "author": "ASASIN6273",
       "item": "Roblox",
       "stars": 5,
@@ -17719,71 +17575,7 @@
       "text": "Спасибо все прошло отлично"
     },
     {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Спасибо все прошло отлично|54",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Спасибо все прошло отлично|55",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
       "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|56",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|57",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|58",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|59",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|60",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|61",
-      "author": "ASASIN6273",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "ASASIN6273|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|62",
       "author": "ASASIN6273",
       "item": "Roblox",
       "stars": 5,
@@ -17799,31 +17591,7 @@
       "text": "Топ и продавец топ"
     },
     {
-      "id": "Ragim516735|18 апреля в 14:04, 8 месяцев назад|Топ и продавец топ|64",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 14:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
       "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Топ и продавец топ|65",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Топ и продавец топ|66",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Топ и продавец топ|67",
       "author": "Ragim516735",
       "item": "Roblox",
       "stars": 5,
@@ -17839,63 +17607,7 @@
       "text": "Лучший,даже бонус дал"
     },
     {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|69",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|70",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|71",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|72",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|73",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Ragim516735|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|74",
-      "author": "Ragim516735",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
       "id": "Cookieshops|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|75",
-      "author": "Cookieshops",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "18 апреля в 10:04, 8 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Cookieshops|18 апреля в 10:04, 8 месяцев назад|Лучший,даже бонус дал|76",
       "author": "Cookieshops",
       "item": "Roblox",
       "stars": 5,
@@ -17919,63 +17631,7 @@
       "text": "Лучший,даже бонус дал"
     },
     {
-      "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Лучший,даже бонус дал|79",
-      "author": "Cookieshops",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
       "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Пасибо|80",
-      "author": "Cookieshops",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Пасибо|81",
-      "author": "Cookieshops",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Пасибо|82",
-      "author": "Cookieshops",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Пасибо|83",
-      "author": "Cookieshops",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Пасибо|84",
-      "author": "Cookieshops",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Пасибо|85",
-      "author": "Cookieshops",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Cookieshops|13 октября 2025 в 12:30, год назад|Пасибо|86",
       "author": "Cookieshops",
       "item": "Telegram",
       "stars": 5,
@@ -17991,31 +17647,7 @@
       "text": "Пасибо"
     },
     {
-      "id": "Mavrvor|13 октября 2025 в 12:30, год назад|Пасибо|88",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "13 октября 2025 в 12:30, год назад",
-      "text": "Пасибо"
-    },
-    {
       "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Пасибо|89",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Пасибо|90",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Пасибо|91",
       "author": "Mavrvor",
       "item": "Telegram",
       "stars": 5,
@@ -18031,63 +17663,7 @@
       "text": "Все класс"
     },
     {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Все класс|93",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Все класс|94",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Все класс|95",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Все класс|96",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Все класс|97",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Mavrvor|26 сентября 2025 в 21:21, год назад|Все класс|98",
-      "author": "Mavrvor",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Все класс"
-    },
-    {
       "id": "sdsdsdasdasd22|26 сентября 2025 в 21:21, год назад|Все класс|99",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:21, год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:21, год назад|Все класс|100",
       "author": "sdsdsdasdasd22",
       "item": "Telegram",
       "stars": 5,
@@ -18103,71 +17679,7 @@
       "text": "Все класс"
     },
     {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|Все класс|102",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|Все класс|103",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "Все класс"
-    },
-    {
       "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|СПС топ|104",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|СПС топ|105",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|СПС топ|106",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|СПС топ|107",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|СПС топ|108",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|СПС топ|109",
-      "author": "sdsdsdasdasd22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "sdsdsdasdasd22|26 сентября 2025 в 21:00, год назад|СПС топ|110",
       "author": "sdsdsdasdasd22",
       "item": "Telegram",
       "stars": 5,
@@ -18183,31 +17695,7 @@
       "text": "СПС топ"
     },
     {
-      "id": "Vertubass001|26 сентября 2025 в 21:00, год назад|СПС топ|112",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 21:00, год назад",
-      "text": "СПС топ"
-    },
-    {
       "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|СПС топ|113",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|СПС топ|114",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|СПС топ|115",
       "author": "Vertubass001",
       "item": "Telegram",
       "stars": 5,
@@ -18223,63 +17711,7 @@
       "text": "быстро"
     },
     {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|быстро|117",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|быстро|118",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|быстро|119",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|быстро|120",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|быстро|121",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Vertubass001|26 сентября 2025 в 20:57, год назад|быстро|122",
-      "author": "Vertubass001",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "быстро"
-    },
-    {
       "id": "Ment1koo|26 сентября 2025 в 20:57, год назад|быстро|123",
-      "author": "Ment1koo",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 20:57, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Ment1koo|26 сентября 2025 в 20:57, год назад|быстро|124",
       "author": "Ment1koo",
       "item": "Telegram",
       "stars": 5,
@@ -18295,71 +17727,7 @@
       "text": "быстро"
     },
     {
-      "id": "Ment1koo|26 сентября 2025 в 19:35, год назад|быстро|126",
-      "author": "Ment1koo",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 19:35, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Ment1koo|26 сентября 2025 в 19:35, год назад|быстро|127",
-      "author": "Ment1koo",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 19:35, год назад",
-      "text": "быстро"
-    },
-    {
       "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|kaif|152",
-      "author": "KyoskoShop",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|kaif|153",
-      "author": "KyoskoShop",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|kaif|154",
-      "author": "KyoskoShop",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|kaif|155",
-      "author": "KyoskoShop",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|kaif|156",
-      "author": "KyoskoShop",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|kaif|157",
-      "author": "KyoskoShop",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|kaif|158",
       "author": "KyoskoShop",
       "item": "Telegram",
       "stars": 5,
@@ -18375,87 +17743,7 @@
       "text": "kaif"
     },
     {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|kaif|160",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|kaif|161",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|kaif|162",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|kaif|163",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "kaif"
-    },
-    {
       "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|Имба|164",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|Имба|165",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|Имба|166",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|Имба|167",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|Имба|168",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|Имба|169",
-      "author": "Katsuro052",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Katsuro052|26 сентября 2025 в 18:51, год назад|Имба|170",
       "author": "Katsuro052",
       "item": "Telegram",
       "stars": 5,
@@ -18471,31 +17759,7 @@
       "text": "Имба"
     },
     {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:51, год назад|Имба|172",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:51, год назад",
-      "text": "Имба"
-    },
-    {
       "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|Имба|173",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|Имба|174",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|Имба|175",
       "author": "Ggpokerok2003",
       "item": "Telegram",
       "stars": 5,
@@ -18511,87 +17775,7 @@
       "text": "топ"
     },
     {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|топ|177",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|топ|178",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|топ|179",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|топ|180",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|топ|181",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Ggpokerok2003|26 сентября 2025 в 18:50, год назад|топ|182",
-      "author": "Ggpokerok2003",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
       "id": "Muradk22|26 сентября 2025 в 18:50, год назад|топ|183",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|топ|184",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|топ|185",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|топ|186",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|топ|187",
       "author": "Muradk22",
       "item": "Telegram",
       "stars": 5,
@@ -18607,71 +17791,7 @@
       "text": "Все быстро, авто выдача на высоте"
     },
     {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|189",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|190",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|191",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Muradk22|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|192",
-      "author": "Muradk22",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
       "id": "Arbuzik829|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|193",
-      "author": "Arbuzik829",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Arbuzik829|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|194",
-      "author": "Arbuzik829",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Arbuzik829|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|195",
-      "author": "Arbuzik829",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Arbuzik829|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|196",
-      "author": "Arbuzik829",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:50, год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Arbuzik829|26 сентября 2025 в 18:50, год назад|Все быстро, авто выдача на высоте|197",
       "author": "Arbuzik829",
       "item": "Telegram",
       "stars": 5,
@@ -18687,63 +17807,7 @@
       "text": "Легенда"
     },
     {
-      "id": "Oalio58|26 сентября 2025 в 18:43, год назад|Легенда|211",
-      "author": "Oalio58",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:43, год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Oalio58|26 сентября 2025 в 18:43, год назад|Легенда|212",
-      "author": "Oalio58",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:43, год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Oalio58|26 сентября 2025 в 18:43, год назад|Легенда|213",
-      "author": "Oalio58",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:43, год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Oalio58|26 сентября 2025 в 18:43, год назад|Легенда|214",
-      "author": "Oalio58",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:43, год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Oalio58|26 сентября 2025 в 18:43, год назад|Легенда|215",
-      "author": "Oalio58",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:43, год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Oalio58|26 сентября 2025 в 18:43, год назад|Легенда|216",
-      "author": "Oalio58",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:43, год назад",
-      "text": "Легенда"
-    },
-    {
       "id": "s1mpled1ma|26 сентября 2025 в 18:43, год назад|Легенда|217",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:43, год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:43, год назад|Легенда|218",
       "author": "s1mpled1ma",
       "item": "Telegram",
       "stars": 5,
@@ -18759,71 +17823,7 @@
       "text": "Легенда"
     },
     {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Легенда|220",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Легенда|221",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Легенда"
-    },
-    {
       "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Топ|222",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Топ|223",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Топ|224",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Топ|225",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Топ|226",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Топ|227",
-      "author": "s1mpled1ma",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "s1mpled1ma|26 сентября 2025 в 18:42, год назад|Топ|228",
       "author": "s1mpled1ma",
       "item": "Telegram",
       "stars": 5,
@@ -18839,87 +17839,7 @@
       "text": "Топ"
     },
     {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 18:42, год назад|Топ|230",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 18:42, год назад",
-      "text": "Топ"
-    },
-    {
       "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|231",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|232",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|233",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|234",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|235",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|236",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|237",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|238",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|239",
-      "author": "GCSHKINSHEAT5",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "GCSHKINSHEAT5|26 сентября 2025 в 17:44, год назад|Топ|240",
       "author": "GCSHKINSHEAT5",
       "item": "Telegram",
       "stars": 5,
@@ -18935,31 +17855,7 @@
       "text": "Топ"
     },
     {
-      "id": "Klaustt|26 сентября 2025 в 17:44, год назад|Топ|242",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:44, год назад",
-      "text": "Топ"
-    },
-    {
       "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Топ|243",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Топ|244",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Топ|245",
       "author": "Klaustt",
       "item": "Telegram",
       "stars": 5,
@@ -18975,63 +17871,7 @@
       "text": "Ай лев"
     },
     {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Ай лев|247",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Ай лев|248",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Ай лев|249",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Ай лев|250",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Ай лев|251",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Klaustt|26 сентября 2025 в 17:21, год назад|Ай лев|252",
-      "author": "Klaustt",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Ай лев"
-    },
-    {
       "id": "ABSENT7|26 сентября 2025 в 17:21, год назад|Ай лев|253",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:21, год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:21, год назад|Ай лев|254",
       "author": "ABSENT7",
       "item": "Telegram",
       "stars": 5,
@@ -19047,71 +17887,7 @@
       "text": "Ай лев"
     },
     {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|Ай лев|256",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|Ай лев|257",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "Ай лев"
-    },
-    {
       "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|быстро|258",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|быстро|259",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|быстро|260",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|быстро|261",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|быстро|262",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|быстро|263",
-      "author": "ABSENT7",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "ABSENT7|26 сентября 2025 в 17:12, год назад|быстро|264",
       "author": "ABSENT7",
       "item": "Telegram",
       "stars": 5,
@@ -19127,31 +17903,7 @@
       "text": "быстро"
     },
     {
-      "id": "DivanLcola|26 сентября 2025 в 17:12, год назад|быстро|266",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:12, год назад",
-      "text": "быстро"
-    },
-    {
       "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|быстро|267",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|быстро|268",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|быстро|269",
       "author": "DivanLcola",
       "item": "Telegram",
       "stars": 5,
@@ -19167,63 +17919,7 @@
       "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
     },
     {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|271",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|272",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|273",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|274",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|275",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "DivanLcola|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|276",
-      "author": "DivanLcola",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
       "id": "Smesh1285|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|277",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 17:00, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 17:00, год назад|Хуйня магазин, берите выдают быстро очен|278",
       "author": "Smesh1285",
       "item": "Telegram",
       "stars": 5,
@@ -19239,71 +17935,7 @@
       "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
     },
     {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Хуйня магазин, берите выдают быстро очен|280",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Хуйня магазин, берите выдают быстро очен|281",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
       "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Все быстро|282",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Все быстро|283",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Все быстро|284",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Все быстро|285",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Все быстро|286",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Все быстро|287",
-      "author": "Smesh1285",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Smesh1285|26 сентября 2025 в 15:48, год назад|Все быстро|288",
       "author": "Smesh1285",
       "item": "Telegram",
       "stars": 5,
@@ -19319,14 +17951,6 @@
       "text": "Все быстро"
     },
     {
-      "id": "Покупатель|26 сентября 2025 в 15:48, год назад|Все быстро|290",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "26 сентября 2025 в 15:48, год назад",
-      "text": "Все быстро"
-    },
-    {
       "id": "Покупатель||Все быстро|291",
       "author": "Покупатель",
       "item": "Telegram",
@@ -19335,71 +17959,7 @@
       "text": "Все быстро"
     },
     {
-      "id": "Покупатель||Все быстро|292",
-      "author": "Покупатель",
-      "item": "Прочие товары",
-      "stars": 5,
-      "date": "",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Покупатель||Все быстро|293",
-      "author": "Покупатель",
-      "item": "Прочие товары",
-      "stars": 5,
-      "date": "",
-      "text": "Все быстро"
-    },
-    {
       "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|0",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|1",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|2",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|3",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|4",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|5",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|6",
       "author": "Покупатель",
       "item": "Roblox",
       "stars": 5,
@@ -19415,14 +17975,6 @@
       "text": "Продрвец топ пользуюсь 3 раз ваще имба"
     },
     {
-      "id": "Покупатель|7 месяцев назад|Продрвец топ пользуюсь 3 раз ваще имба|8",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
-    },
-    {
       "id": "Покупатель|7 месяцев назад|топ|9",
       "author": "Покупатель",
       "item": "Discord",
@@ -19431,151 +17983,7 @@
       "text": "топ"
     },
     {
-      "id": "Покупатель|7 месяцев назад|топ|10",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|топ|11",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|топ|12",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|топ|13",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|топ|14",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|топ|15",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|топ|16",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|топ|17",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|18",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|19",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|20",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|21",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|22",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|23",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|24",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|25",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|26",
-      "author": "Покупатель",
-      "item": "Discord",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
       "id": "Покупатель|7 месяцев назад|Топ|27",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ|28",
       "author": "Покупатель",
       "item": "Roblox",
       "stars": 5,
@@ -19591,167 +17999,7 @@
       "text": "W"
     },
     {
-      "id": "Покупатель|7 месяцев назад|W|30",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|31",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|32",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|33",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|34",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|35",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|36",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|37",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|38",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|W|39",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "W"
-    },
-    {
       "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|40",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|41",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|42",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|43",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|44",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|45",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|46",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|47",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|48",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|49",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Спасибо все прошло отлично"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Спасибо все прошло отлично|50",
       "author": "Покупатель",
       "item": "Roblox",
       "stars": 5,
@@ -19767,143 +18015,7 @@
       "text": "Топ и продавец топ"
     },
     {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|52",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|53",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|54",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|55",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|56",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|57",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|58",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|59",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|60",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Топ и продавец топ|61",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Топ и продавец топ"
-    },
-    {
       "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|62",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|63",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|64",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|65",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|66",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|67",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|68",
-      "author": "Покупатель",
-      "item": "Roblox",
-      "stars": 5,
-      "date": "7 месяцев назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
-      "id": "Покупатель|7 месяцев назад|Лучший,даже бонус дал|69",
       "author": "Покупатель",
       "item": "Roblox",
       "stars": 5,
@@ -19927,95 +18039,7 @@
       "text": "Лучший,даже бонус дал"
     },
     {
-      "id": "Покупатель|Год назад|Лучший,даже бонус дал|72",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Лучший,даже бонус дал"
-    },
-    {
       "id": "Покупатель|Год назад|Пасибо|73",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|74",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|75",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|76",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|77",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|78",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|79",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|80",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|81",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|82",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Пасибо"
-    },
-    {
-      "id": "Покупатель|Год назад|Пасибо|83",
       "author": "Покупатель",
       "item": "Telegram",
       "stars": 5,
@@ -20031,167 +18055,7 @@
       "text": "Все класс"
     },
     {
-      "id": "Покупатель|Год назад|Все класс|85",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|86",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|87",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|88",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|89",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|90",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|91",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|92",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|93",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
-      "id": "Покупатель|Год назад|Все класс|94",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все класс"
-    },
-    {
       "id": "Покупатель|Год назад|СПС топ|95",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|96",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|97",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|98",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|99",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|100",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|101",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|102",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|103",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|104",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "СПС топ"
-    },
-    {
-      "id": "Покупатель|Год назад|СПС топ|105",
       "author": "Покупатель",
       "item": "Telegram",
       "stars": 5,
@@ -20207,167 +18071,7 @@
       "text": "быстро"
     },
     {
-      "id": "Покупатель|Год назад|быстро|107",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|108",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|109",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|110",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|111",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|112",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|113",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|114",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|115",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|116",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
       "id": "Покупатель|Год назад|kaif|139",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|140",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|141",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|142",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|143",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|144",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|145",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|146",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|147",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|148",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "kaif"
-    },
-    {
-      "id": "Покупатель|Год назад|kaif|149",
       "author": "Покупатель",
       "item": "Telegram",
       "stars": 5,
@@ -20383,167 +18087,7 @@
       "text": "Имба"
     },
     {
-      "id": "Покупатель|Год назад|Имба|151",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|152",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|153",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|154",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|155",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|156",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|157",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|158",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|159",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
-      "id": "Покупатель|Год назад|Имба|160",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Имба"
-    },
-    {
       "id": "Покупатель|Год назад|топ|161",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|162",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|163",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|164",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|165",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|166",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|167",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|168",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|169",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|170",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "топ"
-    },
-    {
-      "id": "Покупатель|Год назад|топ|171",
       "author": "Покупатель",
       "item": "Telegram",
       "stars": 5,
@@ -20559,332 +18103,12 @@
       "text": "Все быстро, авто выдача на высоте"
     },
     {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|173",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|174",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|175",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|176",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|177",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|178",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|179",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро, авто выдача на высоте|180",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро, авто выдача на высоте"
-    },
-    {
       "id": "Покупатель|Год назад|Легенда|192",
       "author": "Покупатель",
       "item": "Telegram",
       "stars": 5,
       "date": "Год назад",
       "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|193",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|194",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|195",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|196",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|197",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|198",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|199",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|200",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|201",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Легенда|202",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Легенда"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|203",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|204",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|205",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|206",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|207",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|208",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|209",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|210",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|211",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|212",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|213",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|214",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|215",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|216",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|217",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|218",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|219",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|220",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|221",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|222",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|223",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
-    },
-    {
-      "id": "Покупатель|Год назад|Топ|224",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Топ"
     },
     {
       "id": "Покупатель|Год назад|Ай лев|225",
@@ -20895,255 +18119,7 @@
       "text": "Ай лев"
     },
     {
-      "id": "Покупатель|Год назад|Ай лев|226",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|227",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|228",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|229",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|230",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|231",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|232",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|233",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|234",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|Ай лев|235",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Ай лев"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|236",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|237",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|238",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|239",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|240",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|241",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|242",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|243",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|244",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|245",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|быстро|246",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "быстро"
-    },
-    {
       "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|247",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|248",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|249",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|250",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|251",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|252",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|253",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|254",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|255",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|256",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Хуйня магазин, берите выдают быстро очень ставлю заслуженнын 5 заëзд"
-    },
-    {
-      "id": "Покупатель|Год назад|Хуйня магазин, берите выдают быстро очен|257",
       "author": "Покупатель",
       "item": "Telegram",
       "stars": 5,
@@ -21159,55 +18135,7 @@
       "text": "Все быстро"
     },
     {
-      "id": "Покупатель|Год назад|Все быстро|259",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро|260",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро|261",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро|262",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Покупатель|Год назад|Все быстро|263",
-      "author": "Покупатель",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро"
-    },
-    {
       "id": "Magnat12|Год назад|Все быстро|264",
-      "author": "Magnat12",
-      "item": "Telegram",
-      "stars": 5,
-      "date": "Год назад",
-      "text": "Все быстро"
-    },
-    {
-      "id": "Magnat12|Год назад|Все быстро|265",
       "author": "Magnat12",
       "item": "Telegram",
       "stars": 5,
@@ -21231,12 +18159,76 @@
       "text": "Все быстро"
     },
     {
-      "id": "Magnat12||Все быстро|268",
-      "author": "Magnat12",
-      "item": "Прочие товары",
+      "id": "Ment1koo|26 сентября 2025 в 19:35, год назад|+|128",
+      "author": "Ment1koo",
+      "item": "Telegram",
       "stars": 5,
-      "date": "",
-      "text": "Все быстро"
+      "date": "26 сентября 2025 в 19:35, год назад",
+      "text": "+"
+    },
+    {
+      "id": "A1m4ik4888|26 сентября 2025 в 19:35, год назад|+|135",
+      "author": "A1m4ik4888",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 19:35, год назад",
+      "text": "+"
+    },
+    {
+      "id": "A1m4ik4888|26 сентября 2025 в 18:53, год назад|+|137",
+      "author": "A1m4ik4888",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 18:53, год назад",
+      "text": "+"
+    },
+    {
+      "id": "A1m4ik4888|26 сентября 2025 в 18:53, год назад|💗|140",
+      "author": "A1m4ik4888",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 18:53, год назад",
+      "text": "💗"
+    },
+    {
+      "id": "KyoskoShop|26 сентября 2025 в 18:53, год назад|💗|147",
+      "author": "KyoskoShop",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 18:53, год назад",
+      "text": "💗"
+    },
+    {
+      "id": "KyoskoShop|26 сентября 2025 в 18:51, год назад|💗|149",
+      "author": "KyoskoShop",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 18:51, год назад",
+      "text": "💗"
+    },
+    {
+      "id": "Arbuzik829|26 сентября 2025 в 18:50, год назад|💗|198",
+      "author": "Arbuzik829",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 18:50, год назад",
+      "text": "💗"
+    },
+    {
+      "id": "Oalio58|26 сентября 2025 в 18:50, год назад|💗|205",
+      "author": "Oalio58",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 18:50, год назад",
+      "text": "💗"
+    },
+    {
+      "id": "Oalio58|26 сентября 2025 в 18:43, год назад|💗|207",
+      "author": "Oalio58",
+      "item": "Telegram",
+      "stars": 5,
+      "date": "26 сентября 2025 в 18:43, год назад",
+      "text": "💗"
     }
   ]
 }
