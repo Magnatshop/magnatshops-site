@@ -50,7 +50,7 @@ def req(
     url: str,
     method: str = "GET",
     form: dict | None = None,
-    referer: str = f"{BASE_URL}/orders/trade/",
+    referer: str = f"{BASE_URL}/exports/",
     binary: bool = False,
     retries: int = 3,
 ) -> tuple[int, bytes | str]:
@@ -107,16 +107,20 @@ def load_existing(path: Path) -> dict:
 
 
 def get_csrf_token(html_text: str) -> str:
-    unescaped = html.unescape(html_text or "")
-    for pat in (
-        r'"csrf-token"\s*:\s*"([^"]+)"',
-        r"'csrf-token'\s*:\s*'([^']+)'",
-        r'name=["\']csrf_token["\'][^>]*value=["\']([^"\']+)["\']',
-        r'data-csrf=["\']([^"\']+)["\']',
-    ):
-        m = re.search(pat, unescaped)
-        if m:
-            return m.group(1).strip()
+    raw = html_text or ""
+    unescaped = html.unescape(raw)
+    for text in (raw, unescaped):
+        for pat in (
+            r'data-app-data="[^"]*?csrf-token[^"]*"?[:=]&quot;([a-zA-Z0-9_-]+)&quot;',
+            r'"csrf-token"\s*:\s*"([a-zA-Z0-9_-]+)"',
+            r"'csrf-token'\s*:\s*'([a-zA-Z0-9_-]+)'",
+            r'name=["\']csrf_token["\'][^>]*value=["\']([^"\']+)["\']',
+            r'data-csrf=["\']([^"\']+)["\']',
+            r'csrfToken\s*[:=]\s*["\']([a-zA-Z0-9_-]+)["\']',
+        ):
+            m = re.search(pat, text)
+            if m:
+                return m.group(1).strip()
     return ""
 
 
@@ -392,12 +396,12 @@ def main() -> None:
 
     if not ONLY_LOCAL_EXPORT and GOLDEN_KEY and not NO_EXPORT:
         req(f"{BASE_URL}/", referer=BASE_URL)
-        code, trade_html = req(f"{BASE_URL}/orders/trade/", referer=BASE_URL)
-        csrf = get_csrf_token(str(trade_html)) if code == 200 else ""
-        if not csrf:
-            exp_code, exp_html = req(f"{BASE_URL}/exports/", referer=f"{BASE_URL}/orders/trade/")
-            csrf = get_csrf_token(str(exp_html)) if exp_code == 200 else ""
-        print(f"TRADE_PAGE: status={code}, has_csrf={bool(csrf)}")
+        exp_code, exp_html = req(f"{BASE_URL}/exports/", referer=BASE_URL)
+        csrf = get_csrf_token(str(exp_html)) if exp_code == 200 else ""
+        print(f"EXPORTS_PAGE: status={exp_code}, has_csrf={bool(csrf)}")
+        if not csrf and exp_code == 200:
+            hints = re.findall(r'[^<>\n]{0,40}csrf[^<>\n]{0,40}', html.unescape(str(exp_html)), re.I)
+            print("CSRF_HINTS:", hints[:5])
         if csrf:
             created: list[str] = []
             try:
