@@ -208,77 +208,114 @@ def is_closed_status(status: str) -> bool:
 
 
 def parse_orders_rows(chunk_html: str) -> list[dict]:
-    rows = re.findall(r'<a[^>]*class="[^"]*tc-item[^"]*"[^>]*>(.*?)</a>', chunk_html, flags=re.S)
+    """
+    FunPay marks order state primarily with CSS classes on the outer
+    <a class="tc-item ..."> element:
+      warning -> refunded, info -> paid, otherwise -> closed.
+    Do not infer the state from the visible label alone.
+    """
+    rows = re.findall(
+        r'(<a\b(?=[^>]*\bclass=["\'][^"\']*\btc-item\b[^"\']*["\'])[^>]*>)(.*?)</a\s*>',
+        chunk_html,
+        flags=re.I | re.S,
+    )
     orders: list[dict] = []
-    for row in rows:
-        oid_m = re.search(r'class="[^"]*tc-order[^"]*"[^>]*>(.*?)</div>', row, flags=re.S)
-        desc_m = re.search(r'class="[^"]*order-desc[^"]*"[^>]*>(.*?)</div>', row, flags=re.S)
-        status_m = re.search(r'class="[^"]*tc-status[^"]*"[^>]*>(.*?)</div>', row, flags=re.S)
-        price_m = re.search(r'class="[^"]*tc-price[^"]*"[^>]*>(.*?)</div>', row, flags=re.S)
+    for outer_tag, row in rows:
+        # FunPay encodes state in CSS classes on the outer order link.
+        class_m = re.search(r'class=["\']([^"\']*)["\']', outer_tag, flags=re.I)
+        outer_classes = class_m.group(1).lower() if class_m else ""
+
+        oid_m = re.search(r'class=["\'][^"\']*\btc-order\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
+        desc_m = re.search(r'class=["\'][^"\']*\border-desc\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
+        status_m = re.search(r'class=["\'][^"\']*\btc-status\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
+        price_m = re.search(r'class=["\'][^"\']*\btc-price\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
 
         oid = clean_text(oid_m.group(1)) if oid_m else ""
+        oid = oid.lstrip("#").strip()
         title = clean_text(desc_m.group(1)) if desc_m else "Заказ FunPay"
         status = clean_text(status_m.group(1)) if status_m else ""
         price = clean_text(price_m.group(1)) if price_m else ""
-        key = oid or make_hash("ord", title, status, price)
+
+        if "warning" in outer_classes:
+            state = "refunded"
+            is_closed = False
+        elif "info" in outer_classes:
+            state = "paid"
+            is_closed = False
+        else:
+            state = "closed"
+            is_closed = True
+
+        # A real order ID is the only safe deduplication key. Hashing title,
+        # status and price can collapse distinct purchases into one order.
+        if not oid:
+            print("ORDERS_DEBUG: skipped row without order ID")
+            continue
 
         orders.append({
-            "id": key,
+            "id": oid,
             "title": title[:180],
-            "status": status[:40],
+            "status": status[:40] or state,
             "price": price[:30],
-            "isClosed": is_closed_status(status),
+            "state": state,
+            "isClosed": is_closed,
         })
     return orders
 
 
 def extract_next_cursor(page_html: str) -> tuple[str, str, str]:
-    cursor_key = "continue"
     cursor_val = ""
     for pattern in (
-        r'name="continue"[^>]*value="([^"]+)"',
-        r'data-continue="([^"]+)"',
+        r'name=["\']continue["\'][^>]*value=["\']([^"\']+)',
+        r'value=["\']([^"\']+)["\'][^>]*name=["\']continue["\']',
+        r'data-continue=["\']([^"\']+)',
         r'"continue"\s*:\s*"([^"]+)"',
     ):
-        m = re.search(pattern, page_html)
+        m = re.search(pattern, page_html, flags=re.I)
         if m and m.group(1).strip():
-            cursor_val = m.group(1).strip()
+            cursor_val = html_lib.unescape(m.group(1)).strip()
             break
 
     csrf = ""
-    csrf_m = re.search(r'data-app-data="([^"]+)"', page_html)
+    csrf_m = re.search(r'data-app-data=["\']([^"\']+)["\']', page_html, flags=re.I)
     if csrf_m:
         app_raw = html_lib.unescape(csrf_m.group(1))
         cm = re.search(r'"csrf-token"\s*:\s*"([^"]+)"', app_raw)
         if cm:
             csrf = cm.group(1)
-    return cursor_key, cursor_val, csrf
+    return "continue", cursor_val, csrf
 
 
 def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
+    """Return all orders and a flag indicating that pagination was incomplete."""
     if not golden_key:
         print("ORDERS_DEBUG: no golden_key")
-        return [], False
+        return [], True
 
     orders_by_id: dict[str, dict] = {}
     first_html = http_request("https://funpay.com/orders/trade", golden_key)
-    has_login = "auth/login" in first_html or "Вход" in first_html[:4000]
-    print(f"ORDERS_DEBUG: batch 1 len={len(first_html)}, has_login_form={has_login}")
+    has_login = "auth/login" in first_html or (
+        "Вход" in first_html[:4000] and "tc-item" not in first_html[:4000]
+    )
+    print(f"ORDERS_DEBUG: first page len={len(first_html)}, login={has_login}")
     if has_login:
-        return [], False
+        return [], True
 
     first_batch = parse_orders_rows(first_html)
-    for o in first_batch:
-        orders_by_id[o["id"]] = o
-    print(f"ORDERS_DEBUG: batch 1 parsed={len(first_batch)}, total_unique={len(orders_by_id)}")
+    for order in first_batch:
+        orders_by_id[order["id"]] = order
 
-    cursor_key, cursor_val, csrf = extract_next_cursor(first_html)
+    _, cursor_val, csrf = extract_next_cursor(first_html)
     seen_cursors: set[str] = set()
-    rate_limited = False
-    empty_streak = 0
-
+    partial = False
     batch = 2
-    while batch <= MAX_BATCHES and cursor_val and cursor_val not in seen_cursors:
+
+    while cursor_val:
+        if batch > MAX_BATCHES or cursor_val in seen_cursors:
+            partial = True
+            print("ORDERS_DEBUG: pagination stopped (batch limit or repeated cursor)")
+            break
+
         seen_cursors.add(cursor_val)
         wait = REQUEST_DELAY
         raw = ""
@@ -286,16 +323,15 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
 
         for attempt in range(4):
             time.sleep(wait)
-            form = {cursor_key or "continue": cursor_val}
+            form = {"continue": cursor_val}
             if csrf:
                 form["csrf_token"] = csrf
-            payload = urlencode(form).encode("utf-8")
             try:
                 raw = http_request(
                     "https://funpay.com/orders/trade",
                     golden_key,
                     method="POST",
-                    data=payload,
+                    data=urlencode(form).encode("utf-8"),
                     extra_headers={
                         "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
                         "X-Requested-With": "XMLHttpRequest",
@@ -304,17 +340,17 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
                 success = True
                 break
             except HTTPError as exc:
-                print(f"ORDERS_DEBUG: post batch {batch} attempt {attempt+1} HTTP {exc.code}")
+                print(f"ORDERS_DEBUG: batch {batch} attempt {attempt + 1}: HTTP {exc.code}")
                 if exc.code in (428, 429):
-                    rate_limited = True
                     wait = min(wait * 2.5, 90.0)
                     continue
                 break
             except Exception as exc:
-                print(f"ORDERS_DEBUG: post batch {batch} error: {exc}")
+                print(f"ORDERS_DEBUG: batch {batch} error: {exc}")
                 break
 
         if not success:
+            partial = True
             break
 
         chunk_html = raw
@@ -324,25 +360,25 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
                 data = json.loads(raw)
                 chunk_html = str(data.get("html") or data.get("content") or "")
                 next_cursor = str(data.get("continue") or data.get("next") or "").strip()
-            except Exception:
-                chunk_html = raw
+                csrf = str(data.get("csrf-token") or csrf)
+            except (TypeError, ValueError):
+                partial = True
+                break
 
         batch_orders = parse_orders_rows(chunk_html)
         if not batch_orders:
+            # Empty response with no next cursor means normal end of history.
+            if next_cursor:
+                partial = True
             break
 
         before = len(orders_by_id)
-        for o in batch_orders:
-            orders_by_id[o["id"]] = o
-        added = len(orders_by_id) - before
-        print(f"ORDERS_DEBUG: batch {batch} parsed={len(batch_orders)}, added={added}, total_unique={len(orders_by_id)}")
-
-        if added == 0:
-            empty_streak += 1
-            if empty_streak >= 2:
-                break
-        else:
-            empty_streak = 0
+        for order in batch_orders:
+            orders_by_id[order["id"]] = order
+        print(
+            f"ORDERS_DEBUG: batch {batch} parsed={len(batch_orders)}, "
+            f"added={len(orders_by_id) - before}, unique={len(orders_by_id)}"
+        )
 
         if not next_cursor:
             _, next_cursor, next_csrf = extract_next_cursor(chunk_html)
@@ -351,7 +387,11 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
         cursor_val = next_cursor
         batch += 1
 
-    return list(orders_by_id.values()), rate_limited
+    print(
+        f"ORDERS_DEBUG: finished unique={len(orders_by_id)}, "
+        f"closed={sum(1 for x in orders_by_id.values() if x['isClosed'])}, partial={partial}"
+    )
+    return list(orders_by_id.values()), partial
 
 
 def merge_items(old_list: list[dict], new_list: list[dict], keys: tuple[str, ...]) -> list[dict]:
@@ -419,13 +459,19 @@ def main() -> None:
     new_reviews, rating, declared_reviews = fetch_reviews(PROFILE_ID, GOLDEN_KEY)
     reviews = merge_items(old_reviews, new_reviews, ("author", "date", "text")) or old_reviews
 
-    new_orders, orders_rate_limited = fetch_all_orders(GOLDEN_KEY)
+    new_orders, orders_partial = fetch_all_orders(GOLDEN_KEY)
     orders = merge_items(old_orders, new_orders, ("title", "status", "price")) or old_orders
 
-    closed_orders = [o for o in orders if o.get("isClosed") or is_closed_status(str(o.get("status", "")))]
-    scoped_orders = closed_orders if (ONLY_CLOSED and closed_orders) else orders
+    # Counts and sales breakdown are calculated from this complete fresh scan,
+    # never from accumulated old JSON data (which can preserve stale/duplicate rows).
+    fresh_closed_orders = [o for o in new_orders if o.get("isClosed")]
+    fresh_scoped_orders = fresh_closed_orders if ONLY_CLOSED else new_orders
+    closed_orders = [o for o in orders if o.get("isClosed")]
 
-    sold_by_item, sales_summary = build_sales_stats(scoped_orders, existing.get("soldByItem", []))
+    sold_by_item, sales_summary = build_sales_stats(
+        fresh_scoped_orders if not orders_partial else [],
+        existing.get("soldByItem", []),
+    )
 
     reviews_count = max(
         len(reviews),
@@ -433,13 +479,10 @@ def main() -> None:
         int(existing.get("reviewsCount") or 0),
     )
 
-    # Точное число собранных заказов в текущем scope (закрытые или все),
-    # с сохранением старого максимума только если пагинацию резало 428/429
+    # Only publish a new total when the entire order history was fetched.
+    # Otherwise keep the previous verified total and mark the result partial.
     prev_orders_count = int(existing.get("ordersCount") or 0)
-    if orders_rate_limited:
-        orders_count = max(len(scoped_orders), prev_orders_count)
-    else:
-        orders_count = len(scoped_orders) if scoped_orders else prev_orders_count
+    orders_count = prev_orders_count if orders_partial else len(fresh_scoped_orders)
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -447,7 +490,7 @@ def main() -> None:
         "ordersCount": orders_count,
         "closedOrdersCount": len(closed_orders),
         "ordersCollected": len(orders),
-        "ordersPartial": bool(orders_rate_limited),
+        "ordersPartial": bool(orders_partial),
         "reviewsCount": reviews_count,
         "declaredReviewsCount": declared_reviews,
         "rating": rating or existing.get("rating", "5.0"),
@@ -463,7 +506,7 @@ def main() -> None:
     print(
         f"Updated {OUT_PATH}: reviews={len(reviews)} (count={reviews_count}), "
         f"closed_orders={len(closed_orders)}, orders_collected={len(orders)}, "
-        f"orders_count={orders_count}, rate_limited={orders_rate_limited}"
+        f"orders_count={orders_count}, partial={orders_partial}"
     )
 
 
