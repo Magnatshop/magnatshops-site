@@ -1,6 +1,6 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 17:00 UTC",
+  "updatedAt": "2026-12-19 17:04 UTC",
   "rating": "5.0",
   "exportSource": "file:orders_seller_latest.jsonl",
   "ordersCount": 1332,
@@ -13,18 +13,18 @@
   "soldByItem": [
     {
       "title": "Telegram Stars",
-      "count": 941,
-      "share": "71%"
+      "count": 39,
+      "share": "61%"
     },
     {
       "title": "Discord Boost",
-      "count": 247,
-      "share": "19%"
+      "count": 11,
+      "share": "17%"
     },
     {
       "title": "Прочие товары",
-      "count": 144,
-      "share": "11%"
+      "count": 14,
+      "share": "22%"
     }
   ],
   "orders": [
@@ -17957,22 +17957,6 @@
       "stars": 5,
       "date": "",
       "text": "Все быстро"
-    },
-    {
-      "id": "Покупатель|||294",
-      "author": "Покупатель",
-      "item": "Заказ FunPay",
-      "stars": 5,
-      "date": "",
-      "text": ""
-    },
-    {
-      "id": "Покупатель|||295",
-      "author": "Покупатель",
-      "item": "Заказ FunPay",
-      "stars": 5,
-      "date": "",
-      "text": ""
     }
   ]
 }
