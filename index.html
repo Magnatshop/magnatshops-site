@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#090909" name="theme-color"/>
+<meta content="mag_natshop — покупка звёзд Telegram, калькулятор стоимости и поддержка." name="description"/>
+<title>mag_natshop — магазин цифровых товаров</title>
+<style>
+:root{color-scheme:dark;--bg:#090909;--surface:#101010;--surface-2:#151515;--line:#262626;--muted:#a2a2a2;--white:#f7f7f7;--radius:22px;--font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--font);-webkit-font-smoothing:antialiased;min-height:100vh}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a,button,input{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:4px}::selection{background:#eee;color:#080808}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.snowflake{position:absolute;top:-18px;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:var(--o);animation:snow var(--t) linear var(--d) infinite;will-change:transform;filter:drop-shadow(0 0 3px #ffffff30)}@keyframes snow{0%{transform:translate3d(0,-20px,0) rotate(0)}50%{transform:translate3d(var(--w),52vh,0) rotate(140deg)}100%{transform:translate3d(calc(var(--w)*-.4),calc(100vh + 36px),0) rotate(300deg)}}
+.ambient{position:absolute;top:0;left:0;right:0;height:800px;pointer-events:none;background:radial-gradient(ellipse at 42% 0%,#242424 0,transparent 58%);opacity:.65}.ambient:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(#000,transparent 80%)}
+.wrap{width:min(1120px,calc(100% - 48px));margin:0 auto;position:relative;z-index:1}.icon{width:24px;height:24px;display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.icon.brand-icon{fill:currentColor;stroke:none}.icon.small{width:17px;height:17px}.brand{display:inline-flex;align-items:center;gap:12px;flex-shrink:0}.brand-logo{width:43px;height:43px;display:grid;place-items:center;background:linear-gradient(135deg,#fff,#bfbfbf);color:#080808;border-radius:13px;box-shadow:0 4px 20px #0005}.brand-logo .icon{width:25px;height:25px;stroke-width:2}.brand-name{font-weight:770;font-size:17px;letter-spacing:-.7px}.brand-name span{color:#aaa;font-weight:600}.header{height:92px;border-bottom:1px solid #ffffff0f;display:flex;align-items:center;justify-content:space-between;gap:26px}.nav{display:flex;gap:28px;align-items:center;margin-left:auto}.nav a{font-size:13px;color:#a8a8a8;font-weight:600;transition:color .2s}.nav a:hover{color:white}.header-socials{display:flex;gap:8px}.social-icon{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:11px;background:#151515;transition:background .2s,border-color .2s,transform .2s;color:#fff}.social-icon:hover{background:#303030;border-color:#646464;transform:translateY(-2px)}.social-icon .icon{width:20px;height:20px}
+.hero{padding:64px 0 50px;display:grid;grid-template-columns:1.14fr .86fr;gap:32px;align-items:stretch}.hero-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:16px 0}.eyebrow{display:flex;align-items:center;gap:8px;color:#b8b8b8;font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin:0 0 21px}.eyebrow .icon{width:15px;height:15px;color:#fff}.hero h1{font-size:clamp(42px,5.5vw,71px);line-height:1.02;letter-spacing:-.065em;font-weight:800;margin:0 0 22px}.hero h1 span{display:block;color:#a4a4a4}.intro{font-size:17px;line-height:1.7;color:#aaa;max-width:470px;margin:0 0 30px}.cta-row{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border-radius:12px;font-size:14px;font-weight:750;border:1px solid #333;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s;min-height:52px}.btn:hover{transform:translateY(-2px)}.btn-primary{background:#f5f5f5;color:#080808;border-color:#f5f5f5;box-shadow:0 5px 25px #ffffff14}.btn-primary:hover{background:#d9d9d9;border-color:#d9d9d9;box-shadow:0 6px 25px #ffffff24}.btn-secondary{background:#151515;color:#fff}.btn-secondary:hover{background:#242424;border-color:#6a6a6a}.btn .icon{width:19px;height:19px}
+.calculator{border:1px solid #333;border-radius:var(--radius);background:linear-gradient(145deg,#191919,#101010 72%);padding:26px;box-shadow:0 16px 75px #0005;position:relative;overflow:hidden}.calculator:before{content:"";height:1px;position:absolute;left:15%;right:15%;top:0;background:linear-gradient(90deg,transparent,#ffffff70,transparent)}.calc-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:26px}.calc-heading{display:flex;gap:12px;align-items:center}.symbol{display:grid;place-items:center;background:#202020;border:1px solid #343434;border-radius:12px;color:#fafafa;width:44px;height:44px;flex:none}.calc-head h2{margin:0;font-size:19px;letter-spacing:-.5px}.calc-head p{margin:5px 0 0;font-size:12px;color:var(--muted)}.input-label{display:block;font-size:13px;font-weight:650;color:#bbb;margin-bottom:9px}.amount-field{position:relative;display:flex;align-items:center;border:1px solid #3a3a3a;border-radius:12px;background:#090909;transition:border-color .2s}.amount-field:focus-within{border-color:#b6b6b6}.amount-field input{width:100%;border:0;min-width:0;background:transparent;color:#fff;padding:15px 46px 15px 15px;font-size:22px;line-height:1.2;font-weight:720;outline:none!important;appearance:textfield;-moz-appearance:textfield}.amount-field input::-webkit-inner-spin-button,.amount-field input::-webkit-outer-spin-button{appearance:none;margin:0}.amount-field>.icon{position:absolute;right:16px;color:#a0a0a0;pointer-events:none}.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0 24px}.preset{border:1px solid #303030;border-radius:9px;background:#1a1a1a;color:#aaa;padding:9px 0;font-size:13px;font-weight:650;transition:background .2s,color .2s,border-color .2s}.preset:hover{background:#292929;color:#fff}.preset.active{border-color:#858585;color:white;background:#2e2e2e}.price-row{border-top:1px solid var(--line);padding:19px 0 20px;display:flex;justify-content:space-between;gap:12px;align-items:center}.price-label{font-size:13px;color:#b3b3b3;font-weight:550}.price{font-size:29px;font-weight:760;letter-spacing:-1.3px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.08;text-align:right}.buy{display:flex;width:100%;justify-content:space-between}.buy[aria-disabled=true]{opacity:.45;cursor:not-allowed;transform:none}.calc-note{font-size:11px;color:#949494;text-align:center;margin:14px 0 0;line-height:1.5}.calc-note .icon{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin-right:3px}
+.block{padding:30px 0 39px;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin-bottom:19px}.section-head h2{font-size:25px;letter-spacing:-.9px;margin:0}.section-head p{margin:0;color:#969696;font-size:13px}.link-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.link-card{padding:17px;border-radius:16px;background:#111;border:1px solid var(--line);display:flex;align-items:center;gap:13px;min-width:0;transition:background .2s,transform .2s,border-color .2s}.link-card:hover{background:#1b1b1b;transform:translateY(-3px);border-color:#575757}.link-card .symbol{width:43px;height:43px}.link-text{min-width:0;flex:1}.link-text strong{display:block;font-size:15px;letter-spacing:-.2px;margin-bottom:4px}.link-text small{color:#999;font-size:12px;display:block;line-height:1.4}.arrow{color:#878787;transition:transform .2s,color .2s}.link-card:hover .arrow{color:#fff;transform:translate(2px,-2px)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.feature{padding:20px;border:1px solid var(--line);border-radius:16px;background:#111}.feature .symbol{margin-bottom:18px}.feature h3{margin:0 0 7px;font-size:17px;letter-spacing:-.3px}.feature p{font-size:13px;color:#aaa;margin:0;line-height:1.65}.feature p strong{color:#efefef;font-weight:650}
+.community{display:grid;grid-template-columns:1fr 1fr;gap:12px}.community .link-card{padding:20px}.community .symbol{width:49px;height:49px;border-color:#424242;background:#242424;color:#fff}.community .brand-icon{width:27px;height:27px}.community .link-text strong{font-size:16px}.help{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#111;border:1px solid var(--line);border-radius:18px;padding:25px;margin-bottom:42px}.help-copy{display:flex;gap:15px;align-items:center}.help h2{font-size:19px;letter-spacing:-.4px;margin:0 0 6px}.help p{font-size:13px;margin:0;color:#a4a4a4;line-height:1.5}.help .btn{flex:none}.footer{border-top:1px solid #ffffff10;padding:25px 0 32px;display:flex;align-items:center;justify-content:space-between;gap:18px}.footer .brand-logo{width:34px;height:34px;border-radius:10px}.footer .brand-logo .icon{width:19px;height:19px}.footer .brand-name{font-size:15px}.footer p{font-size:12px;color:#868686;margin:0}.footer .header-socials{gap:7px}.footer .social-icon{width:34px;height:34px}.footer .social-icon .icon{width:17px;height:17px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 38px}.stat{padding:24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#191919,#101010)}.stat strong{display:block;font-size:clamp(23px,3vw,38px);letter-spacing:-.05em;margin:8px 0}.stat small,.about-copy p,.faq p{color:var(--muted);line-height:1.7}.stat .icon{color:#bbb}.about-panel{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;padding:28px;border:1px solid var(--line);border-radius:22px;background:#111}.about-copy h3{font-size:27px;margin:0 0 12px;letter-spacing:-.04em}.about-copy p{margin:0 0 12px}.about-date{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:1px solid #333;border-radius:16px;background:radial-gradient(ellipse at top,#292929,#101010);padding:24px}.about-date strong{font-size:32px;letter-spacing:-.05em;margin:10px 0}.about-date small{color:#aaa}.faq{display:grid;gap:9px}.faq details{background:#111;border:1px solid var(--line);border-radius:14px;padding:18px 20px}.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:15px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:'+';color:#aaa}.faq details[open] summary:after{content:'−'}.faq p{margin:12px 0 0;font-size:14px}.step-no{font-size:23px;font-weight:800;color:#aaa;margin-bottom:12px}.nav{gap:17px}.mobile-nav{display:none}
+.milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.milestones article{padding:24px;border:1px solid #292929;border-radius:18px;background:linear-gradient(135deg,#191919,#101010)}.milestones strong{display:block;font-size:22px;margin:12px 0 8px}.milestones p{color:#aaa;font-size:14px;line-height:1.6}.milestones small{color:#aaa;letter-spacing:.1em}
+.fp-section-card{border:1px solid #333333;border-radius:22px;background:linear-gradient(155deg,#181818 0%,#101010 58%,#0d0d0d 100%);padding:26px;box-shadow:0 16px 65px #0006;position:relative;overflow:hidden}
+.fp-section-card:before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,#ffffff55,transparent)}
+.fp-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+.fp-title-wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.fp-badge{font-size:11px;font-weight:700;padding:5px 11px;border-radius:999px;background:#1a1a1a;border:1px solid #444444;color:#f5f5f5}
+.fp-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.fp-metric{background:#111111;border:1px solid #262626;border-radius:16px;padding:16px}
+.fp-metric strong{display:block;font-size:clamp(24px,3vw,34px);letter-spacing:-.04em}
+.fp-metric span{font-size:12px;color:#a2a2a2}
+.fp-breakdown{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.fp-chip{padding:7px 12px;border-radius:11px;background:#161616;border:1px solid #2e2e2e;font-size:12px;color:#e5e7eb}
+.fp-reviews-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fp-review-card{background:#111111;border:1px solid #262626;border-radius:16px;padding:16px}
+.fp-review-meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#9ca3af;margin-bottom:8px}
+.fp-review-card p{margin:0;font-size:14px;line-height:1.55;color:#f3f4f6}
+.cursor-trail{position:fixed;inset:0;pointer-events:none;z-index:100;overflow:hidden}.cursor-trail span{position:absolute;top:0;left:0;color:#ddd;font-size:12px;opacity:0;will-change:transform,opacity;pointer-events:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:24px;padding-top:45px}.nav{display:none}.mobile-nav{display:flex;gap:8px;overflow-x:auto;padding:12px 0}.mobile-nav a{white-space:nowrap;border:1px solid var(--line);border-radius:20px;padding:8px 12px;font-size:12px;color:#bbb}}
+@media(max-width:760px){.fp-metrics,.fp-reviews-grid{grid-template-columns:1fr}}
+@media(max-width:690px){.wrap{width:calc(100% - 32px)}.header{height:73px;gap:12px}.hero{grid-template-columns:1fr;gap:23px;padding:31px 0 32px}.link-grid,.features,.community,.milestones{grid-template-columns:1fr;gap:9px}.about-panel{grid-template-columns:1fr;padding:19px}.help{flex-direction:column;align-items:stretch;padding:19px}.footer{flex-wrap:wrap}}
+
+.burger-btn{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:#151515;color:#fff;padding:0 10px;flex-shrink:0;transition:background .2s,border-color .2s}
+.burger-btn:hover{background:#282828;border-color:#666}
+.burger-btn span{display:block;width:100%;height:2px;border-radius:2px;background:currentColor}
+.drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.68);backdrop-filter:blur(6px);z-index:200;opacity:0;pointer-events:none;transition:opacity .22s}
+.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer-panel{position:fixed;top:0;right:0;bottom:0;width:min(320px,86vw);background:#0d0d0d;border-left:1px solid #2a2a2a;z-index:201;padding:24px 20px;display:flex;flex-direction:column;gap:14px;transform:translateX(100%);transition:transform .25s ease;box-shadow:-18px 0 60px rgba(0,0,0,.65)}
+.drawer-panel.open{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid #ffffff14}
+.drawer-head strong{font-size:15px}
+.drawer-close{width:36px;height:36px;border-radius:10px;border:1px solid #2d2d2d;background:#161616;color:#fff;font-size:20px;line-height:1;display:grid;place-items:center}
+.drawer-links{display:flex;flex-direction:column;gap:6px}
+.drawer-links a{padding:12px 14px;border-radius:12px;border:1px solid transparent;color:#d6d6d6;font-size:14px;font-weight:600}
+.drawer-links a:hover{background:#181818;border-color:#333;color:#fff}
+.quick-nav-bar{margin-top:28px;padding:18px 20px;border-radius:18px;background:#111;border:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.quick-nav-label{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#9c9c9c;font-weight:700}
+.quick-nav-links{display:flex;flex-wrap:wrap;gap:8px}
+.quick-nav-links a{padding:9px 14px;border-radius:11px;background:#171717;border:1px solid #2c2c2c;color:#f3f3f3;font-size:13px;font-weight:650}
+.quick-nav-links a:hover{background:#242424;border-color:#5a5a5a}
+
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<symbol id="shop" viewbox="0 0 24 24"><path d="M4 10v10h16V10M3 10l2-6h14l2 6M3 10c0 3 4 3 6 0 1 3 5 3 6 0 2 3 6 3 6 0M9 20v-6h6v6"></path></symbol>
+<symbol id="star" viewbox="0 0 24 24"><path d="m12 2.8 2.8 5.7 6.3.9-4.55 4.44 1.08 6.27L12 17.15l-5.63 2.96 1.08-6.27L2.9 9.4l6.3-.9L12 2.8Z"></path></symbol>
+<symbol id="calculator" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h1m6 0h1m-8 4h1m6 0h1m-8 3h1m6 0h1"></path></symbol>
+<symbol id="support" viewbox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 13h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm18 0h-3a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5ZM16 20c0 2-2 2-4 2"></path></symbol>
+<symbol id="review" viewbox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H5l-3 2 1.5-6A8.5 8.5 0 1 1 21 11.5Z"></path><path d="m8.6 11.5 2.2 2.2 4.6-4.6"></path></symbol>
+<symbol id="shield" viewbox="0 0 24 24"><path d="M12 22c5-2 9-5.5 9-11V5l-9-3-9 3v6c0 5.5 4 9 9 11Z"></path><path d="m8.5 12 2.3 2.3 4.7-4.7"></path></symbol>
+<symbol id="bolt" viewbox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7l1-8Z"></path></symbol>
+<symbol id="arrow" viewbox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"></path></symbol>
+<symbol id="right" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></symbol>
+<symbol id="telegram" viewbox="0 0 24 24"><path d="M21.95 3.28a1.15 1.15 0 0 0-1.17-.16L2.24 10.77c-1.25.51-1.23 1.22-.22 1.53l4.76 1.49 11.03-6.96c.52-.32.99-.14.6.21l-8.94 8.09-.34 4.9c.5 0 .72-.22 1.01-.49l2.28-2.22 4.76 3.51c.88.49 1.51.23 1.73-.82l3.2-15.09c.16-.7.05-1.29-.16-1.64Z"></path></symbol>
+<symbol id="discord" viewbox="0 0 24 24"><path d="M20.32 4.37a19.79 19.79 0 0 0-4.88-1.52 13.42 13.42 0 0 0-.63 1.3 18.27 18.27 0 0 0-5.62 0 12.64 12.64 0 0 0-.64-1.3 19.74 19.74 0 0 0-4.89 1.53C.57 8.94-.27 13.39.15 17.77a19.87 19.87 0 0 0 5.99 3.03c.48-.65.91-1.35 1.28-2.09-.7-.27-1.36-.61-1.99-1 .16-.12.32-.24.48-.37 3.84 1.78 8.01 1.78 11.81 0 .16.13.32.25.48.37-.64.39-1.3.73-2 1 .37.74.8 1.44 1.28 2.09a19.84 19.84 0 0 0 5.99-3.03c.49-5.08-.84-9.49-3.15-13.4ZM8.1 15.15c-1.17 0-2.13-1.08-2.13-2.4s.94-2.4 2.13-2.4c1.19 0 2.15 1.09 2.13 2.4 0 1.32-.94 2.4-2.13 2.4Zm7.8 0c-1.17 0-2.13-1.08-2.13-2.4s.94-2.4 2.13-2.4c1.19 0 2.15 1.09 2.13 2.4s-.94 2.4-2.13 2.4Z"></path></symbol>
+</svg>
+<div aria-hidden="true" class="ambient"></div><div aria-hidden="true" class="snow" id="snow"></div>
+<div class="wrap">
+<header class="header">
+<a aria-label="mag_natshop — главная" class="brand" href="#"><span class="brand-logo"><svg class="icon"><use href="#shop"></use></svg></span><span class="brand-name">mag_natshop</span></a>
+<nav aria-label="Навигация" class="nav"><a href="#funpay-live">FunPay</a><a href="#calculator-section">Калькулятор</a><a href="#about">О магазине</a><a href="#faq">FAQ</a><a href="#community">Сообщество</a></nav>
+<button class="burger-btn" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="header-socials"><a aria-label="Telegram-канал" class="social-icon" href="https://t.me/Mag_natshops" rel="noopener noreferrer" target="_blank" title="Telegram-канал"><svg class="icon brand-icon"><use href="#telegram"></use></svg></a><a aria-label="Discord-сервер" class="social-icon" href="https://discord.gg/dHKxeKdYKt" rel="noopener noreferrer" target="_blank" title="Discord-сервер"><svg class="icon brand-icon"><use href="#discord"></use></svg></a></div>
+</header><nav aria-label="Разделы сайта" class="mobile-nav"><a href="#funpay-live">FunPay</a><a href="#calculator-section">Калькулятор</a><a href="#about">О магазине</a><a href="#how">Как купить</a><a href="#faq">FAQ</a></nav>
+<main>
+<section aria-labelledby="hero-title" class="hero">
+<div class="hero-copy"><p class="eyebrow"><svg class="icon"><use href="#star"></use></svg> Цифровые товары • с 2023 года</p><h1 id="hero-title">Твой цифровой<span>мир.</span></h1><p class="intro">Звёзды Telegram и другие интернет-товары. Работаем с 8 августа 2023 года. Выбирай нужное и оформляй заказ удобным способом.</p><div class="cta-row"><a class="btn btn-primary" href="https://t.me/Mag_natshopbot" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#star"></use></svg> Купить звёзды <svg class="icon small"><use href="#right"></use></svg></a><a class="btn btn-secondary" href="https://t.me/Mag_natshop" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#support"></use></svg> Поддержка</a></div></div>
+<aside class="calculator" id="calculator-section" aria-label="Калькулятор звёзд">
+<div class="calc-head"><div class="calc-heading"><div class="symbol"><svg class="icon"><use href="#calculator"></use></svg></div><div><h2>Калькулятор звёзд</h2><p>1.35 ₽ за 1 звезду</p></div></div></div>
+<label class="input-label" for="stars">Количество звёзд</label>
+<div class="amount-field"><input id="stars" type="number" min="50" step="1" value="100"/><svg class="icon"><use href="#star"></use></svg></div>
+<div class="presets"><button class="preset" type="button" data-value="50">50</button><button class="preset" type="button" data-value="100">100</button><button class="preset" type="button" data-value="500">500</button><button class="preset" type="button" data-value="1000">1000</button></div>
+<div class="price-row"><span class="price-label">К оплате</span><span class="price" id="result">135,00 ₽</span></div>
+<a class="btn btn-primary buy" id="buyBtn" href="https://t.me/Mag_natshopbot?start=stars100" target="_blank" rel="noopener noreferrer"><span>Перейти в бот</span><svg class="icon small"><use href="#right"></use></svg></a>
+<p class="calc-note"><svg class="icon"><use href="#shield"></use></svg>Автоматический расчёт для оформления через Telegram</p>
+</aside>
+</section>
+<section class="block" id="funpay-live" aria-labelledby="fp-live-title">
+<div class="section-head"><h2 id="fp-live-title">Продажи и отзывы FunPay</h2><p id="fp-sync-status">Кэш витрины</p></div>
+<div class="fp-section-card">
+<div class="fp-head">
+<div class="fp-title-wrap"><strong>FunPay • Профиль #8106160</strong><span class="fp-badge">Безопасный кэш</span></div>
+<a class="btn btn-secondary" href="https://funpay.com/users/8106160/" target="_blank" rel="noopener noreferrer">Открыть профиль <svg class="icon small"><use href="#arrow"></use></svg></a>
+</div>
+<div class="fp-metrics">
+<div class="fp-metric"><strong id="fpOrders">600+</strong><span>Всего продаж</span></div>
+<div class="fp-metric"><strong id="fpReviewsCount">600+</strong><span>Отзывов покупателей</span></div>
+<div class="fp-metric"><strong id="fpRating">5.0</strong><span>Средняя оценка</span></div>
+</div>
+<div class="fp-breakdown" id="fpBreakdown"></div>
+<div class="fp-reviews-grid" id="fpReviewsGrid"></div>
+</div>
+</section>
+<div class="stats"><article class="stat"><svg class="icon"><use href="#review"></use></svg><strong>600+</strong><small>Отзывов</small></article><article class="stat"><svg class="icon"><use href="#shield"></use></svg><strong>2023</strong><small>Год основания</small></article><article class="stat"><svg class="icon"><use href="#support"></use></svg><strong>24/7</strong><small>Поддержка</small></article></div>
+<section class="block" id="about"><div class="section-head"><h2>О магазине</h2><p>История mag_natshop</p></div><div class="about-panel"><div class="about-copy"><h3>Твой магазин в цифровом мире.</h3><p>mag_natshop работает с 8 августа 2023 года. Мы занимаемся продажей различных интернет-товаров, включая звёзды Telegram.</p><p>За время работы магазин собрал более 600 отзывов. Наш приоритет — удобное оформление заказов, понятные условия и связь с покупателями.</p></div><div class="about-date"><svg class="icon"><use href="#shop"></use></svg><strong>08.08.2023</strong><small>Начало нашей истории</small></div></div></section>
+<section class="block" id="history"><div class="section-head"><h2>Наша история</h2><p>От первого дня до сегодняшнего</p></div><div class="milestones"><article><small>01 / НАЧАЛО</small><strong>8 августа 2023</strong><p>Дата основания магазина цифровых товаров.</p></article><article><small>02 / ДОВЕРИЕ</small><strong>600+ отзывов</strong><p>Опыт покупателей, с которым можно ознакомиться в наших сообществах.</p></article><article><small>03 / СЕГОДНЯ</small><strong>Цифровые товары</strong><p>Telegram Stars и другие интернет-товары. Актуальные предложения — в магазине и на FunPay.</p></article></div></section>
+<section class="block" id="how"><div class="section-head"><h2>Как купить?</h2><p>Три простых шага</p></div><div class="features"><article class="feature"><div class="step-no">01</div><h3>Выбери товар</h3><p>Открой магазин в Telegram или калькулятор звёзд.</p></article><article class="feature"><div class="step-no">02</div><h3>Оформи заказ</h3><p>Перейди в бот или на страницу товара и следуй инструкциям.</p></article><article class="feature"><div class="step-no">03</div><h3>Получи покупку</h3><p>Дождись выполнения заказа. При вопросах напиши в поддержку.</p></article></div></section>
+<section aria-labelledby="links-title" class="block"><div class="section-head"><h2 id="links-title">Полезные ссылки</h2></div><div class="link-grid">
+<a class="link-card" href="https://t.me/Mag_natshopbot" rel="noopener noreferrer" target="_blank"><span class="symbol"><svg class="icon"><use href="#star"></use></svg></span><span class="link-text"><strong>Магазин</strong><small>Покупка звёзд через бота</small></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+<a class="link-card" href="https://funpay.com/users/8106160/" rel="noopener noreferrer" target="_blank"><span class="symbol"><svg class="icon"><use href="#shop"></use></svg></span><span class="link-text"><strong>FunPay</strong><small>Наш профиль на площадке</small></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+<a class="link-card" href="https://t.me/Mag_natshops" rel="noopener noreferrer" target="_blank"><span class="symbol"><svg class="icon"><use href="#review"></use></svg></span><span class="link-text"><strong>Отзывы</strong><small>Мнения наших покупателей</small></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+<a class="link-card" href="/reviews"><span class="symbol"><svg class="icon"><use href="#star"></use></svg></span><span class="link-text"><strong>Отзывы FunPay</strong><small>Статистика и фильтры</small></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+<a class="link-card" href="/infoown"><span class="symbol"><svg class="icon"><use href="#shield"></use></svg></span><span class="link-text"><strong>О владельце</strong><small>Контакты и реквизиты (.infowner)</small></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+</div></section>
+<section aria-labelledby="advantages-title" class="block" id="advantages"><div class="section-head"><h2 id="advantages-title">Почему mag_natshop?</h2><p>Всё для удобной и быстрой покупки</p></div><div class="features">
+<article class="feature"><div class="symbol"><svg class="icon"><use href="#shield"></use></svg></div><h3>Надёжность</h3><p><strong>600+</strong> отзывов о магазине.</p></article>
+<article class="feature"><div class="symbol"><svg class="icon"><use href="#bolt"></use></svg></div><h3>Скорость</h3><p>Менее <strong>1 минуты</strong> на выполнение заказа.</p></article>
+<article class="feature"><div class="symbol"><svg class="icon"><use href="#support"></use></svg></div><h3>Поддержка 24/7</h3><p>Ответ в течение <strong>15 минут.</strong></p></article>
+</div></section>
+<section class="block" id="faq"><div class="section-head"><h2>Частые вопросы</h2><p>Полезная информация</p></div><div class="faq"><details><summary>С какого года работает магазин?</summary><p>С 8 августа 2023 года.</p></details><details><summary>Какие товары можно купить?</summary><p>Звёзды Telegram и другие интернет-товары. Актуальный ассортимент можно уточнить на FunPay или в поддержке.</p></details><details><summary>Как рассчитать стоимость звёзд?</summary><p>Введи количество в калькуляторе на сайте и перейди в бот для оформления.</p></details><details><summary>Где посмотреть отзывы?</summary><p>В нашем Telegram-канале и профиле FunPay — ссылки находятся в разделе отзывов.</p></details><details><summary>Куда обратиться с вопросом по заказу?</summary><p>Напиши в поддержку Telegram: <a href="https://t.me/Mag_natshop" rel="noopener noreferrer" target="_blank">@mag_natshop</a>.</p></details></div></section>
+<section aria-labelledby="community-title" class="block" id="community"><div class="section-head"><h2 id="community-title">Наше сообщество</h2><p>Новости, отзывы и общение</p></div><div class="community">
+<a class="link-card" href="https://t.me/Mag_natshops" rel="noopener noreferrer" target="_blank"><span class="symbol"><svg class="icon brand-icon"><use href="#telegram"></use></svg></span><span class="link-text"><strong>Telegram-канал</strong><small>@Mag_natshops</small></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+<a class="link-card" href="https://discord.gg/dHKxeKdYKt" rel="noopener noreferrer" target="_blank"><span class="symbol"><svg class="icon brand-icon"><use href="#discord"></use></svg></span><span class="link-text"><strong>Discord-сервер</strong><small>Присоединиться к сообществу</small></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+</div></section>
+<section aria-labelledby="help-title" class="help"><div class="help-copy"><div class="symbol"><svg class="icon"><use href="#support"></use></svg></div><div><h2 id="help-title">Нужна помощь?</h2><p>Наша команда поддержки всегда готова помочь.</p></div></div><a class="btn btn-secondary" href="https://t.me/Mag_natshop" rel="noopener noreferrer" target="_blank"><svg class="icon brand-icon"><use href="#telegram"></use></svg> Написать в Telegram <svg class="icon small"><use href="#arrow"></use></svg></a></section>
+</main>
+
+<div class="quick-nav-bar" aria-label="Быстрое перемещение по сайту">
+  <span class="quick-nav-label">Быстрый переход</span>
+  <div class="quick-nav-links">
+    <a href="/">Главная</a><a href="/#calculator-section">Калькулятор</a><a href="/reviews">Отзывы</a>
+    <a href="/infoown">О владельце</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
+  </div>
+</div>
+
+<footer class="footer"><a class="brand" href="#"><span class="brand-logo"><svg class="icon"><use href="#shop"></use></svg></span><span class="brand-name">mag_natshop</span></a><p>Магазин цифровых товаров</p><div class="header-socials"><a aria-label="Telegram-канал" class="social-icon" href="https://t.me/Mag_natshops" rel="noopener noreferrer" target="_blank"><svg class="icon brand-icon"><use href="#telegram"></use></svg></a><a aria-label="Discord-сервер" class="social-icon" href="https://discord.gg/dHKxeKdYKt" rel="noopener noreferrer" target="_blank"><svg class="icon brand-icon"><use href="#discord"></use></svg></a></div></footer>
+</div>
+<script>
+(()=>{
+  const snow=document.getElementById('snow');
+  const symbols=["❄","•","❅"];
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const count=innerWidth<700?12:26;
+    for(let i=0;i<count;i++){
+      const flake=document.createElement('span');flake.className='snowflake';flake.textContent=symbols[i%symbols.length];
+      const duration=12+Math.random()*18;
+      flake.style.cssText=`--x:${Math.random()*100}vw;--s:${4+Math.random()*7}px;--o:${.18+Math.random()*.38};--t:${duration}s;--d:${-Math.random()*duration}s;--w:${Math.random()*100-50}px`;
+      snow.appendChild(flake);
+    }
+  }
+  const input=document.getElementById('stars'),result=document.getElementById('result'),buy=document.getElementById('buyBtn'),presets=[...document.querySelectorAll('.preset')];
+  if(input&&result&&buy){
+    const fmt=new Intl.NumberFormat('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2});
+    function update(){
+      const n=input.valueAsNumber,valid=Number.isSafeInteger(n)&&n>0&&Number.isFinite(n*1.35);
+      result.textContent=fmt.format(valid?n*1.35:0)+' ₽';
+      buy.setAttribute('aria-disabled',String(!valid));
+      if(valid){buy.href='https://t.me/Mag_natshopbot?start=stars'+n;buy.removeAttribute('tabindex')}else{buy.removeAttribute('href');buy.setAttribute('tabindex','-1')}
+      presets.forEach(p=>{const active=valid&&Number(p.dataset.value)===n;p.classList.toggle('active',active);p.setAttribute('aria-pressed',String(active))});
+    }
+    input.addEventListener('input',update);presets.forEach(p=>p.addEventListener('click',()=>{input.value=p.dataset.value;update()}));update();
+  }
+})();
+</script>
+<script>
+(()=>{
+const fallback={updatedAt:"локальный кэш",ordersCount:600,reviewsCount:600,rating:"5.0",soldByItem:[{title:"Telegram Stars",count:420},{title:"Discord Boost",count:130}],reviews:[{author:"Покупатель",item:"Telegram Stars",stars:5,date:"недавно",text:"Быстрая выдача и вежливая поддержка."}]};
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const render=d=>{
+const o=document.getElementById("fpOrders"),r=document.getElementById("fpReviewsCount"),rt=document.getElementById("fpRating"),st=document.getElementById("fp-sync-status"),bd=document.getElementById("fpBreakdown"),rg=document.getElementById("fpReviewsGrid");
+if(o)o.textContent=d.ordersCount?`${d.ordersCount}+`:"—";
+if(r)r.textContent=d.reviewsCount?`${d.reviewsCount}+`:"—";
+if(rt)rt.textContent=d.rating||"—";
+if(st)st.textContent=`Обновлено: ${d.updatedAt||"кэш"}`;
+if(bd)bd.innerHTML=(d.soldByItem||[]).map(x=>`<span class="fp-chip">${esc(x.title)}: <b>${esc(x.count)} шт.</b></span>`).join("");
+if(rg){const list=(d.reviews||[]).slice(0,4);rg.innerHTML=list.length?list.map(item=>`<article class="fp-review-card"><div class="fp-review-meta"><span>${esc(item.author||"Покупатель")} • ${esc(item.item||"Товар")}</span><span>${"★".repeat(Math.min(5,Math.max(1,Number(item.stars)||5)))} • ${esc(item.date||"")}</span></div><p>${esc(item.text||"")}</p></article>`).join(""):`<article class="fp-review-card"><p>Отзывы появятся после обновления кэша.</p></article>`;}
+};
+render(fallback);
+fetch("./funpay-stats.json",{cache:"no-store"}).then(res=>res.ok?res.json():null).then(data=>{if(data)render({...fallback,...data});}).catch(()=>{});
+})();
+</script>
+
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+<aside class="drawer-panel" id="drawerPanel" aria-label="Навигация по сайту" aria-hidden="true">
+  <div class="drawer-head"><strong>Навигация</strong><button class="drawer-close" id="drawerClose" type="button" aria-label="Закрыть меню">×</button></div>
+  <nav class="drawer-links">
+    <a href="/">Главная</a><a href="/#calculator-section">Калькулятор звёзд</a><a href="/#funpay-live">FunPay витрина</a>
+    <a href="/reviews">Отзывы и статистика</a><a href="/infoown">О владельце (.infowner)</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
+  </nav>
+</aside>
+
+<script>
+(()=>{
+  const btn=document.getElementById('burgerBtn'),panel=document.getElementById('drawerPanel'),backdrop=document.getElementById('drawerBackdrop'),closeBtn=document.getElementById('drawerClose');
+  if(!btn||!panel||!backdrop||!closeBtn)return;
+  const setOpen=v=>{panel.classList.toggle('open',v);backdrop.classList.toggle('open',v);panel.setAttribute('aria-hidden',String(!v));backdrop.setAttribute('aria-hidden',String(!v));btn.setAttribute('aria-expanded',String(v));};
+  btn.addEventListener('click',()=>setOpen(true));closeBtn.addEventListener('click',()=>setOpen(false));backdrop.addEventListener('click',()=>setOpen(false));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
+})();
+</script>
+</body>
+</html>

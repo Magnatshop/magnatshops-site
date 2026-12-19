@@ -1,0 +1,37 @@
+{
+  "updatedAt": "2026-12-19",
+  "profileId": "8106160",
+  "ordersCount": 600,
+  "reviewsCount": 600,
+  "rating": "5.0",
+  "soldByItem": [
+    {
+      "title": "Telegram Stars",
+      "count": 420
+    },
+    {
+      "title": "Discord Boost",
+      "count": 130
+    },
+    {
+      "title": "Прочие товары",
+      "count": 50
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Покупатель",
+      "item": "Telegram Stars",
+      "stars": 5,
+      "date": "сегодня",
+      "text": "Всё пришло быстро, без лишних вопросов. Рекомендую магазин."
+    },
+    {
+      "author": "Клиент FunPay",
+      "item": "Discord Boost",
+      "stars": 5,
+      "date": "вчера",
+      "text": "Отличный сервис и поддержка, бусты активировали моментально."
+    }
+  ]
+}

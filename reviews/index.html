@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#090909" name="theme-color"/>
+<meta content="Отзывы и статистика FunPay — mag_natshop" name="description"/>
+<title>Отзывы и статистика FunPay — mag_natshop</title>
+<style>
+:root{color-scheme:dark;--bg:#090909;--surface:#101010;--surface-2:#151515;--line:#262626;--muted:#a2a2a2;--white:#f7f7f7;--radius:22px;--font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--font);-webkit-font-smoothing:antialiased;min-height:100vh}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a,button,input{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:4px}::selection{background:#eee;color:#080808}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.snowflake{position:absolute;top:-18px;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:var(--o);animation:snow var(--t) linear var(--d) infinite;will-change:transform;filter:drop-shadow(0 0 3px #ffffff30)}@keyframes snow{0%{transform:translate3d(0,-20px,0) rotate(0)}50%{transform:translate3d(var(--w),52vh,0) rotate(140deg)}100%{transform:translate3d(calc(var(--w)*-.4),calc(100vh + 36px),0) rotate(300deg)}}
+.ambient{position:absolute;top:0;left:0;right:0;height:800px;pointer-events:none;background:radial-gradient(ellipse at 42% 0%,#242424 0,transparent 58%);opacity:.65}.ambient:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(#000,transparent 80%)}
+.wrap{width:min(1120px,calc(100% - 48px));margin:0 auto;position:relative;z-index:1}.icon{width:24px;height:24px;display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.icon.brand-icon{fill:currentColor;stroke:none}.icon.small{width:17px;height:17px}.brand{display:inline-flex;align-items:center;gap:12px;flex-shrink:0}.brand-logo{width:43px;height:43px;display:grid;place-items:center;background:linear-gradient(135deg,#fff,#bfbfbf);color:#080808;border-radius:13px;box-shadow:0 4px 20px #0005}.brand-logo .icon{width:25px;height:25px;stroke-width:2}.brand-name{font-weight:770;font-size:17px;letter-spacing:-.7px}.header{height:92px;border-bottom:1px solid #ffffff0f;display:flex;align-items:center;justify-content:space-between;gap:26px}.nav{display:flex;gap:20px;align-items:center;margin-left:auto}.nav a{font-size:13px;color:#a8a8a8;font-weight:600;transition:color .2s}.nav a:hover,.nav a.active{color:white}.header-socials{display:flex;gap:8px}.social-icon{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:11px;background:#151515;transition:background .2s,border-color .2s,transform .2s;color:#fff}.social-icon:hover{background:#303030;border-color:#646464;transform:translateY(-2px)}.social-icon .icon{width:20px;height:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;border-radius:12px;font-size:14px;font-weight:750;border:1px solid #333;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s;min-height:46px}.btn:hover{transform:translateY(-2px)}.btn-primary{background:#f5f5f5;color:#080808;border-color:#f5f5f5;box-shadow:0 5px 25px #ffffff14}.btn-primary:hover{background:#d9d9d9;border-color:#d9d9d9}.btn-secondary{background:#151515;color:#fff}.btn-secondary:hover{background:#242424;border-color:#6a6a6a}.btn .icon{width:18px;height:18px}
+.page-head{padding:44px 0 26px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}.eyebrow{display:flex;align-items:center;gap:8px;color:#b8b8b8;font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin:0 0 14px}.eyebrow .icon{width:15px;height:15px;color:#fff}.page-head h1{font-size:clamp(34px,4.8vw,56px);line-height:1.04;letter-spacing:-.055em;font-weight:800;margin:0}.page-sub{margin:10px 0 0;color:#9f9f9f;font-size:14px}
+.fp-section-card{border:1px solid #333;border-radius:var(--radius);background:linear-gradient(145deg,#191919,#101010 72%);padding:26px;box-shadow:0 16px 75px #0005;position:relative;overflow:hidden;margin-bottom:24px}.fp-section-card:before{content:"";height:1px;position:absolute;left:15%;right:15%;top:0;background:linear-gradient(90deg,transparent,#ffffff70,transparent)}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.metric{background:#111;border:1px solid var(--line);border-radius:16px;padding:20px}.metric strong{display:block;font-size:clamp(26px,3.2vw,38px);letter-spacing:-.05em;margin-bottom:6px}.metric span{font-size:12px;color:var(--muted)}
+.block{padding:28px 0 36px;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin-bottom:18px;flex-wrap:wrap}.section-head h2{font-size:24px;letter-spacing:-.04em;margin:0}.section-head p{margin:0;color:#969696;font-size:13px}
+.items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.item{background:#111;border:1px solid var(--line);border-radius:16px;padding:20px}.item strong{display:block;font-size:16px;margin-bottom:8px}.item .count{font-size:26px;font-weight:800;letter-spacing:-.04em}.item .share{font-size:12px;color:var(--muted);margin-top:4px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.filter-btn{padding:9px 15px;border-radius:11px;border:1px solid #2e2e2e;background:#141414;color:#b5b5b5;font-size:13px;font-weight:650;transition:background .2s,color .2s,border-color .2s}.filter-btn:hover{background:#222;color:#fff}.filter-btn.active{background:#f5f5f5;color:#080808;border-color:#f5f5f5}
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:#111;border:1px solid var(--line);border-radius:16px;padding:18px}.meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);margin-bottom:10px;flex-wrap:wrap}.card p{margin:0;font-size:14px;line-height:1.6;color:#ececec}
+.footer{border-top:1px solid #ffffff10;padding:25px 0 36px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:24px}.footer .brand-logo{width:34px;height:34px;border-radius:10px}.footer .brand-logo .icon{width:19px;height:19px}.footer .brand-name{font-size:15px}.footer p{font-size:12px;color:#868686;margin:0}.footer .header-socials{gap:7px}.footer .social-icon{width:34px;height:34px}.footer .social-icon .icon{width:17px;height:17px}
+.mobile-nav{display:none}
+@media(max-width:850px){.nav{display:none}.mobile-nav{display:flex;gap:8px;overflow-x:auto;padding:12px 0}.mobile-nav a{white-space:nowrap;border:1px solid var(--line);border-radius:20px;padding:8px 12px;font-size:12px;color:#bbb}}
+@media(max-width:760px){.metrics,.items,.reviews{grid-template-columns:1fr}}
+@media(max-width:690px){.wrap{width:calc(100% - 32px)}.header{height:73px;gap:12px}.page-head{padding-top:28px}}
+
+.burger-btn{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:#151515;color:#fff;padding:0 10px;flex-shrink:0;transition:background .2s,border-color .2s}
+.burger-btn:hover{background:#282828;border-color:#666}
+.burger-btn span{display:block;width:100%;height:2px;border-radius:2px;background:currentColor}
+.drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.68);backdrop-filter:blur(6px);z-index:200;opacity:0;pointer-events:none;transition:opacity .22s}
+.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer-panel{position:fixed;top:0;right:0;bottom:0;width:min(320px,86vw);background:#0d0d0d;border-left:1px solid #2a2a2a;z-index:201;padding:24px 20px;display:flex;flex-direction:column;gap:14px;transform:translateX(100%);transition:transform .25s ease;box-shadow:-18px 0 60px rgba(0,0,0,.65)}
+.drawer-panel.open{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid #ffffff14}
+.drawer-head strong{font-size:15px}
+.drawer-close{width:36px;height:36px;border-radius:10px;border:1px solid #2d2d2d;background:#161616;color:#fff;font-size:20px;line-height:1;display:grid;place-items:center}
+.drawer-links{display:flex;flex-direction:column;gap:6px}
+.drawer-links a{padding:12px 14px;border-radius:12px;border:1px solid transparent;color:#d6d6d6;font-size:14px;font-weight:600}
+.drawer-links a:hover{background:#181818;border-color:#333;color:#fff}
+.quick-nav-bar{margin-top:28px;padding:18px 20px;border-radius:18px;background:#111;border:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.quick-nav-label{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#9c9c9c;font-weight:700}
+.quick-nav-links{display:flex;flex-wrap:wrap;gap:8px}
+.quick-nav-links a{padding:9px 14px;border-radius:11px;background:#171717;border:1px solid #2c2c2c;color:#f3f3f3;font-size:13px;font-weight:650}
+.quick-nav-links a:hover{background:#242424;border-color:#5a5a5a}
+
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<symbol id="shop" viewbox="0 0 24 24"><path d="M4 10v10h16V10M3 10l2-6h14l2 6M3 10c0 3 4 3 6 0 1 3 5 3 6 0 2 3 6 3 6 0M9 20v-6h6v6"></path></symbol>
+<symbol id="star" viewbox="0 0 24 24"><path d="m12 2.8 2.8 5.7 6.3.9-4.55 4.44 1.08 6.27L12 17.15l-5.63 2.96 1.08-6.27L2.9 9.4l6.3-.9L12 2.8Z"></path></symbol>
+<symbol id="arrow" viewbox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"></path></symbol>
+<symbol id="telegram" viewbox="0 0 24 24"><path d="M21.95 3.28a1.15 1.15 0 0 0-1.17-.16L2.24 10.77c-1.25.51-1.23 1.22-.22 1.53l4.76 1.49 11.03-6.96c.52-.32.99-.14.6.21l-8.94 8.09-.34 4.9c.5 0 .72-.22 1.01-.49l2.28-2.22 4.76 3.51c.88.49 1.51.23 1.73-.82l3.2-15.09c.16-.7.05-1.29-.16-1.64Z"></path></symbol>
+<symbol id="discord" viewbox="0 0 24 24"><path d="M20.32 4.37a19.79 19.79 0 0 0-4.88-1.52 13.42 13.42 0 0 0-.63 1.3 18.27 18.27 0 0 0-5.62 0 12.64 12.64 0 0 0-.64-1.3 19.74 19.74 0 0 0-4.89 1.53C.57 8.94-.27 13.39.15 17.77a19.87 19.87 0 0 0 5.99 3.03c.48-.65.91-1.35 1.28-2.09-.7-.27-1.36-.61-1.99-1 .16-.12.32-.24.48-.37 3.84 1.78 8.01 1.78 11.81 0 .16.13.32.25.48.37-.64.39-1.3.73-2 1 .37.74.8 1.44 1.28 2.09a19.84 19.84 0 0 0 5.99-3.03c.49-5.08-.84-9.49-3.15-13.4ZM8.1 15.15c-1.17 0-2.13-1.08-2.13-2.4s.94-2.4 2.13-2.4c1.19 0 2.15 1.09 2.13 2.4 0 1.32-.94 2.4-2.13 2.4Zm7.8 0c-1.17 0-2.13-1.08-2.13-2.4s.94-2.4 2.13-2.4c1.19 0 2.15 1.09 2.13 2.4s-.94 2.4-2.13 2.4Z"></path></symbol>
+</svg>
+<div aria-hidden="true" class="ambient"></div><div aria-hidden="true" class="snow" id="snow"></div>
+<div class="wrap">
+<header class="header">
+<a aria-label="mag_natshop — главная" class="brand" href="/"><span class="brand-logo"><svg class="icon"><use href="#shop"></use></svg></span><span class="brand-name">mag_natshop</span></a>
+<nav aria-label="Навигация" class="nav"><a href="/">Главная</a><a href="/#calculator-section">Калькулятор</a><a class="active" href="/reviews">Отзывы</a><a href="/infoown">О владельце</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a></nav>
+<button class="burger-btn" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="header-socials"><a aria-label="Telegram-канал" class="social-icon" href="https://t.me/Mag_natshops" rel="noopener noreferrer" target="_blank"><svg class="icon brand-icon"><use href="#telegram"></use></svg></a><a aria-label="Discord-сервер" class="social-icon" href="https://discord.gg/dHKxeKdYKt" rel="noopener noreferrer" target="_blank"><svg class="icon brand-icon"><use href="#discord"></use></svg></a></div>
+</header>
+<nav aria-label="Разделы сайта" class="mobile-nav"><a href="/">Главная</a><a href="/#calculator-section">Калькулятор</a><a href="/reviews">Отзывы</a><a href="/infoown">О владельце</a><a href="/#faq">FAQ</a></nav>
+<main>
+<section class="page-head">
+  <div>
+    <p class="eyebrow"><svg class="icon"><use href="#star"></use></svg> FunPay • Профиль #8106160</p>
+    <h1>Статистика и отзывы</h1>
+    <p class="page-sub" id="updated">Загрузка кэша...</p>
+  </div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap">
+    <a class="btn btn-secondary" href="/">На главную</a>
+    <a class="btn btn-primary" href="https://funpay.com/users/8106160/" target="_blank" rel="noopener noreferrer">Открыть FunPay <svg class="icon small"><use href="#arrow"></use></svg></a>
+  </div>
+</section>
+<section class="fp-section-card">
+  <div class="metrics">
+    <div class="metric"><strong id="orders">—</strong><span>Всего продаж</span></div>
+    <div class="metric"><strong id="reviewsCount">—</strong><span>Всего отзывов</span></div>
+    <div class="metric"><strong id="rating">—</strong><span>Средняя оценка</span></div>
+  </div>
+</section>
+<section class="block">
+  <div class="section-head"><h2>Продажи по товарам</h2><p>Разбивка из кэша</p></div>
+  <div class="items" id="items"></div>
+</section>
+<section class="block">
+  <div class="section-head"><h2>Отзывы покупателей</h2><p>Фильтрация по категории</p></div>
+  <div class="filters" id="filters"></div>
+  <div class="reviews" id="reviews"></div>
+</section>
+</main>
+
+<div class="quick-nav-bar" aria-label="Быстрое перемещение по сайту">
+  <span class="quick-nav-label">Быстрый переход</span>
+  <div class="quick-nav-links">
+    <a href="/">Главная</a><a href="/#calculator-section">Калькулятор</a><a href="/reviews">Отзывы</a>
+    <a href="/infoown">О владельце</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
+  </div>
+</div>
+
+<footer class="footer"><a class="brand" href="/"><span class="brand-logo"><svg class="icon"><use href="#shop"></use></svg></span><span class="brand-name">mag_natshop</span></a><p>Магазин цифровых товаров</p><div class="header-socials"><a aria-label="Telegram-канал" class="social-icon" href="https://t.me/Mag_natshops" rel="noopener noreferrer" target="_blank"><svg class="icon brand-icon"><use href="#telegram"></use></svg></a><a aria-label="Discord-сервер" class="social-icon" href="https://discord.gg/dHKxeKdYKt" rel="noopener noreferrer" target="_blank"><svg class="icon brand-icon"><use href="#discord"></use></svg></a></div></footer>
+</div>
+<script>
+(()=>{
+  const snow=document.getElementById('snow'),symbols=["❄","•","❅"];
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const count=innerWidth<700?12:24;
+    for(let i=0;i<count;i++){
+      const f=document.createElement('span');f.className='snowflake';f.textContent=symbols[i%symbols.length];
+      const d=12+Math.random()*18;
+      f.style.cssText=`--x:${Math.random()*100}vw;--s:${4+Math.random()*7}px;--o:${.18+Math.random()*.36};--t:${d}s;--d:${-Math.random()*d}s;--w:${Math.random()*100-50}px`;
+      snow.appendChild(f);
+    }
+  }
+  const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+  let allReviews=[],activeItem="Все";
+  const renderReviews=()=>{
+    const list=activeItem==="Все"?allReviews:allReviews.filter(r=>(r.item||"Заказ FunPay")===activeItem);
+    document.getElementById("reviews").innerHTML=list.length?list.map(r=>`<article class="card"><div class="meta"><span>${esc(r.author||"Покупатель")} • ${esc(r.item||"Заказ FunPay")}</span><span>${"★".repeat(Math.min(5,Math.max(1,Number(r.stars)||5)))} • ${esc(r.date||"")}</span></div><p>${esc(r.text||"")}</p></article>`).join(""):`<article class="card"><p>Отзывов по выбранному фильтру пока нет.</p></article>`;
+  };
+  fetch("/funpay-stats.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+    if(!d)throw new Error("no json");
+    document.getElementById("orders").textContent=(d.ordersCount||0)+"+";
+    document.getElementById("reviewsCount").textContent=(d.reviewsCount||0)+"+";
+    document.getElementById("rating").textContent=d.rating||"5.0";
+    document.getElementById("updated").textContent=`Профиль #${d.profileId||"8106160"} • Обновлено: ${d.updatedAt||"кэш"}`;
+    const sold=d.soldByItem||[];
+    document.getElementById("items").innerHTML=sold.map(x=>`<div class="item"><strong>${esc(x.title)}</strong><div class="count">${esc(x.count)} шт.</div><div class="share">Доля: ${esc(x.share||"—")}</div></div>`).join("");
+    allReviews=d.reviews||[];
+    const cats=["Все",...new Set(allReviews.map(r=>r.item||"Заказ FunPay"))];
+    const fEl=document.getElementById("filters");
+    fEl.innerHTML=cats.map(c=>`<button class="filter-btn ${c===activeItem?"active":""}" type="button" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+    fEl.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+      activeItem=b.dataset.cat;
+      fEl.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));
+      renderReviews();
+    }));
+    renderReviews();
+  }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить /funpay-stats.json";});
+})();
+</script>
+
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+<aside class="drawer-panel" id="drawerPanel" aria-label="Навигация по сайту" aria-hidden="true">
+  <div class="drawer-head"><strong>Навигация</strong><button class="drawer-close" id="drawerClose" type="button" aria-label="Закрыть меню">×</button></div>
+  <nav class="drawer-links">
+    <a href="/">Главная</a><a href="/#calculator-section">Калькулятор звёзд</a><a href="/#funpay-live">FunPay витрина</a>
+    <a href="/reviews">Отзывы и статистика</a><a href="/infoown">О владельце (.infowner)</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
+  </nav>
+</aside>
+
+<script>
+(()=>{
+  const btn=document.getElementById('burgerBtn'),panel=document.getElementById('drawerPanel'),backdrop=document.getElementById('drawerBackdrop'),closeBtn=document.getElementById('drawerClose');
+  if(!btn||!panel||!backdrop||!closeBtn)return;
+  const setOpen=v=>{panel.classList.toggle('open',v);backdrop.classList.toggle('open',v);panel.setAttribute('aria-hidden',String(!v));backdrop.setAttribute('aria-hidden',String(!v));btn.setAttribute('aria-expanded',String(v));};
+  btn.addEventListener('click',()=>setOpen(true));closeBtn.addEventListener('click',()=>setOpen(false));backdrop.addEventListener('click',()=>setOpen(false));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
+})();
+</script>
+</body>
+</html>

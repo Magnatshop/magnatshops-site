@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#090909"/>
+<meta name="description" content="mag_natshop — информация о владельце, официальные ссылки и контакты."/>
+<title>Owner Info — mag_natshop</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #030303;
+  --surface: #0a0a0a;
+  --surface-2: #111111;
+  --line: #202020;
+  --muted: #a2a2a2;
+  --white: #f7f7f7;
+  --online: #22c55e;
+  --radius: 22px;
+  --font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--white);
+  font-family: var(--font); -webkit-font-smoothing: antialiased;
+  min-height: 100vh; overflow-x: hidden; position: relative;
+}
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+button { cursor: pointer; background: none; border: 0; color: inherit; }
+a, button, input { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+::selection { background: #eee; color: #080808; }
+.snow { position: fixed; inset: 0; pointer-events: none; z-index: 2; overflow: hidden; }
+.snowflake {
+  position: absolute; top: -18px; left: var(--x); color: #fff;
+  font-size: var(--s); line-height: 1; opacity: var(--o);
+  animation: snow var(--t) linear var(--d) infinite; user-select: none; font-family: Arial, sans-serif;
+}
+@keyframes snow {
+  0% { transform: translate3d(0, -20px, 0) rotate(0); }
+  50% { transform: translate3d(var(--w), 52vh, 0) rotate(140deg); }
+  100% { transform: translate3d(calc(var(--w) * -.4), calc(100vh + 36px), 0) rotate(300deg); }
+}
+.wrap { width: min(1000px, calc(100% - 48px)); margin: 0 auto; position: relative; z-index: 3; }
+.icon { width: 22px; height: 22px; display: block; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.icon.brand-icon { fill: currentColor; stroke: none; }
+.icon.small { width: 17px; height: 17px; }
+.header { height: 62px; border-bottom: 1px solid #ffffff12; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.brand-logo { width: 40px; height: 40px; display: grid; place-items: center; background: linear-gradient(135deg, #fff, #bfbfbf); color: #080808; border-radius: 12px; box-shadow: 0 4px 20px #0006; }
+.brand-logo .icon { width: 22px; height: 22px; stroke-width: 2; }
+.brand-name { font-weight: 770; font-size: 16px; letter-spacing: -.6px; }
+.back-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px; background: rgba(21, 21, 21, 0.82); border: 1px solid var(--line); backdrop-filter: blur(12px); font-size: 13px; font-weight: 650; }
+.back-btn:hover { background: #262626; border-color: #666; }
+.profile-hero { width: 100vw; margin: 0 0 0 calc(50% - 50vw); position: relative; min-height: 330px; overflow: hidden; background: var(--bg); }
+.profile-banner { position: absolute; inset: 0; height: 100%; overflow: hidden; background: var(--bg); }
+.profile-banner img { width: 100%; height: 100%; object-fit: cover; object-position: center 27%; display: block; opacity: .62; filter: grayscale(100%) contrast(1.12) brightness(.52); }
+.profile-banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.62), rgba(0,0,0,.18) 55%, rgba(0,0,0,.48)), linear-gradient(to bottom, rgba(0,0,0,.12) 0%, rgba(3,3,3,.32) 35%, #030303 100%); }
+.profile-body { width: min(1000px, calc(100% - 48px)); min-height: 330px; margin: 0 auto; padding: 170px 0 34px; position: relative; z-index: 1; display: flex; align-items: center; gap: 24px; }
+.avatar-ring { width: 104px; height: 104px; border-radius: 20px; padding: 3px; background: linear-gradient(135deg, #fff, #777, #222); flex: none; }
+.avatar-ring img { width: 100%; height: 100%; object-fit: cover; border-radius: 17px; display: block; background: #111; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; color: #dedede; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; margin: 0 0 9px; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--online); box-shadow: 0 0 10px var(--online); }
+.profile-body h1 { margin: 0 0 8px; font-size: clamp(32px, 5vw, 48px); letter-spacing: -.05em; font-weight: 800; background: linear-gradient(120deg, #fff, #bdbdbd); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.block { margin-top: 34px; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; padding-left: 4px; }
+.section-head h2 { font-size: 20px; letter-spacing: -.04em; margin: 0; font-weight: 760; }
+.section-head p { margin: 0; font-size: 12px; color: #8c8c8c; }
+.link-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.link-card { padding: 16px 18px; border-radius: 16px; background: rgba(17, 17, 17, 0.9); border: 1px solid var(--line); display: flex; align-items: center; gap: 14px; transition: background .2s, transform .2s, border-color .2s; }
+.link-card:hover { background: #1b1b1b; transform: translateY(-2px); border-color: #666; }
+.symbol { position: relative; display: grid; place-items: center; background: #1e1e1e; border: 1px solid #343434; border-radius: 12px; color: #fafafa; width: 44px; height: 44px; flex: none; }
+.link-text { min-width: 0; flex: 1; }
+.link-text strong { display: block; font-size: 15px; letter-spacing: -.2px; }
+.arrow { color: #878787; }
+.ton-list { display: flex; flex-direction: column; gap: 12px; }
+.ton-card { padding: 18px 20px; border-radius: 16px; background: rgba(17, 17, 17, 0.9); border: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.ton-main { display: flex; align-items: center; gap: 14px; min-width: 0; flex: 1; }
+.ton-info { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 5px; }
+.ton-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.ton-domain { font-size: 18px; font-weight: 760; color: var(--white); }
+.ton-badge-main { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px; background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.45); color: #4ade80; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.ton-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.ton-source { padding: 2px 8px; border-radius: 8px; background: #1e1e1e; border: 1px solid #303030; color: #e2e2e2; font-weight: 600; font-size: 11px; }
+.ton-target { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; color: #9e9e9e; word-break: break-all; }
+.ton-target.empty { font-family: var(--font); font-style: italic; color: #777; }
+.copy-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 10px 14px; border-radius: 12px; background: #1c1c1c; border: 1px solid #343434; color: #f0f0f0; font-size: 13px; font-weight: 650; white-space: nowrap; }
+.copy-btn:hover { background: #282828; border-color: #666; }
+.copy-btn.copied { background: rgba(34, 197, 94, 0.14); border-color: rgba(34, 197, 94, 0.5); color: #4ade80; }
+.footer { margin-top: 42px; border-top: 1px solid #ffffff10; padding: 24px 0 36px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.footer .brand-logo { width: 32px; height: 32px; border-radius: 10px; }
+.footer .brand-logo .icon { width: 17px; height: 17px; }
+.footer .brand-name { font-size: 14px; }
+.footer p { font-size: 12px; color: #868686; margin: 0; }
+@media (max-width: 720px) { .link-grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) {
+  .wrap { width: calc(100% - 28px); }
+  .profile-body { width: calc(100% - 28px); padding: 142px 0 28px; gap: 16px; }
+  .avatar-ring { width: 78px; height: 78px; }
+  .ton-card { flex-direction: column; align-items: stretch; gap: 12px; }
+  .copy-btn { width: 100%; }
+}
+
+.burger-btn{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:#151515;color:#fff;padding:0 10px;flex-shrink:0;transition:background .2s,border-color .2s}
+.burger-btn:hover{background:#282828;border-color:#666}
+.burger-btn span{display:block;width:100%;height:2px;border-radius:2px;background:currentColor}
+.drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.68);backdrop-filter:blur(6px);z-index:200;opacity:0;pointer-events:none;transition:opacity .22s}
+.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer-panel{position:fixed;top:0;right:0;bottom:0;width:min(320px,86vw);background:#0d0d0d;border-left:1px solid #2a2a2a;z-index:201;padding:24px 20px;display:flex;flex-direction:column;gap:14px;transform:translateX(100%);transition:transform .25s ease;box-shadow:-18px 0 60px rgba(0,0,0,.65)}
+.drawer-panel.open{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid #ffffff14}
+.drawer-head strong{font-size:15px}
+.drawer-close{width:36px;height:36px;border-radius:10px;border:1px solid #2d2d2d;background:#161616;color:#fff;font-size:20px;line-height:1;display:grid;place-items:center}
+.drawer-links{display:flex;flex-direction:column;gap:6px}
+.drawer-links a{padding:12px 14px;border-radius:12px;border:1px solid transparent;color:#d6d6d6;font-size:14px;font-weight:600}
+.drawer-links a:hover{background:#181818;border-color:#333;color:#fff}
+.quick-nav-bar{margin-top:28px;padding:18px 20px;border-radius:18px;background:#111;border:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.quick-nav-label{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#9c9c9c;font-weight:700}
+.quick-nav-links{display:flex;flex-wrap:wrap;gap:8px}
+.quick-nav-links a{padding:9px 14px;border-radius:11px;background:#171717;border:1px solid #2c2c2c;color:#f3f3f3;font-size:13px;font-weight:650}
+.quick-nav-links a:hover{background:#242424;border-color:#5a5a5a}
+
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="shop" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 10l2-6h14l2 6M3 10c0 3 4 3 6 0 1 3 5 3 6 0 2 3 6 3 6 0M9 20v-6h6v6"/></symbol>
+  <symbol id="bot" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 13h.01M15 13h.01M9 16h6"/></symbol>
+  <symbol id="headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 13h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm18 0h-3a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M20 12H5m6 6-6-6 6-6"/></symbol>
+  <symbol id="telegram" viewBox="0 0 24 24"><path d="M21.95 3.28a1.15 1.15 0 0 0-1.17-.16L2.24 10.77c-1.25.51-1.23 1.22-.22 1.53l4.76 1.49 11.03-6.96c.52-.32.99-.14.6.21l-8.94 8.09-.34 4.9c.5 0 .72-.22 1.01-.49l2.28-2.22 4.76 3.51c.88.49 1.51.23 1.73-.82l3.2-15.09c.16-.7.05-1.29-.16-1.64Z"/></symbol>
+  <symbol id="discord" viewBox="0 0 24 24"><path d="M20.32 4.37a19.79 19.79 0 0 0-4.88-1.52 13.42 13.42 0 0 0-.63 1.3 18.27 18.27 0 0 0-5.62 0 12.64 12.64 0 0 0-.64-1.3 19.74 19.74 0 0 0-4.89 1.53C.57 8.94-.27 13.39.15 17.77a19.87 19.87 0 0 0 5.99 3.03c.48-.65.91-1.35 1.28-2.09-.7-.27-1.36-.61-1.99-1 .16-.12.32-.24.48-.37 3.84 1.78 8.01 1.78 11.81 0 .16.13.32.25.48.37-.64.39-1.3.73-2 1 .37.74.8 1.44 1.28 2.09a19.84 19.84 0 0 0 5.99-3.03c.49-5.08-.84-9.49-3.15-13.4ZM8.1 15.15c-1.17 0-2.13-1.08-2.13-2.4s.94-2.4 2.13-2.4c1.19 0 2.15 1.09 2.13 2.4 0 1.32-.94 2.4-2.13 2.4Zm7.8 0c-1.17 0-2.13-1.08-2.13-2.4s.94-2.4 2.13-2.4c1.19 0 2.15 1.09 2.13 2.4s-.94 2.4-2.13 2.4Z"/></symbol>
+  <symbol id="ton" viewBox="0 0 24 24"><path d="M12 21 3.8 6.8C3.3 5.9 3.9 4.8 5 4.8h14c1.1 0 1.7 1.1 1.2 2L12 21Z"/><path d="M12 4.8V21"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+</svg>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="header">
+    <a class="brand" href="https://magnatshops.ru/"><span class="brand-logo"><svg class="icon"><use href="#shop"></use></svg></span><span class="brand-name">Mag_natshop</span></a>
+    <div style="display:flex;align-items:center;gap:8px"><button class="burger-btn" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button><a class="back-btn" href="https://magnatshops.ru/"><svg class="icon small"><use href="#left"></use></svg>На главную</a></div>
+  </header>
+  <main>
+    <section class="profile-hero">
+      <div class="profile-banner"><img id="bannerImg" alt="Фон профиля"/></div>
+      <div class="profile-body">
+        <div class="avatar-ring"><img id="avatarImg" alt="Аватар владельца"/></div>
+        <div class="profile-info">
+          <p class="eyebrow"><span class="status-dot"></span> Владелец MAG_NATSHOP</p>
+          <h1>Matveyka</h1>
+        </div>
+      </div>
+    </section>
+    <section class="block">
+      <div class="section-head"><h2>Магазин</h2><p>Официальные ресурсы</p></div>
+      <div class="link-grid">
+        <a class="link-card" href="https://t.me/Mag_natshops" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg class="icon"><use href="#shop"></use></svg></span><span class="link-text"><strong>ТГК магазина</strong></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+        <a class="link-card" href="https://discord.gg/jfD94fYCuj" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg class="icon"><use href="#shop"></use></svg></span><span class="link-text"><strong>Discord сервер магазина</strong></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+        <a class="link-card" href="https://funpay.com/users/8106160/" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg class="icon"><use href="#shop"></use></svg></span><span class="link-text"><strong>FunPay магазин</strong></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+        <a class="link-card" href="https://t.me/Mag_natshopbot?start=owner_ref" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg class="icon"><use href="#bot"></use></svg></span><span class="link-text"><strong>Telegram бот</strong></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+        <a class="link-card" href="https://t.me/mag_natshopsupport" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg class="icon brand-icon"><use href="#telegram"></use></svg></span><span class="link-text"><strong>Поддержка Telegram</strong></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+      </div>
+    </section>
+    <section class="block">
+      <div class="section-head"><h2>Личная информация</h2><p>Прямые контакты владельца</p></div>
+      <div class="link-grid">
+        <a class="link-card" href="https://t.me/mag_natshop" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg class="icon brand-icon"><use href="#telegram"></use></svg></span><span class="link-text"><strong>Мой ТГК</strong></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+        <a class="link-card" href="https://discord.com/users/837889620347453481" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg class="icon brand-icon"><use href="#discord"></use></svg></span><span class="link-text"><strong>Мой Discord</strong></span><svg class="icon small arrow"><use href="#arrow"></use></svg></a>
+      </div>
+    </section>
+    <section class="block">
+      <div class="section-head"><h2>TON адреса</h2><p>Домены .ton и привязки</p></div>
+      <div class="ton-list">
+        <div class="ton-card">
+          <div class="ton-main"><span class="symbol"><svg class="icon"><use href="#ton"></use></svg></span><div class="ton-info"><div class="ton-title-row"><strong class="ton-domain">magnatseller.ton</strong><span class="ton-badge-main">Основной</span></div><div class="ton-meta"><span class="ton-source">Walt</span><span class="ton-target">→ UQBSczndHAg-wN8HkmnvD3l34ZSFUdP2iPkGpnfWN_d-M8UM</span></div></div></div>
+          <button class="copy-btn" type="button" data-copy="magnatseller.ton"><svg class="icon small"><use href="#copy"></use></svg><span>Копировать</span></button>
+        </div>
+        <div class="ton-card">
+          <div class="ton-main"><span class="symbol"><svg class="icon"><use href="#ton"></use></svg></span><div class="ton-info"><strong class="ton-domain">magnat-cripto.ton</strong><div class="ton-meta"><span class="ton-source">Tonkeeper (2 account)</span><span class="ton-target">→ UQCMRwxBy75AEwvCYRhuXPg8zNqEkFltEsYe82pB1G_PMhrK</span></div></div></div>
+          <button class="copy-btn" type="button" data-copy="magnat-cripto.ton"><svg class="icon small"><use href="#copy"></use></svg><span>Копировать</span></button>
+        </div>
+        <div class="ton-card">
+          <div class="ton-main"><span class="symbol"><svg class="icon"><use href="#ton"></use></svg></span><div class="ton-info"><strong class="ton-domain">magnat-mikrozaym.ton</strong><div class="ton-meta"><span class="ton-target empty">нет привязки</span></div></div></div>
+          <button class="copy-btn" type="button" data-copy="magnat-mikrozaym.ton"><svg class="icon small"><use href="#copy"></use></svg><span>Копировать</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+<div class="quick-nav-bar" aria-label="Быстрое перемещение по сайту">
+  <span class="quick-nav-label">Быстрый переход</span>
+  <div class="quick-nav-links">
+    <a href="/">Главная</a><a href="/#calculator-section">Калькулятор</a><a href="/reviews">Отзывы</a>
+    <a href="/infoown">О владельце</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
+  </div>
+</div>
+
+  <footer class="footer">
+    <a class="brand" href="https://magnatshops.ru/"><span class="brand-logo"><svg class="icon"><use href="#shop"></use></svg></span><span class="brand-name">Mag_natshop</span></a>
+    <p>© 2026 magnatshops.ru - Магазин цифровых товаров</p>
+  </footer>
+</div>
+<script>
+const AVATAR_URL="https://i.imgur.com/CsvMnFi.jpg",BANNER_URL="https://i.imgur.com/MApeX2H.jpg";
+document.getElementById('bannerImg').src=BANNER_URL;
+document.getElementById('avatarImg').src=AVATAR_URL;
+(()=>{
+  const snow=document.getElementById('snow'),symbols=["❄","•","❅"];
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    for(let i=0;i<(innerWidth<700?12:24);i++){
+      const f=document.createElement('span');f.className='snowflake';f.textContent=symbols[i%symbols.length];
+      const d=12+Math.random()*18;f.style.cssText=`--x:${Math.random()*100}vw;--s:${4+Math.random()*7}px;--o:${.16+Math.random()*.32};--t:${d}s;--d:${-Math.random()*d}s;--w:${Math.random()*90-45}px`;
+      snow.appendChild(f);
+    }
+  }
+})();
+document.querySelectorAll('.copy-btn').forEach(btn=>{
+  const label=btn.querySelector('span'),useEl=btn.querySelector('use');
+  btn.addEventListener('click',async()=>{
+    await navigator.clipboard?.writeText(btn.dataset.copy).catch(()=>{});
+    btn.classList.add('copied');label.textContent='Скопировано';useEl.setAttribute('href','#check');
+    setTimeout(()=>{btn.classList.remove('copied');label.textContent='Копировать';useEl.setAttribute('href','#copy');},1800);
+  });
+});
+</script>
+
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+<aside class="drawer-panel" id="drawerPanel" aria-label="Навигация по сайту" aria-hidden="true">
+  <div class="drawer-head"><strong>Навигация</strong><button class="drawer-close" id="drawerClose" type="button" aria-label="Закрыть меню">×</button></div>
+  <nav class="drawer-links">
+    <a href="/">Главная</a><a href="/#calculator-section">Калькулятор звёзд</a><a href="/#funpay-live">FunPay витрина</a>
+    <a href="/reviews">Отзывы и статистика</a><a href="/infoown">О владельце (.infowner)</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
+  </nav>
+</aside>
+
+<script>
+(()=>{
+  const btn=document.getElementById('burgerBtn'),panel=document.getElementById('drawerPanel'),backdrop=document.getElementById('drawerBackdrop'),closeBtn=document.getElementById('drawerClose');
+  if(!btn||!panel||!backdrop||!closeBtn)return;
+  const setOpen=v=>{panel.classList.toggle('open',v);backdrop.classList.toggle('open',v);panel.setAttribute('aria-hidden',String(!v));backdrop.setAttribute('aria-hidden',String(!v));btn.setAttribute('aria-expanded',String(v));};
+  btn.addEventListener('click',()=>setOpen(true));closeBtn.addEventListener('click',()=>setOpen(false));backdrop.addEventListener('click',()=>setOpen(false));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
+})();
+</script>
+</body>
+</html>
