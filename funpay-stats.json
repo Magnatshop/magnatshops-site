@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-19 10:09 UTC",
   "profileId": "8106160",
   "ordersCount": 600,
   "reviewsCount": 600,
@@ -20,18 +20,88 @@
   ],
   "reviews": [
     {
-      "author": "Покупатель",
-      "item": "Telegram Stars",
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
       "stars": 5,
-      "date": "сегодня",
-      "text": "Всё пришло быстро, без лишних вопросов. Рекомендую магазин."
+      "date": "недавно",
+      "text": "Продрвец топ пользуюсь 3 раз ваще имба"
     },
     {
-      "author": "Клиент FunPay",
-      "item": "Discord Boost",
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
       "stars": 5,
-      "date": "вчера",
-      "text": "Отличный сервис и поддержка, бусты активировали моментально."
+      "date": "недавно",
+      "text": "топ"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "Топ"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "W"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "Спасибо все прошло отлично"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "Топ и продавец топ"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "Лучший,даже бонус дал"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "Пасибо"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "Все класс"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "СПС топ"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "быстро"
+    },
+    {
+      "author": "Покупатель FunPay",
+      "item": "Заказ FunPay",
+      "stars": 5,
+      "date": "недавно",
+      "text": "+"
     }
   ]
 }
