@@ -14,11 +14,15 @@ from pathlib import Path
 PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160").strip()
 GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "").strip()
 OUT_PATH = Path(os.getenv("FUNPAY_OUT_PATH", "funpay-stats.json"))
+EXPORTS_DIR = Path(os.getenv("FUNPAY_EXPORTS_DIR", "exports"))
+EXPORT_FILE_OVERRIDE = os.getenv("FUNPAY_EXPORT_FILE", "").strip()
+SAVE_DATED_EXPORTS = os.getenv("FUNPAY_SAVE_DATED_EXPORTS", "1").strip().lower() in ("1", "true", "yes")
 PROXY_URL = os.getenv("FUNPAY_PROXY", "").strip()
 REQUEST_DELAY = float(os.getenv("FUNPAY_REQUEST_DELAY", "2.0"))
 EXPORT_TIMEOUT = int(os.getenv("FUNPAY_EXPORT_TIMEOUT", "300"))
 MAX_BATCHES = int(os.getenv("FUNPAY_MAX_BATCHES", "500"))
 NO_EXPORT = os.getenv("FUNPAY_NO_EXPORT", "0").strip().lower() in ("1", "true", "yes")
+ONLY_LOCAL_EXPORT = os.getenv("FUNPAY_ONLY_LOCAL_EXPORT", "0").strip().lower() in ("1", "true", "yes")
 
 BASE_URL = "https://funpay.com"
 FUNPAY_START = date(2015, 1, 1)
@@ -50,7 +54,7 @@ OPENER = build_opener()
 COOKIES: dict[str, str] = {}
 
 
-def update_cookies_from_headers(headers) -> None:
+def update_cookies(headers) -> None:
     raw_list = headers.get_all("Set-Cookie") if hasattr(headers, "get_all") else []
     for item in raw_list or []:
         part = item.split(";", 1)[0].strip()
@@ -96,13 +100,13 @@ def req(
         request = urllib.request.Request(url, data=payload, headers=headers, method=method)
         try:
             with OPENER.open(request, timeout=60) as resp:
-                update_cookies_from_headers(resp.headers)
+                update_cookies(resp.headers)
                 data = resp.read()
                 code = resp.getcode() or 200
                 return code, data if binary else data.decode("utf-8", errors="replace")
         except urllib.error.HTTPError as exc:
             last_code = exc.code
-            update_cookies_from_headers(exc.headers)
+            update_cookies(exc.headers)
             body = exc.read()
             if exc.code in (428, 429, 500, 502, 503, 504) and attempt < retries:
                 time.sleep(min(30.0, REQUEST_DELAY * (2 ** attempt)))
@@ -195,7 +199,32 @@ def wait_export(export_id: str) -> str:
     raise TimeoutError(f"Export {export_id} timeout")
 
 
-def export_sales(csrf_token: str, start: date | None, end: date | None, created: list[str]) -> list[dict]:
+def save_export_archive(zip_bytes: bytes) -> Path:
+    EXPORTS_DIR.mkdir(parents=True, exist_ok=True)
+    latest_zip = EXPORTS_DIR / "orders_seller_latest.zip"
+    latest_jsonl = EXPORTS_DIR / "orders_seller_latest.jsonl"
+    latest_zip.write_bytes(zip_bytes)
+
+    jsonl_chunks: list[str] = []
+    with zipfile.ZipFile(io.BytesIO(zip_bytes)) as zf:
+        for name in zf.namelist():
+            if name.endswith(".jsonl"):
+                jsonl_chunks.append(zf.read(name).decode("utf-8", errors="replace"))
+
+    merged_jsonl = "\n".join(line.strip() for chunk in jsonl_chunks for line in chunk.splitlines() if line.strip())
+    latest_jsonl.write_text(merged_jsonl + ("\n" if merged_jsonl else ""), encoding="utf-8")
+
+    if SAVE_DATED_EXPORTS:
+        stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        dated_zip = EXPORTS_DIR / f"orders_seller_{stamp}.zip"
+        dated_jsonl = EXPORTS_DIR / f"orders_seller_{stamp}.jsonl"
+        dated_zip.write_bytes(zip_bytes)
+        dated_jsonl.write_text(merged_jsonl + ("\n" if merged_jsonl else ""), encoding="utf-8")
+
+    return latest_jsonl
+
+
+def export_sales_to_file(csrf_token: str, start: date | None, end: date | None, created: list[str]) -> list[dict]:
     export_id = create_export(csrf_token, start, end)
     created.append(export_id)
     try:
@@ -206,7 +235,7 @@ def export_sales(csrf_token: str, start: date | None, end: date | None, created:
         if low >= high:
             raise RuntimeError(f"Too many orders for single day {low}")
         mid = low + timedelta(days=(high - low).days // 2)
-        return export_sales(csrf_token, low, mid, created) + export_sales(
+        return export_sales_to_file(csrf_token, low, mid, created) + export_sales_to_file(
             csrf_token, mid + timedelta(days=1), high, created
         )
 
@@ -215,7 +244,7 @@ def export_sales(csrf_token: str, start: date | None, end: date | None, created:
     if code != 200 or not isinstance(content, bytes) or not content:
         raise RuntimeError(f"Export download HTTP {code}")
 
-    rows = []
+    rows: list[dict] = []
     with zipfile.ZipFile(io.BytesIO(content)) as zf:
         for name in zf.namelist():
             if name.endswith(".jsonl"):
@@ -223,6 +252,49 @@ def export_sales(csrf_token: str, start: date | None, end: date | None, created:
                     line = line.strip()
                     if line:
                         rows.append(json.loads(line))
+
+    if start is None and end is None:
+        saved_path = save_export_archive(content)
+        print(f"EXPORT_SAVED: {saved_path} ({len(rows)} rows)")
+    return rows
+
+
+def find_saved_export_file() -> Path | None:
+    if EXPORT_FILE_OVERRIDE:
+        p = Path(EXPORT_FILE_OVERRIDE)
+        return p if p.exists() else None
+    latest_jsonl = EXPORTS_DIR / "orders_seller_latest.jsonl"
+    if latest_jsonl.exists():
+        return latest_jsonl
+    latest_zip = EXPORTS_DIR / "orders_seller_latest.zip"
+    if latest_zip.exists():
+        return latest_zip
+    if EXPORTS_DIR.exists():
+        candidates = sorted(
+            list(EXPORTS_DIR.glob("orders_seller_*.jsonl")) + list(EXPORTS_DIR.glob("orders_seller_*.zip")),
+            key=lambda p: p.stat().st_mtime,
+            reverse=True,
+        )
+        if candidates:
+            return candidates[0]
+    return None
+
+
+def parse_export_file(path: Path) -> list[dict]:
+    rows: list[dict] = []
+    if path.suffix.lower() == ".zip":
+        with zipfile.ZipFile(path) as zf:
+            for name in zf.namelist():
+                if name.endswith(".jsonl"):
+                    for line in zf.read(name).decode("utf-8", errors="replace").splitlines():
+                        line = line.strip()
+                        if line:
+                            rows.append(json.loads(line))
+    else:
+        for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = line.strip()
+            if line:
+                rows.append(json.loads(line))
     return rows
 
 
@@ -237,7 +309,7 @@ def normalize_export_orders(raw_rows: list[dict]) -> list[dict]:
             or row.get("subcategory")
             or "Заказ FunPay"
         ).strip()
-        status = str(row.get("status") or "closed").lower()
+        status = str(row.get("status") or "closed").strip().lower()
         normalized.append({
             "id": oid,
             "title": title,
@@ -249,16 +321,22 @@ def normalize_export_orders(raw_rows: list[dict]) -> list[dict]:
     return normalized
 
 
+def is_closed_order(status: str) -> bool:
+    s = (status or "").strip().lower()
+    if not s:
+        return True
+    if any(k in s for k in ("refund", "возврат", "cancel", "отмен", "open", "paid", "оплач")):
+        return False
+    return any(k in s for k in ("closed", "complete", "completed", "done", "закрыт", "выполнен")) or s == "closed"
+
+
 def parse_reviews_chunk(chunk_html: str) -> list[dict]:
     reviews = []
-    blocks = re.findall(r'<div[^>]*class="[^"]*review-item[^"]*"[^>]*>.*?</div>\s*</div>', chunk_html, re.S)
-    if not blocks:
-        blocks = re.findall(r'<div[^>]*class="[^"]*media-body[^"]*"[^>]*>.*?(?=<div[^>]*class="[^"]*media-body|$)', chunk_html, re.S)
-    for idx, block in enumerate(blocks):
+    for idx, m in enumerate(re.finditer(r'class="[^"]*review-item[^"]*"', chunk_html)):
+        start = m.start()
+        block = chunk_html[start : start + 2500]
         author_m = re.search(r'class="[^"]*media-user-name[^"]*"[^>]*>(.*?)</a>', block, re.S)
         text_m = re.search(r'class="[^"]*review-item-text[^"]*"[^>]*>(.*?)</div>', block, re.S)
-        if not text_m:
-            text_m = re.search(r'<p[^>]*>(.*?)</p>', block, re.S)
         item_m = re.search(r'class="[^"]*review-item-detail[^"]*"[^>]*>(.*?)</div>', block, re.S)
         date_m = re.search(r'class="[^"]*review-item-date[^"]*"[^>]*>(.*?)</div>', block, re.S)
         star_m = re.search(r'rating-(\d)', block)
@@ -349,58 +427,73 @@ def build_sold_by_item(rows: list[dict]) -> list[dict]:
 def main() -> None:
     existing = load_existing(OUT_PATH)
 
-    rating, new_reviews, declared_reviews, reviews_partial = fetch_profile_and_reviews()
-    merged_reviews = merge_by_id(existing.get("reviews") or [], new_reviews)
-    reviews_count = max(
-        declared_reviews or 0,
-        len(merged_reviews),
-        int(existing.get("reviewsCount") or 0),
-    )
+    rating = existing.get("rating") or "5.0"
+    merged_reviews = existing.get("reviews") or []
+    reviews_count = int(existing.get("reviewsCount") or 0)
+    reviews_partial = False
 
-    export_used = False
+    if not ONLY_LOCAL_EXPORT:
+        try:
+            rating, new_reviews, declared_reviews, reviews_partial = fetch_profile_and_reviews()
+            merged_reviews = merge_by_id(merged_reviews, new_reviews)
+            reviews_count = max(declared_reviews or 0, len(merged_reviews), reviews_count)
+        except Exception as exc:
+            print(f"REVIEWS_SKIP: {type(exc).__name__}: {exc}")
+
+    export_source = "none"
     exported_orders: list[dict] = []
-    if GOLDEN_KEY and not NO_EXPORT:
+
+    if not ONLY_LOCAL_EXPORT and GOLDEN_KEY and not NO_EXPORT:
         code, trade_html = req(f"{BASE_URL}/orders/trade/")
         csrf = get_csrf_token(str(trade_html)) if code == 200 else ""
-        print(f"TRADE_PAGE: status={code}, has_csrf={bool(csrf)}, cookies={list(COOKIES.keys())}")
+        print(f"TRADE_PAGE: status={code}, has_csrf={bool(csrf)}")
         if csrf:
             created: list[str] = []
             try:
-                raw_orders = export_sales(csrf, None, None, created)
-                exported_orders = normalize_export_orders(raw_orders)
-                export_used = True
-                print(f"EXPORT_OK: rows={len(exported_orders)}")
+                raw_rows = export_sales_to_file(csrf, None, None, created)
+                exported_orders = normalize_export_orders(raw_rows)
+                export_source = "live_export"
             except Exception as exc:
                 print(f"EXPORT_SKIP: {type(exc).__name__}: {exc}")
 
-    if export_used:
+    if export_source == "none":
+        saved_file = find_saved_export_file()
+        if saved_file:
+            try:
+                raw_rows = parse_export_file(saved_file)
+                exported_orders = normalize_export_orders(raw_rows)
+                export_source = f"file:{saved_file.name}"
+                print(f"LOCAL_EXPORT_OK: {saved_file} ({len(exported_orders)} rows)")
+            except Exception as exc:
+                print(f"LOCAL_EXPORT_SKIP: {type(exc).__name__}: {exc}")
+
+    if export_source != "none":
         merged_orders = merge_by_id(existing.get("orders") or [], exported_orders)
-        valid_sales = [o for o in merged_orders if o.get("status") != "refunded"]
-        refunds_count = sum(1 for o in merged_orders if o.get("status") == "refunded")
-        orders_count = len(valid_sales)
+        closed_orders = [o for o in merged_orders if is_closed_order(o.get("status", ""))]
+        refunds_count = sum(1 for o in merged_orders if "refund" in o.get("status", "") or "возврат" in o.get("status", ""))
+        closed_count = len(closed_orders)
+        orders_count = closed_count if closed_count > 0 else len(merged_orders)
         orders_partial = False
-        sold_by_item = build_sold_by_item(valid_sales or merged_reviews)
+        sold_by_item = build_sold_by_item(closed_orders or merged_orders)
     else:
         merged_orders = existing.get("orders") or []
-        valid_sales = [o for o in merged_orders if o.get("status") != "refunded"]
+        closed_orders = [o for o in merged_orders if is_closed_order(o.get("status", ""))]
+        closed_count = max(len(closed_orders), int(existing.get("closedOrdersCount") or 0))
         refunds_count = max(
-            sum(1 for o in merged_orders if o.get("status") == "refunded"),
+            sum(1 for o in merged_orders if "refund" in o.get("status", "") or "возврат" in o.get("status", "")),
             int(existing.get("refundsCount") or 0),
         )
-        orders_count = max(
-            len(valid_sales),
-            reviews_count,
-            int(existing.get("ordersCount") or 0),
-        )
+        orders_count = max(closed_count, reviews_count, int(existing.get("ordersCount") or 0))
         orders_partial = True
-        sold_by_item = existing.get("soldByItem") or build_sold_by_item(valid_sales or merged_reviews)
+        sold_by_item = existing.get("soldByItem") or build_sold_by_item(closed_orders or merged_reviews)
 
     out = {
         "profileId": PROFILE_ID,
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "rating": rating or existing.get("rating") or "5.0",
+        "rating": rating,
+        "exportSource": export_source,
         "ordersCount": orders_count,
-        "closedOrdersCount": max(len(valid_sales), int(existing.get("closedOrdersCount") or 0)),
+        "closedOrdersCount": closed_count,
         "refundsCount": refunds_count,
         "ordersCollected": max(len(merged_orders), int(existing.get("ordersCollected") or 0)),
         "reviewsCount": reviews_count,
@@ -412,8 +505,8 @@ def main() -> None:
     }
     OUT_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(
-        f"OK: export_used={export_used}, orders={orders_count}, "
-        f"refunds={refunds_count}, reviews={len(merged_reviews)} (count={reviews_count})"
+        f"DONE: source={export_source}, closed_orders={closed_count}, "
+        f"orders_count={orders_count}, refunds={refunds_count}, reviews={len(merged_reviews)}/{reviews_count}"
     )
 
 
