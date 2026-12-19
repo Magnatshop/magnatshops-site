@@ -291,7 +291,7 @@ def is_closed_order(status: str) -> bool:
     return any(k in s for k in ("closed", "complete", "completed", "done", "закрыт", "выполнен")) or s == "closed"
 
 
-def parse_reviews_chunk(chunk_html: str) -> list[dict]:
+def parse_reviews_chunk(chunk_html: str, chunk_tag: str = "") -> list[dict]:
     invisible_re = re.compile(r"[\u200b-\u200f\u2060-\u2064\ufeff]")
     reviews = []
     matches = list(re.finditer(r"<div[^>]*class=[\"\'][^\"\']*review-item[^\"\']*[\"\'][^>]*>", chunk_html))
@@ -326,26 +326,17 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
 
         text = invisible_re.sub("", clean(text_m.group(1))) if text_m else ""
         item = invisible_re.sub("", clean(item_m.group(1))) if item_m else ""
+        if re.fullmatch(r"[?\ufffd\s]+", item):
+            item = ""
         reply_src = re.sub(r"<br\s*/?>", " ", reply_m.group(1), flags=re.I) if reply_m else ""
         reply = invisible_re.sub("", clean(reply_src)) if reply_src else ""
         date_str = invisible_re.sub("", clean(date_m.group(1))) if date_m else ""
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
 
-        if reply and author == "??????????":
-            prefix = reply.split(",", 1)[0]
-            for marker in ("??????? ?? ??????? ", "thank you for your purchase "):
-                pos = prefix.lower().find(marker.lower())
-                if pos != -1:
-                    cand = invisible_re.sub("", clean(prefix[pos + len(marker):]))
-                    if cand and not re.fullmatch(r"[?\ufffd\s]+", cand):
-                        author = cand
-                    break
-
-        rid = (
-            rid_m.group(1)
-            if rid_m
-            else hashlib.sha1(f"{item}|{date_str}|{stars}|{text}|{reply}".encode("utf-8", "ignore")).hexdigest()[:16]
-        )
+        digest = hashlib.sha1(
+            f"{chunk_tag}|{idx}|{item_match.start()}|{item}|{date_str}|{stars}|{text}|{reply}".encode("utf-8", "ignore")
+        ).hexdigest()[:16]
+        rid = rid_m.group(1) if rid_m else digest
 
         reviews.append({
             "id": rid,
@@ -413,7 +404,7 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
         if m:
             declared = int(m.group(1))
             break
-    reviews_by_id = {r["id"]: r for r in parse_reviews_chunk(raw)}
+    reviews_by_id = {r["id"]: r for r in parse_reviews_chunk(raw, "p0")}
     cont_m = re.search(r'data-continuation=["\']([^"\']+)["\']', raw)
     cont = html.unescape(cont_m.group(1)) if cont_m else ""
     partial = False
@@ -440,7 +431,7 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
         except json.JSONDecodeError:
             pass
         before = len(reviews_by_id)
-        parsed = parse_reviews_chunk(chunk)
+        parsed = parse_reviews_chunk(chunk, f"{batch}:{cont[:12]}")
         for r in parsed:
             reviews_by_id[r["id"]] = r
         added = len(reviews_by_id) - before
