@@ -11,6 +11,7 @@ import zipfile
 from datetime import date, datetime, timedelta, timezone
 from http.cookiejar import CookieJar
 from pathlib import Path
+import hashlib
 
 PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160").strip()
 GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "").strip()
@@ -293,8 +294,11 @@ def is_closed_order(status: str) -> bool:
 def parse_reviews_chunk(chunk_html: str) -> list[dict]:
     invisible_re = re.compile(r"[\u200b-\u200f\u2060-\u2064\ufeff]")
     reviews = []
-    for idx, m in enumerate(re.finditer(r'class="[^"]*review-item[^"]*"', chunk_html)):
-        block = chunk_html[m.start() : m.start() + 3500]
+    matches = list(re.finditer(r"<div[^>]*class=[\"\'][^\"\']*review-item[^\"\']*[\"\'][^>]*>", chunk_html))
+    for idx, item_match in enumerate(matches):
+        block_end = matches[idx + 1].start() if idx + 1 < len(matches) else min(len(chunk_html), item_match.start() + 5000)
+        block = chunk_html[item_match.start():block_end]
+
         author_m = (
             re.search(r'class="[^"]*media-user-name[^"]*"[^>]*>(.*?)</(?:a|span|div)>', block, re.S)
             or re.search(r'href="https?://funpay\.com/users/\d+/"[^>]*>(.*?)</a>', block, re.S)
@@ -326,29 +330,33 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
         reply = invisible_re.sub("", clean(reply_src)) if reply_src else ""
         date_str = invisible_re.sub("", clean(date_m.group(1))) if date_m else ""
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
-        rid = rid_m.group(1) if rid_m else hashlib.sha1(f"{author}|{item}|{date_str}|{stars}|{text}|{reply}".encode("utf-8", "ignore")).hexdigest()[:16]
 
-        if author == "??????????" and reply:
+        if reply and author == "??????????":
             prefix = reply.split(",", 1)[0]
             for marker in ("??????? ?? ??????? ", "thank you for your purchase "):
-                idx_m = prefix.lower().find(marker.lower())
-                if idx_m != -1:
-                    cand = invisible_re.sub("", clean(prefix[idx_m + len(marker):]))
+                pos = prefix.lower().find(marker.lower())
+                if pos != -1:
+                    cand = invisible_re.sub("", clean(prefix[pos + len(marker):]))
                     if cand and not re.fullmatch(r"[?\ufffd\s]+", cand):
                         author = cand
                     break
 
-            reviews.append({
-                "id": rid,
-                "author": author,
-                "item": item or "????? FunPay",
-                "stars": stars,
-                "date": date_str,
-                "text": text,
-                "reply": reply,
-            })
-    return reviews
+        rid = (
+            rid_m.group(1)
+            if rid_m
+            else hashlib.sha1(f"{item}|{date_str}|{stars}|{text}|{reply}".encode("utf-8", "ignore")).hexdigest()[:16]
+        )
 
+        reviews.append({
+            "id": rid,
+            "author": author,
+            "item": item or "????? FunPay",
+            "stars": stars,
+            "date": date_str,
+            "text": text,
+            "reply": reply,
+        })
+    return reviews
 
 def extract_reviews_continuation(blob: str) -> str:
     if not blob:
