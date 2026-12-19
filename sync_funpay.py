@@ -12,9 +12,9 @@ from urllib.request import Request, urlopen
 PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160")
 GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "").strip()
 OUT_PATH = os.getenv("FUNPAY_OUT_PATH", "funpay-stats.json")
-MAX_BATCHES = int(os.getenv("FUNPAY_MAX_BATCHES", "400"))
+MAX_BATCHES = int(os.getenv("FUNPAY_MAX_BATCHES", "500"))
 REQUEST_DELAY = float(os.getenv("FUNPAY_REQUEST_DELAY", "2.5"))
-BASE_ORDERS_OFFSET = int(os.getenv("FUNPAY_BASE_ORDERS_OFFSET", "0"))
+ONLY_CLOSED = os.getenv("FUNPAY_ONLY_CLOSED_ORDERS", "1").strip() not in ("0", "false", "False")
 
 
 def http_request(
@@ -202,6 +202,11 @@ def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, in
     return list(reviews_by_id.values()), rating, declared_reviews
 
 
+def is_closed_status(status: str) -> bool:
+    s = status.lower()
+    return any(k in s for k in ("закрыт", "closed", "выполнен", "completed", "подтвержд"))
+
+
 def parse_orders_rows(chunk_html: str) -> list[dict]:
     rows = re.findall(r'<a[^>]*class="[^"]*tc-item[^"]*"[^>]*>(.*?)</a>', chunk_html, flags=re.S)
     orders: list[dict] = []
@@ -222,6 +227,7 @@ def parse_orders_rows(chunk_html: str) -> list[dict]:
             "title": title[:180],
             "status": status[:40],
             "price": price[:30],
+            "isClosed": is_closed_status(status),
         })
     return orders
 
@@ -278,7 +284,7 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
         raw = ""
         success = False
 
-        for attempt in range(3):
+        for attempt in range(4):
             time.sleep(wait)
             form = {cursor_key or "continue": cursor_val}
             if csrf:
@@ -299,9 +305,9 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
                 break
             except HTTPError as exc:
                 print(f"ORDERS_DEBUG: post batch {batch} attempt {attempt+1} HTTP {exc.code}")
-                if exc.code == 428:
+                if exc.code in (428, 429):
                     rate_limited = True
-                    wait *= 2.5
+                    wait = min(wait * 2.5, 90.0)
                     continue
                 break
             except Exception as exc:
@@ -416,7 +422,10 @@ def main() -> None:
     new_orders, orders_rate_limited = fetch_all_orders(GOLDEN_KEY)
     orders = merge_items(old_orders, new_orders, ("title", "status", "price")) or old_orders
 
-    sold_by_item, sales_summary = build_sales_stats(orders, existing.get("soldByItem", []))
+    closed_orders = [o for o in orders if o.get("isClosed") or is_closed_status(str(o.get("status", "")))]
+    scoped_orders = closed_orders if (ONLY_CLOSED and closed_orders) else orders
+
+    sold_by_item, sales_summary = build_sales_stats(scoped_orders, existing.get("soldByItem", []))
 
     reviews_count = max(
         len(reviews),
@@ -424,19 +433,19 @@ def main() -> None:
         int(existing.get("reviewsCount") or 0),
     )
 
-    # Нижняя оценка всех заказов: не ниже собранных, не ниже накопленного счётчика,
-    # не ниже отзывов и ручной базы (если FunPay режет пагинацию по 428)
-    orders_count = max(
-        len(orders),
-        reviews_count,
-        BASE_ORDERS_OFFSET,
-        int(existing.get("ordersCount") or 0),
-    )
+    # Точное число собранных заказов в текущем scope (закрытые или все),
+    # с сохранением старого максимума только если пагинацию резало 428/429
+    prev_orders_count = int(existing.get("ordersCount") or 0)
+    if orders_rate_limited:
+        orders_count = max(len(scoped_orders), prev_orders_count)
+    else:
+        orders_count = len(scoped_orders) if scoped_orders else prev_orders_count
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "profileId": PROFILE_ID,
         "ordersCount": orders_count,
+        "closedOrdersCount": len(closed_orders),
         "ordersCollected": len(orders),
         "ordersPartial": bool(orders_rate_limited),
         "reviewsCount": reviews_count,
@@ -453,7 +462,8 @@ def main() -> None:
 
     print(
         f"Updated {OUT_PATH}: reviews={len(reviews)} (count={reviews_count}), "
-        f"orders_collected={len(orders)} (count={orders_count}, rate_limited={orders_rate_limited})"
+        f"closed_orders={len(closed_orders)}, orders_collected={len(orders)}, "
+        f"orders_count={orders_count}, rate_limited={orders_rate_limited}"
     )
 
 
