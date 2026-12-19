@@ -293,22 +293,44 @@ def is_closed_order(status: str) -> bool:
 def parse_reviews_chunk(chunk_html: str) -> list[dict]:
     reviews = []
     for idx, m in enumerate(re.finditer(r'class="[^"]*review-item[^"]*"', chunk_html)):
-        block = chunk_html[m.start() : m.start() + 2500]
-        author_m = re.search(r'class="[^"]*media-user-name[^"]*"[^>]*>(.*?)</a>', block, re.S)
+        block = chunk_html[m.start() : m.start() + 3500]
+        author_m = (
+            re.search(r'class="[^"]*media-user-name[^"]*"[^>]*>(.*?)</(?:a|span|div)>', block, re.S)
+            or re.search(r'href="https?://funpay\.com/users/\d+/"[^>]*>(.*?)</a>', block, re.S)
+        )
         text_m = re.search(r'class="[^"]*review-item-text[^"]*"[^>]*>(.*?)</div>', block, re.S)
-        item_m = re.search(r'class="[^"]*review-item-detail[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        item_m = (
+            re.search(r'class="[^"]*review-item-detail[^"]*"[^>]*>(.*?)</div>', block, re.S)
+            or re.search(r'class="[^"]*review-item-order[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        )
+        reply_m = (
+            re.search(r'class="[^"]*review-item-reply[^"]*"[^>]*>(.*?)</div>', block, re.S)
+            or re.search(r'class="[^"]*review-reply[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        )
         date_m = re.search(r'class="[^"]*review-item-date[^"]*"[^>]*>(.*?)</div>', block, re.S)
         star_m = re.search(r'rating-(\d)', block)
         rid_m = re.search(r'data-id=["\']?(\d+)', block)
-        author = clean(author_m.group(1)) if author_m else "Покупатель"
+
+        author = clean(author_m.group(1)) if author_m else "??????????"
         text = clean(text_m.group(1)) if text_m else ""
-        item = clean(item_m.group(1)) if item_m else "Заказ FunPay"
+        item = clean(item_m.group(1)) if item_m else ""
+        reply = clean(reply_m.group(1)) if reply_m else ""
         date_str = clean(date_m.group(1)) if date_m else ""
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
         rid = rid_m.group(1) if rid_m else f"{author}|{date_str}|{text[:40]}|{idx}"
+
         if text or item:
-            reviews.append({"id": rid, "author": author, "item": item, "stars": stars, "date": date_str, "text": text})
+            reviews.append({
+                "id": rid,
+                "author": author,
+                "item": item or "????? FunPay",
+                "stars": stars,
+                "date": date_str,
+                "text": text,
+                "reply": reply,
+            })
     return reviews
+
 
 
 def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
