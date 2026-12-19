@@ -326,7 +326,7 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
         reply = invisible_re.sub("", clean(reply_src)) if reply_src else ""
         date_str = invisible_re.sub("", clean(date_m.group(1))) if date_m else ""
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
-        rid = rid_m.group(1) if rid_m else f"{author}|{date_str}|{text[:40]}|{idx}"
+        rid = rid_m.group(1) if rid_m else hashlib.sha1(f"{author}|{item}|{date_str}|{stars}|{text}|{reply}".encode("utf-8", "ignore")).hexdigest()[:16]
 
         if author == "??????????" and reply:
             prefix = reply.split(",", 1)[0]
@@ -412,6 +412,7 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
     batch = 1
     seen_conts = set()
     referer_url = f"{BASE_URL}/users/{PROFILE_ID}/"
+    empty_pages = 0
     while cont and cont not in seen_conts and batch < MAX_BATCHES:
         seen_conts.add(cont)
         batch += 1
@@ -419,6 +420,7 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
         st, chunk_raw = post_reviews_page(PROFILE_ID, cont, "", referer=referer_url)
         if st != 200 or not chunk_raw:
             partial = True
+            print(f"REVIEWS_PAGE_ERR: batch={batch} status={st}")
             break
         chunk = str(chunk_raw)
         next_cont = ""
@@ -429,12 +431,23 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
                 next_cont = str(payload.get("continuation") or "")
         except json.JSONDecodeError:
             pass
+        before = len(reviews_by_id)
         parsed = parse_reviews_chunk(chunk)
-        if not parsed:
-            break
         for r in parsed:
             reviews_by_id[r["id"]] = r
-        cont = extract_reviews_continuation(chunk) or next_cont
+        added = len(reviews_by_id) - before
+        next_cont = extract_reviews_continuation(chunk) or next_cont
+        if batch % 5 == 0 or added == 0:
+            print(f"REVIEWS_BATCH: batch={batch} parsed={len(parsed)} added={added} total={len(reviews_by_id)} next={bool(next_cont)}")
+        if not next_cont:
+            break
+        if not parsed and added == 0:
+            empty_pages += 1
+            if empty_pages >= 2:
+                break
+        else:
+            empty_pages = 0
+        cont = next_cont
     if declared and len(reviews_by_id) < declared:
         partial = True
     return rating, list(reviews_by_id.values()), declared, partial
