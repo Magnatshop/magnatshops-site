@@ -1,7 +1,9 @@
 {
-  "updatedAt": "2026-12-19 10:52 UTC",
+  "updatedAt": "2026-12-19 10:58 UTC",
   "profileId": "8106160",
-  "ordersCount": 100,
+  "ordersCount": 566,
+  "ordersCollected": 100,
+  "ordersPartial": true,
   "reviewsCount": 566,
   "declaredReviewsCount": 566,
   "rating": "5.0",
