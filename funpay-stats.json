@@ -1,13 +1,13 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 16:25 UTC",
+  "updatedAt": "2026-12-19 16:26 UTC",
   "rating": "5.0",
   "exportSource": "file:orders_seller_latest.jsonl",
   "ordersCount": 1332,
   "closedOrdersCount": 1332,
   "refundsCount": 295,
   "ordersCollected": 1628,
-  "reviewsCount": 665,
+  "reviewsCount": 566,
   "ordersPartial": false,
   "reviewsPartial": false,
   "soldByItem": [
