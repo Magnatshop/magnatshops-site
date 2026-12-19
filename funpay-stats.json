@@ -1,12 +1,12 @@
 {
   "profileId": "8106160",
-  "updatedAt": "2026-12-19 17:04 UTC",
+  "updatedAt": "2026-12-19 17:05 UTC",
   "rating": "5.0",
   "exportSource": "file:orders_seller_latest.jsonl",
-  "ordersCount": 1332,
-  "closedOrdersCount": 1332,
+  "ordersCount": 1396,
+  "closedOrdersCount": 1396,
   "refundsCount": 295,
-  "ordersCollected": 1628,
+  "ordersCollected": 1728,
   "reviewsCount": 566,
   "ordersPartial": false,
   "reviewsPartial": false,
@@ -13051,6 +13051,806 @@
       "amount": "9.90",
       "currency": "RUB",
       "paid_at": "2026-12-19T14:40:11Z"
+    },
+    {
+      "id": "KQU795ZT",
+      "title": "🤖 [АВТОВЫДАЧА 24/7] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+2 ЧАСА ЗА ОТЗЫВ] 🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 10 шт., @neZimakotik",
+      "status": "открыт",
+      "amount": "9.9",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "S31DP1MF",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT)] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+2 ЧАСА ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., wasab1",
+      "status": "закрыт",
+      "amount": "1.98",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "BYCD2W9U",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., iLazero777",
+      "status": "открыт",
+      "amount": "15.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "MHRUYE34",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., immortaL_guy777",
+      "status": "открыт",
+      "amount": "9.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "LL89AU2J",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., ca",
+      "status": "открыт",
+      "amount": "6.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "R89UZGNE",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵, VIP-сервер, 1 шт., DJsigma1x1x1x1Hacker",
+      "status": "открыт",
+      "amount": "60.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "P9ZGS2X3",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., MagBat",
+      "status": "закрыт",
+      "amount": "9.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "JQA2R4JY",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 12 шт., makso_525252",
+      "status": "закрыт",
+      "amount": "36.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "J218CUL5",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., sadskgojjnfdsoigf",
+      "status": "закрыт",
+      "amount": "3.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "QTS2B6AR",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "KVEBHUGW",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., makso_525252",
+      "status": "закрыт",
+      "amount": "3.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "XABS3EFN",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "QTSSLXKQ",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "AC1SP3HC",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "KV1EVK4B",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "YB1FNS9H",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "WLBTR382",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "RQPMDTGB",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "CC7ZUAXG",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "R1A72Z99",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "ZN1Z2S91",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "закрыт",
+      "amount": "91.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "MNV1CZ3K",
+      "title": "🤤 BUNNY TRALALA 270К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
+      "status": "открыт",
+      "amount": "21.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "QA7WTR6V",
+      "title": "🤤 TRALALERO TRALALA 50К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
+      "status": "открыт",
+      "amount": "5.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "R6X8K5FC",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., SteeLABrianrot85",
+      "status": "закрыт",
+      "amount": "2.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "HMPRP512",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., eeee12_111",
+      "status": "закрыт",
+      "amount": "5.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "SEWWRUKJ",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., лв",
+      "status": "закрыт",
+      "amount": "3.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "VLKB8WYY",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., MabiLa882",
+      "status": "открыт",
+      "amount": "2.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "YVQQ3LJV",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., georgii55557",
+      "status": "открыт",
+      "amount": "10.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "K74C56B2",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., pvp_motya",
+      "status": "закрыт",
+      "amount": "5.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "ALUFK5SV",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., Six seven",
+      "status": "открыт",
+      "amount": "10.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "Y36BJVX4",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., dsawdq2214235",
+      "status": "закрыт",
+      "amount": "2.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "HP5R3A94",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., makso_525252",
+      "status": "закрыт",
+      "amount": "10.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "PT9VU91A",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 12 шт., Mirm3035",
+      "status": "закрыт",
+      "amount": "12.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "GZTJWEAD",
+      "title": "💸ИГРОВАЯ ВАЛЮТА💸 ЦЕНА ЗА 100M$, Валюта, 5 шт., TeLegramstarshop",
+      "status": "закрыт",
+      "amount": "2.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "G7G53L15",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵, VIP-сервер, 1 шт., KiLer74386473",
+      "status": "закрыт",
+      "amount": "24.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "DA59V7BN",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., Лыдыдвдв",
+      "status": "закрыт",
+      "amount": "1.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "ZNK8FNJA",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., TeLegramstarshop",
+      "status": "открыт",
+      "amount": "1.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "HTT2K126",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., ProCLawVenom",
+      "status": "открыт",
+      "amount": "1.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "JDBLX6WT",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 6 шт., TeLegramstarshop",
+      "status": "открыт",
+      "amount": "6.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "GDVC7W11",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., Magnat12_fupay",
+      "status": "открыт",
+      "amount": "5.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "MAJW2866",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., Magnat12_fupay",
+      "status": "открыт",
+      "amount": "10.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "E1ZB5N83",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "закрыт",
+      "amount": "100.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "XR2KC1TX",
+      "title": "RUB🔥, По логину🔥, 60 шт., mag_nat5",
+      "status": "открыт",
+      "amount": "65.4",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "ULYN7JSA",
+      "title": "RUB🔥, По логину🔥, 65 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "70.85",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "A2QZGVY2",
+      "title": "RUB🔥, По логину🔥, 80 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "87.2",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "HP16UCNW",
+      "title": "RUB🔥, По логину🔥, 50 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "54.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "MCAJHXD7",
+      "title": "RUB🔥, По логину🔥, 30 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "32.7",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "F6SZ597X",
+      "title": "RUB🔥, По логину🔥, 20 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "21.8",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "UETXYBGH",
+      "title": "RUB🔥, По логину🔥, 15 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "16.35",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "A9MLC34D",
+      "title": "RUB🔥, По логину🔥, 10 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "10.9",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "JZPZXJ7P",
+      "title": "RUB🔥, По логину🔥, 9 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "9.81",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "WS7GU1W6",
+      "title": "RUB🔥, По логину🔥, 1 шт., Mag_nat5",
+      "status": "открыт",
+      "amount": "1.09",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "CMK58JA6",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "открыт",
+      "amount": "100.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "F737LKAE",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "открыт",
+      "amount": "100.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "PNQP2CWS",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "открыт",
+      "amount": "100.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "X3XJMWPS",
+      "title": "150 звёзд, По username, @zanesenYirecviemom",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "DFPHTVPL",
+      "title": "Другое количество, 51 звёзд, По username, Mag_nat1",
+      "status": "открыт",
+      "amount": "100.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "D6NA2GVW",
+      "title": "Другое количество, 51 звёзд, По username, Mag_nat1",
+      "status": "открыт",
+      "amount": "100.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "CEKTM7KJ",
+      "title": "100 звёзд, По username, @Khimatow",
+      "status": "закрыт",
+      "amount": "135.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "GQ4FMC6S",
+      "title": "150 звёзд, По username, @zanecenYiRekviem",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "KGMJ7BKC",
+      "title": "250 звёзд, По username, arzik32",
+      "status": "открыт",
+      "amount": "337.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "WS58AKB2",
+      "title": "100 звёзд, По username, @wishe_dee",
+      "status": "открыт",
+      "amount": "135.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "EP27HNPZ",
+      "title": "100 звёзд, По username, @HGRWQS",
+      "status": "закрыт",
+      "amount": "135.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "HMS2KREX",
+      "title": "50 звёзд, По username, @mavr_vor",
+      "status": "закрыт",
+      "amount": "67.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "MTHA8ARR",
+      "title": "500 звёзд, По username, @mavr_vor",
+      "status": "закрыт",
+      "amount": "675.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "MWN64AVA",
+      "title": "250 звёзд, По username, @kr69099",
+      "status": "закрыт",
+      "amount": "337.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "EWDXDSRS",
+      "title": "150 звёзд, По username, nik_0990",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "P8V4DK8Q",
+      "title": "150 звёзд, По username, @TyLerderden200",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "B641SDB2",
+      "title": "150 звёзд, По username, @wicixai",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "H1J2MUB8",
+      "title": "150 звёзд, По username, @Ssswweq",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "ZBXW6VS7",
+      "title": "150 звёзд, По username, @saviikkk",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "W9JEJM1N",
+      "title": "150 звёзд, По username, @hahahahahapeLsinciki",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "G764GPDX",
+      "title": "150 звёзд, По username, @Simikvxkx",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "VWU74TPZ",
+      "title": "250 звёзд, По username, @bayerhosteL",
+      "status": "закрыт",
+      "amount": "337.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "WJCM7Z4A",
+      "title": "100 звёзд, По username, @HGRWQS",
+      "status": "закрыт",
+      "amount": "135.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "TNZDFW9K",
+      "title": "100 звёзд, По username, @erne77st",
+      "status": "закрыт",
+      "amount": "135.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "RY1JUBD6",
+      "title": "200 звёзд, По username, @niCEM3N",
+      "status": "открыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "CV65F6AD",
+      "title": "200 звёзд, По username, @Dokse1r",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "QUFHA1J7",
+      "title": "150 звёзд, По username, @rezpts190",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "A5E49WKV",
+      "title": "250 звёзд, По username, @esxda2",
+      "status": "закрыт",
+      "amount": "337.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "JY5B977X",
+      "title": "150 звёзд, По username, @AXYELA777",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "QY44XUQG",
+      "title": "150 звёзд, По username, @Bounty1352",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "K3P97VQZ",
+      "title": "300 звёзд, По username, @Gagunishe",
+      "status": "открыт",
+      "amount": "405.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "RXU43AQH",
+      "title": "200 звёзд, По username, @Ghost_Shadow_11",
+      "status": "открыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "NNAXT97R",
+      "title": "200 звёзд, По username, @a1m4888",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "N2Q4H5WW",
+      "title": "300 звёзд, По username, LportaLL",
+      "status": "открыт",
+      "amount": "405.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "Y23LK7NR",
+      "title": "150 звёзд, По username, @qiszcm",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "D9S3LS3B",
+      "title": "150 звёзд, По username, @mixsizq",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "DYLTNPWL",
+      "title": "200 звёзд, По username, Artyusha777",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "X2KGZDNJ",
+      "title": "250 звёзд, По username, mirir114",
+      "status": "закрыт",
+      "amount": "337.5",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "JWVTSEL2",
+      "title": "200 звёзд, По username, pimpachimpa",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "KLGJ8XTX",
+      "title": "200 звёзд, По username, @KCRUHSKA",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "L1DVESAD",
+      "title": "300 звёзд, По username, @NOGDiL",
+      "status": "закрыт",
+      "amount": "405.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "T9MT9AJX",
+      "title": "200 звёзд, По username, @erne77st",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "QWRZV6VE",
+      "title": "200 звёзд, По username, @Harumics",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "EFXUKQHD",
+      "title": "200 звёзд, По username, @s1mpLed1ma",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "V42MEP33",
+      "title": "200 звёзд, По username, @ALeksandriuss777",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "M7MK2EMB",
+      "title": "200 звёзд, По username, @Harumics",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "MBE4L8UC",
+      "title": "200 звёзд, По username, antibuka_ww",
+      "status": "закрыт",
+      "amount": "270.0",
+      "currency": "RUB",
+      "paid_at": ""
+    },
+    {
+      "id": "FYHSL9R7",
+      "title": "150 звёзд, По username, @MikLi567",
+      "status": "закрыт",
+      "amount": "202.5",
+      "currency": "RUB",
+      "paid_at": ""
     }
   ],
   "reviews": [
