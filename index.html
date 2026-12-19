@@ -11,7 +11,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--font);-webkit-font-smoothing:antialiased;min-height:100vh}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a,button,input{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:4px}::selection{background:#eee;color:#080808}
 .snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.snowflake{position:absolute;top:-18px;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:var(--o);animation:snow var(--t) linear var(--d) infinite;will-change:transform;filter:drop-shadow(0 0 3px #ffffff30)}@keyframes snow{0%{transform:translate3d(0,-20px,0) rotate(0)}50%{transform:translate3d(var(--w),52vh,0) rotate(140deg)}100%{transform:translate3d(calc(var(--w)*-.4),calc(100vh + 36px),0) rotate(300deg)}}
 .ambient{position:absolute;top:0;left:0;right:0;height:800px;pointer-events:none;background:radial-gradient(ellipse at 42% 0%,#242424 0,transparent 58%);opacity:.65}.ambient:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(#000,transparent 80%)}
-.wrap{width:min(1120px,calc(100% - 48px));margin:0 auto;position:relative;z-index:1}.icon{width:24px;height:24px;display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.icon.brand-icon{fill:currentColor;stroke:none}.icon.small{width:17px;height:17px}.brand{display:inline-flex;align-items:center;gap:12px;flex-shrink:0}.brand-logo{width:43px;height:43px;display:grid;place-items:center;background:linear-gradient(135deg,#fff,#bfbfbf);color:#080808;border-radius:13px;box-shadow:0 4px 20px #0005}.brand-logo .icon{width:25px;height:25px;stroke-width:2}.brand-name{font-weight:770;font-size:17px;letter-spacing:-.7px}.brand-name span{color:#aaa;font-weight:600}.header{height:92px;border-bottom:1px solid #ffffff0f;display:flex;align-items:center;justify-content:space-between;gap:26px}.nav{display:flex;gap:28px;align-items:center;margin-left:auto}.nav a{font-size:13px;color:#a8a8a8;font-weight:600;transition:color .2s}.nav a:hover{color:white}.header-socials{display:flex;gap:8px}.social-icon{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:11px;background:#151515;transition:background .2s,border-color .2s,transform .2s;color:#fff}.social-icon:hover{background:#303030;border-color:#646464;transform:translateY(-2px)}.social-icon .icon{width:20px;height:20px}
+.wrap{width:min(1120px,calc(100% - 48px));margin:0 auto;position:relative;z-index:1}.icon{width:24px;height:24px;display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.icon.brand-icon{fill:currentColor;stroke:none}.icon.small{width:17px;height:17px}.brand{display:inline-flex;align-items:center;gap:12px;flex-shrink:0}.brand-logo{width:43px;height:43px;display:grid;place-items:center;background:linear-gradient(135deg,#fff,#bfbfbf);color:#080808;border-radius:13px;box-shadow:0 4px 20px #0005}.brand-logo .icon{width:25px;height:25px;stroke-width:2}.brand-name{font-weight:770;font-size:17px;letter-spacing:-.7px}.header{height:92px;border-bottom:1px solid #ffffff0f;display:flex;align-items:center;justify-content:space-between;gap:26px}.nav{display:flex;gap:28px;align-items:center;margin-left:auto}.nav a{font-size:13px;color:#a8a8a8;font-weight:600;transition:color .2s}.nav a:hover{color:white}.header-socials{display:flex;gap:8px}.social-icon{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:11px;background:#151515;transition:background .2s,border-color .2s,transform .2s;color:#fff}.social-icon:hover{background:#303030;border-color:#646464;transform:translateY(-2px)}.social-icon .icon{width:20px;height:20px}
 .hero{padding:64px 0 50px;display:grid;grid-template-columns:1.14fr .86fr;gap:32px;align-items:stretch}.hero-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:16px 0}.eyebrow{display:flex;align-items:center;gap:8px;color:#b8b8b8;font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin:0 0 21px}.eyebrow .icon{width:15px;height:15px;color:#fff}.hero h1{font-size:clamp(42px,5.5vw,71px);line-height:1.02;letter-spacing:-.065em;font-weight:800;margin:0 0 22px}.hero h1 span{display:block;color:#a4a4a4}.intro{font-size:17px;line-height:1.7;color:#aaa;max-width:470px;margin:0 0 30px}.cta-row{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border-radius:12px;font-size:14px;font-weight:750;border:1px solid #333;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s;min-height:52px}.btn:hover{transform:translateY(-2px)}.btn-primary{background:#f5f5f5;color:#080808;border-color:#f5f5f5;box-shadow:0 5px 25px #ffffff14}.btn-primary:hover{background:#d9d9d9;border-color:#d9d9d9;box-shadow:0 6px 25px #ffffff24}.btn-secondary{background:#151515;color:#fff}.btn-secondary:hover{background:#242424;border-color:#6a6a6a}.btn .icon{width:19px;height:19px}
 .calculator{border:1px solid #333;border-radius:var(--radius);background:linear-gradient(145deg,#191919,#101010 72%);padding:26px;box-shadow:0 16px 75px #0005;position:relative;overflow:hidden}.calculator:before{content:"";height:1px;position:absolute;left:15%;right:15%;top:0;background:linear-gradient(90deg,transparent,#ffffff70,transparent)}.calc-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:26px}.calc-heading{display:flex;gap:12px;align-items:center}.symbol{display:grid;place-items:center;background:#202020;border:1px solid #343434;border-radius:12px;color:#fafafa;width:44px;height:44px;flex:none}.calc-head h2{margin:0;font-size:19px;letter-spacing:-.5px}.calc-head p{margin:5px 0 0;font-size:12px;color:var(--muted)}.input-label{display:block;font-size:13px;font-weight:650;color:#bbb;margin-bottom:9px}.amount-field{position:relative;display:flex;align-items:center;border:1px solid #3a3a3a;border-radius:12px;background:#090909;transition:border-color .2s}.amount-field:focus-within{border-color:#b6b6b6}.amount-field input{width:100%;border:0;min-width:0;background:transparent;color:#fff;padding:15px 46px 15px 15px;font-size:22px;line-height:1.2;font-weight:720;outline:none!important;appearance:textfield;-moz-appearance:textfield}.amount-field input::-webkit-inner-spin-button,.amount-field input::-webkit-outer-spin-button{appearance:none;margin:0}.amount-field>.icon{position:absolute;right:16px;color:#a0a0a0;pointer-events:none}.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0 24px}.preset{border:1px solid #303030;border-radius:9px;background:#1a1a1a;color:#aaa;padding:9px 0;font-size:13px;font-weight:650;transition:background .2s,color .2s,border-color .2s}.preset:hover{background:#292929;color:#fff}.preset.active{border-color:#858585;color:white;background:#2e2e2e}.price-row{border-top:1px solid var(--line);padding:19px 0 20px;display:flex;justify-content:space-between;gap:12px;align-items:center}.price-label{font-size:13px;color:#b3b3b3;font-weight:550}.price{font-size:29px;font-weight:760;letter-spacing:-1.3px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.08;text-align:right}.buy{display:flex;width:100%;justify-content:space-between}.buy[aria-disabled=true]{opacity:.45;cursor:not-allowed;transform:none}.calc-note{font-size:11px;color:#949494;text-align:center;margin:14px 0 0;line-height:1.5}.calc-note .icon{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin-right:3px}
 .block{padding:30px 0 39px;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin-bottom:19px}.section-head h2{font-size:25px;letter-spacing:-.9px;margin:0}.section-head p{margin:0;color:#969696;font-size:13px}.link-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.link-card{padding:17px;border-radius:16px;background:#111;border:1px solid var(--line);display:flex;align-items:center;gap:13px;min-width:0;transition:background .2s,transform .2s,border-color .2s}.link-card:hover{background:#1b1b1b;transform:translateY(-3px);border-color:#575757}.link-card .symbol{width:43px;height:43px}.link-text{min-width:0;flex:1}.link-text strong{display:block;font-size:15px;letter-spacing:-.2px;margin-bottom:4px}.link-text small{color:#999;font-size:12px;display:block;line-height:1.4}.arrow{color:#878787;transition:transform .2s,color .2s}.link-card:hover .arrow{color:#fff;transform:translate(2px,-2px)}
@@ -34,7 +34,6 @@
 .fp-review-card{background:#111111;border:1px solid #262626;border-radius:16px;padding:16px}
 .fp-review-meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#9ca3af;margin-bottom:8px}
 .fp-review-card p{margin:0;font-size:14px;line-height:1.55;color:#f3f4f6}
-.cursor-trail{position:fixed;inset:0;pointer-events:none;z-index:100;overflow:hidden}.cursor-trail span{position:absolute;top:0;left:0;color:#ddd;font-size:12px;opacity:0;will-change:transform,opacity;pointer-events:none}
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:24px;padding-top:45px}.nav{display:none}.mobile-nav{display:flex;gap:8px;overflow-x:auto;padding:12px 0}.mobile-nav a{white-space:nowrap;border:1px solid var(--line);border-radius:20px;padding:8px 12px;font-size:12px;color:#bbb}}
 @media(max-width:760px){.fp-metrics,.fp-reviews-grid{grid-template-columns:1fr}}
 @media(max-width:690px){.wrap{width:calc(100% - 32px)}.header{height:73px;gap:12px}.hero{grid-template-columns:1fr;gap:23px;padding:31px 0 32px}.link-grid,.features,.community,.milestones{grid-template-columns:1fr;gap:9px}.about-panel{grid-template-columns:1fr;padding:19px}.help{flex-direction:column;align-items:stretch;padding:19px}.footer{flex-wrap:wrap}}
@@ -57,7 +56,6 @@
 .quick-nav-links{display:flex;flex-wrap:wrap;gap:8px}
 .quick-nav-links a{padding:9px 14px;border-radius:11px;background:#171717;border:1px solid #2c2c2c;color:#f3f3f3;font-size:13px;font-weight:650}
 .quick-nav-links a:hover{background:#242424;border-color:#5a5a5a}
-
 </style>
 </head>
 <body>
@@ -99,7 +97,7 @@
 <div class="section-head"><h2 id="fp-live-title">Продажи и отзывы FunPay</h2><p id="fp-sync-status">Кэш витрины</p></div>
 <div class="fp-section-card">
 <div class="fp-head">
-<div class="fp-title-wrap"><strong>FunPay • Профиль #8106160</strong><span class="fp-badge">Безопасный кэш</span></div>
+<div class="fp-title-wrap"><strong>FunPay • Профиль #8106160</strong><span class="fp-badge" id="fpBadge">Безопасный кэш</span></div>
 <a class="btn btn-secondary" href="https://funpay.com/users/8106160/" target="_blank" rel="noopener noreferrer">Открыть профиль <svg class="icon small"><use href="#arrow"></use></svg></a>
 </div>
 <div class="fp-metrics">
@@ -174,16 +172,37 @@
 </script>
 <script>
 (()=>{
-const fallback={updatedAt:"локальный кэш",ordersCount:600,reviewsCount:600,rating:"5.0",soldByItem:[{title:"Telegram Stars",count:420},{title:"Discord Boost",count:130}],reviews:[{author:"Покупатель",item:"Telegram Stars",stars:5,date:"недавно",text:"Быстрая выдача и вежливая поддержка."}]};
+const fallback={updatedAt:"локальный кэш",ordersCount:600,closedOrdersCount:0,ordersCollected:0,ordersPartial:true,reviewsCount:600,reviewsPartial:true,rating:"5.0",soldByItem:[{title:"Telegram Stars",count:420},{title:"Discord Boost",count:130}],reviews:[{author:"Покупатель",item:"Telegram Stars",stars:5,date:"недавно",text:"Быстрая выдача и вежливая поддержка."}]};
 const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const fmtNum=(val,partial)=>val===null||val===undefined||val===""?"—":`${val}${partial?"+":""}`;
 const render=d=>{
-const o=document.getElementById("fpOrders"),r=document.getElementById("fpReviewsCount"),rt=document.getElementById("fpRating"),st=document.getElementById("fp-sync-status"),bd=document.getElementById("fpBreakdown"),rg=document.getElementById("fpReviewsGrid");
-if(o)o.textContent=d.ordersCount?`${d.ordersCount}+`:"—";
-if(r)r.textContent=d.reviewsCount?`${d.reviewsCount}+`:"—";
-if(rt)rt.textContent=d.rating||"—";
-if(st)st.textContent=`Обновлено: ${d.updatedAt||"кэш"}`;
-if(bd)bd.innerHTML=(d.soldByItem||[]).map(x=>`<span class="fp-chip">${esc(x.title)}: <b>${esc(x.count)} шт.</b></span>`).join("");
-if(rg){const list=(d.reviews||[]).slice(0,4);rg.innerHTML=list.length?list.map(item=>`<article class="fp-review-card"><div class="fp-review-meta"><span>${esc(item.author||"Покупатель")} • ${esc(item.item||"Товар")}</span><span>${"★".repeat(Math.min(5,Math.max(1,Number(item.stars)||5)))} • ${esc(item.date||"")}</span></div><p>${esc(item.text||"")}</p></article>`).join(""):`<article class="fp-review-card"><p>Отзывы появятся после обновления кэша.</p></article>`;}
+  const o=document.getElementById("fpOrders"),r=document.getElementById("fpReviewsCount"),rt=document.getElementById("fpRating"),st=document.getElementById("fp-sync-status"),bd=document.getElementById("fpBreakdown"),rg=document.getElementById("fpReviewsGrid"),badge=document.getElementById("fpBadge");
+  const ordersVal=d.ordersCount??d.closedOrdersCount??d.ordersCollected??0;
+  const reviewsVal=d.reviewsCount??(d.reviews||[]).length??0;
+  if(o)o.textContent=fmtNum(ordersVal,Boolean(d.ordersPartial));
+  if(r)r.textContent=fmtNum(reviewsVal,Boolean(d.reviewsPartial));
+  if(rt)rt.textContent=d.rating||"—";
+  if(badge)badge.textContent=(d.ordersPartial||d.reviewsPartial)?"Частичный кэш":"Полный кэш";
+  if(st){
+    const parts=[`Обновлено: ${d.updatedAt||"кэш"}`];
+    if(d.closedOrdersCount!==undefined)parts.push(`закрытых: ${d.closedOrdersCount}`);
+    if(d.ordersCollected!==undefined)parts.push(`в выборке: ${d.ordersCollected}`);
+    if(d.ordersPartial)parts.push("заказы не полностью");
+    if(d.reviewsPartial)parts.push("отзывы не полностью");
+    st.textContent=parts.join(" • ");
+  }
+  if(bd){
+    const chips=(d.soldByItem||[]).map(x=>`<span class="fp-chip">${esc(x.title)}: <b>${esc(x.count)} шт.</b></span>`);
+    chips.push(`<span class="fp-chip">ordersCount: <b>${esc(d.ordersCount ?? "—")}</b></span>`);
+    chips.push(`<span class="fp-chip">closedOrdersCount: <b>${esc(d.closedOrdersCount ?? 0)}</b></span>`);
+    chips.push(`<span class="fp-chip">ordersCollected: <b>${esc(d.ordersCollected ?? 0)}</b></span>`);
+    chips.push(`<span class="fp-chip">reviewsCount: <b>${esc(reviewsVal)}</b></span>`);
+    bd.innerHTML=chips.join("");
+  }
+  if(rg){
+    const list=(d.reviews||[]).slice(0,4);
+    rg.innerHTML=list.length?list.map(item=>`<article class="fp-review-card"><div class="fp-review-meta"><span>${esc(item.author||"Покупатель")} • ${esc(item.item||"Товар")}</span><span>${"★".repeat(Math.min(5,Math.max(1,Number(item.stars)||5)))} • ${esc(item.date||"")}</span></div><p>${esc(item.text||"")}</p></article>`).join(""):`<article class="fp-review-card"><p>Отзывы появятся после обновления кэша.</p></article>`;
+  }
 };
 render(fallback);
 fetch("./funpay-stats.json",{cache:"no-store"}).then(res=>res.ok?res.json():null).then(data=>{if(data)render({...fallback,...data});}).catch(()=>{});
