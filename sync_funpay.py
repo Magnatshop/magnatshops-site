@@ -15,7 +15,7 @@ PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160").strip()
 GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "").strip()
 OUT_PATH = Path(os.getenv("FUNPAY_OUT_PATH", "funpay-stats.json"))
 PROXY_URL = os.getenv("FUNPAY_PROXY", "").strip()
-REQUEST_DELAY = float(os.getenv("FUNPAY_REQUEST_DELAY", "1.5"))
+REQUEST_DELAY = float(os.getenv("FUNPAY_REQUEST_DELAY", "2.0"))
 EXPORT_TIMEOUT = int(os.getenv("FUNPAY_EXPORT_TIMEOUT", "300"))
 MAX_BATCHES = int(os.getenv("FUNPAY_MAX_BATCHES", "500"))
 NO_EXPORT = os.getenv("FUNPAY_NO_EXPORT", "0").strip().lower() in ("1", "true", "yes")
@@ -47,6 +47,23 @@ def build_opener() -> urllib.request.OpenerDirector:
 
 
 OPENER = build_opener()
+COOKIES: dict[str, str] = {}
+
+
+def update_cookies_from_headers(headers) -> None:
+    raw_list = headers.get_all("Set-Cookie") if hasattr(headers, "get_all") else []
+    for item in raw_list or []:
+        part = item.split(";", 1)[0].strip()
+        if "=" in part:
+            k, v = part.split("=", 1)
+            COOKIES[k.strip()] = v.strip()
+
+
+def cookie_header() -> str:
+    jar = dict(COOKIES)
+    if GOLDEN_KEY:
+        jar["golden_key"] = GOLDEN_KEY
+    return "; ".join(f"{k}={v}" for k, v in jar.items())
 
 
 def req(
@@ -60,12 +77,13 @@ def req(
     headers = {
         "User-Agent": USER_AGENT,
         "Accept": "*/*",
-        "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8",
         "Referer": f"{BASE_URL}/orders/trade/",
         "X-Requested-With": "XMLHttpRequest",
     }
-    if GOLDEN_KEY:
-        headers["Cookie"] = f"golden_key={GOLDEN_KEY}"
+    ck = cookie_header()
+    if ck:
+        headers["Cookie"] = ck
     if extra_headers:
         headers.update(extra_headers)
 
@@ -78,11 +96,13 @@ def req(
         request = urllib.request.Request(url, data=payload, headers=headers, method=method)
         try:
             with OPENER.open(request, timeout=60) as resp:
+                update_cookies_from_headers(resp.headers)
                 data = resp.read()
                 code = resp.getcode() or 200
                 return code, data if binary else data.decode("utf-8", errors="replace")
         except urllib.error.HTTPError as exc:
             last_code = exc.code
+            update_cookies_from_headers(exc.headers)
             body = exc.read()
             if exc.code in (428, 429, 500, 502, 503, 504) and attempt < retries:
                 time.sleep(min(30.0, REQUEST_DELAY * (2 ** attempt)))
@@ -98,6 +118,16 @@ def req(
 
 def clean(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def load_existing(path: Path) -> dict:
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
 
 
 def get_csrf_token(html_text: str) -> str:
@@ -131,14 +161,16 @@ def create_export(csrf_token: str, start: date | None, end: date | None) -> str:
             msg = str(json.loads(str(raw)).get("msg") or "")
         except Exception:
             msg = str(raw)[:200]
+        print(f"EXPORT_CREATE_400: {msg}")
         m = re.search(r"\d+", msg)
         raise ExportLimitReached(int(m.group()) if m else None)
     if code != 200:
-        raise RuntimeError(f"exports/create HTTP {code}")
-    url = json.loads(str(raw)).get("url", "")
+        raise RuntimeError(f"exports/create HTTP {code}: {str(raw)[:200]}")
+    payload = json.loads(str(raw))
+    url = payload.get("url", "")
     ids = urllib.parse.parse_qs(urllib.parse.urlparse(url).query).get("new") or []
     if not ids:
-        raise RuntimeError(f"No export id: {url}")
+        raise RuntimeError(f"No export id in response: {payload}")
     return ids[0]
 
 
@@ -194,54 +226,6 @@ def export_sales(csrf_token: str, start: date | None, end: date | None, created:
     return rows
 
 
-def fetch_orders_paged() -> list[dict]:
-    code, first_html = req(f"{BASE_URL}/orders/trade/")
-    if code != 200 or not isinstance(first_html, str):
-        return []
-
-    orders_by_id: dict[str, dict] = {}
-
-    def parse_page(chunk: str) -> str:
-        for idx, row in enumerate(re.findall(r'<a[^>]*class="[^"]*tc-item[^"]*"[^>]*>.*?</a>', chunk, re.S)):
-            oid_m = re.search(r'class="[^"]*tc-order[^"]*"[^>]*>([^<]+)<', row)
-            oid = clean(oid_m.group(1)) if oid_m else f"paged-{len(orders_by_id)}-{idx}"
-            title_m = re.search(r'class="[^"]*order-desc[^"]*"[^>]*>(.*?)</div>', row, re.S)
-            st_m = re.search(r'class="[^"]*tc-status[^"]*"[^>]*>(.*?)</div>', row, re.S)
-            st_text = clean(st_m.group(1)).lower() if st_m else ""
-            status = "refunded" if "возврат" in st_text or "refund" in st_text else (
-                "paid" if "оплач" in st_text or "paid" in st_text else "closed"
-            )
-            orders_by_id[oid] = {
-                "id": oid,
-                "title": clean(title_m.group(1)) if title_m else "Заказ FunPay",
-                "status": status,
-                "amount": "0",
-                "currency": "RUB",
-            }
-        m = re.search(r'name=["\']continue["\'][^>]*value=["\']([^"\']*)["\']', chunk)
-        return html.unescape(m.group(1)) if m else ""
-
-    cont = parse_page(first_html)
-    batch = 1
-    while cont and batch < MAX_BATCHES:
-        batch += 1
-        time.sleep(REQUEST_DELAY)
-        st, raw = req(f"{BASE_URL}/orders/trade/?continue={urllib.parse.quote(cont)}")
-        if st != 200 or not raw:
-            break
-        chunk = str(raw)
-        next_cont = ""
-        try:
-            payload = json.loads(chunk)
-            if isinstance(payload, dict):
-                chunk = str(payload.get("html") or payload.get("content") or "")
-                next_cont = str(payload.get("continuation") or "")
-        except json.JSONDecodeError:
-            pass
-        cont = parse_page(chunk) or next_cont
-    return list(orders_by_id.values())
-
-
 def normalize_export_orders(raw_rows: list[dict]) -> list[dict]:
     normalized = []
     for idx, row in enumerate(raw_rows):
@@ -267,9 +251,14 @@ def normalize_export_orders(raw_rows: list[dict]) -> list[dict]:
 
 def parse_reviews_chunk(chunk_html: str) -> list[dict]:
     reviews = []
-    for idx, block in enumerate(re.findall(r'<div[^>]*class="[^"]*review-item[^"]*"[^>]*>.*?</div>\s*</div>', chunk_html, re.S)):
+    blocks = re.findall(r'<div[^>]*class="[^"]*review-item[^"]*"[^>]*>.*?</div>\s*</div>', chunk_html, re.S)
+    if not blocks:
+        blocks = re.findall(r'<div[^>]*class="[^"]*media-body[^"]*"[^>]*>.*?(?=<div[^>]*class="[^"]*media-body|$)', chunk_html, re.S)
+    for idx, block in enumerate(blocks):
         author_m = re.search(r'class="[^"]*media-user-name[^"]*"[^>]*>(.*?)</a>', block, re.S)
         text_m = re.search(r'class="[^"]*review-item-text[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        if not text_m:
+            text_m = re.search(r'<p[^>]*>(.*?)</p>', block, re.S)
         item_m = re.search(r'class="[^"]*review-item-detail[^"]*"[^>]*>(.*?)</div>', block, re.S)
         date_m = re.search(r'class="[^"]*review-item-date[^"]*"[^>]*>(.*?)</div>', block, re.S)
         star_m = re.search(r'rating-(\d)', block)
@@ -286,9 +275,9 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
     return reviews
 
 
-def fetch_profile_and_reviews() -> tuple[str, list[dict], int]:
+def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
     code, raw = req(f"{BASE_URL}/users/{PROFILE_ID}/")
-    if code != 200 or not isinstance(raw, str):
+    if code != 200 or not isinstance(raw, str) or not raw:
         raise RuntimeError(f"Profile HTTP {code}")
 
     rating_m = re.search(r'class="rating-value[^"]*"[^>]*>([^<]+)<', raw)
@@ -304,12 +293,14 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int]:
     reviews_by_id = {r["id"]: r for r in parse_reviews_chunk(raw)}
     cont_m = re.search(r'data-continuation=["\']([^"\']+)["\']', raw)
     cont = html.unescape(cont_m.group(1)) if cont_m else ""
+    partial = False
     batch = 1
     while cont and batch < MAX_BATCHES:
         batch += 1
         time.sleep(REQUEST_DELAY)
         st, chunk_raw = req(f"{BASE_URL}/users/reviews/?user_id={PROFILE_ID}&continue={urllib.parse.quote(cont)}")
         if st != 200 or not chunk_raw:
+            partial = True
             break
         chunk = str(chunk_raw)
         next_cont = ""
@@ -324,7 +315,18 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int]:
             reviews_by_id[r["id"]] = r
         m = re.search(r'data-continuation=["\']([^"\']+)["\']', chunk)
         cont = (html.unescape(m.group(1)) if m else "") or next_cont
-    return rating, list(reviews_by_id.values()), max(declared, len(reviews_by_id))
+    if declared and len(reviews_by_id) < declared:
+        partial = True
+    return rating, list(reviews_by_id.values()), declared, partial
+
+
+def merge_by_id(old_items: list[dict], new_items: list[dict]) -> list[dict]:
+    merged: dict[str, dict] = {}
+    for idx, item in enumerate(old_items or []):
+        merged[str(item.get("id") or f"old-{idx}")] = item
+    for idx, item in enumerate(new_items or []):
+        merged[str(item.get("id") or f"new-{idx}")] = item
+    return list(merged.values())
 
 
 def build_sold_by_item(rows: list[dict]) -> list[dict]:
@@ -345,49 +347,74 @@ def build_sold_by_item(rows: list[dict]) -> list[dict]:
 
 
 def main() -> None:
-    if not GOLDEN_KEY:
-        raise RuntimeError("FUNPAY_GOLDEN_KEY is required")
+    existing = load_existing(OUT_PATH)
 
-    rating, reviews, reviews_count = fetch_profile_and_reviews()
+    rating, new_reviews, declared_reviews, reviews_partial = fetch_profile_and_reviews()
+    merged_reviews = merge_by_id(existing.get("reviews") or [], new_reviews)
+    reviews_count = max(
+        declared_reviews or 0,
+        len(merged_reviews),
+        int(existing.get("reviewsCount") or 0),
+    )
 
-    code, trade_html = req(f"{BASE_URL}/orders/trade/")
-    csrf = get_csrf_token(str(trade_html)) if code == 200 else ""
-
-    orders: list[dict] = []
     export_used = False
-    if not NO_EXPORT and csrf:
-        created: list[str] = []
-        try:
-            raw_orders = export_sales(csrf, None, None, created)
-            orders = normalize_export_orders(raw_orders)
-            export_used = True
-        except Exception as exc:
-            print(f"EXPORT_FALLBACK: {exc}")
+    exported_orders: list[dict] = []
+    if GOLDEN_KEY and not NO_EXPORT:
+        code, trade_html = req(f"{BASE_URL}/orders/trade/")
+        csrf = get_csrf_token(str(trade_html)) if code == 200 else ""
+        print(f"TRADE_PAGE: status={code}, has_csrf={bool(csrf)}, cookies={list(COOKIES.keys())}")
+        if csrf:
+            created: list[str] = []
+            try:
+                raw_orders = export_sales(csrf, None, None, created)
+                exported_orders = normalize_export_orders(raw_orders)
+                export_used = True
+                print(f"EXPORT_OK: rows={len(exported_orders)}")
+            except Exception as exc:
+                print(f"EXPORT_SKIP: {type(exc).__name__}: {exc}")
 
-    if not export_used:
-        orders = fetch_orders_paged()
-
-    valid_sales = [o for o in orders if o.get("status") != "refunded"]
-    refunds_count = sum(1 for o in orders if o.get("status") == "refunded")
-    orders_count = len(valid_sales) if export_used else max(len(valid_sales), reviews_count)
+    if export_used:
+        merged_orders = merge_by_id(existing.get("orders") or [], exported_orders)
+        valid_sales = [o for o in merged_orders if o.get("status") != "refunded"]
+        refunds_count = sum(1 for o in merged_orders if o.get("status") == "refunded")
+        orders_count = len(valid_sales)
+        orders_partial = False
+        sold_by_item = build_sold_by_item(valid_sales or merged_reviews)
+    else:
+        merged_orders = existing.get("orders") or []
+        valid_sales = [o for o in merged_orders if o.get("status") != "refunded"]
+        refunds_count = max(
+            sum(1 for o in merged_orders if o.get("status") == "refunded"),
+            int(existing.get("refundsCount") or 0),
+        )
+        orders_count = max(
+            len(valid_sales),
+            reviews_count,
+            int(existing.get("ordersCount") or 0),
+        )
+        orders_partial = True
+        sold_by_item = existing.get("soldByItem") or build_sold_by_item(valid_sales or merged_reviews)
 
     out = {
         "profileId": PROFILE_ID,
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "rating": rating,
+        "rating": rating or existing.get("rating") or "5.0",
         "ordersCount": orders_count,
-        "closedOrdersCount": len(valid_sales),
+        "closedOrdersCount": max(len(valid_sales), int(existing.get("closedOrdersCount") or 0)),
         "refundsCount": refunds_count,
-        "ordersCollected": len(orders),
+        "ordersCollected": max(len(merged_orders), int(existing.get("ordersCollected") or 0)),
         "reviewsCount": reviews_count,
-        "ordersPartial": not export_used,
-        "reviewsPartial": len(reviews) < reviews_count,
-        "soldByItem": build_sold_by_item(valid_sales or reviews),
-        "orders": valid_sales,
-        "reviews": reviews,
+        "ordersPartial": orders_partial,
+        "reviewsPartial": bool(reviews_partial and len(merged_reviews) < reviews_count),
+        "soldByItem": sold_by_item,
+        "orders": merged_orders,
+        "reviews": merged_reviews,
     }
     OUT_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"OK: export_used={export_used}, orders={orders_count}, refunds={refunds_count}, reviews={len(reviews)}")
+    print(
+        f"OK: export_used={export_used}, orders={orders_count}, "
+        f"refunds={refunds_count}, reviews={len(merged_reviews)} (count={reviews_count})"
+    )
 
 
 if __name__ == "__main__":
