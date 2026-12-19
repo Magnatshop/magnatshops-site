@@ -1,8 +1,9 @@
 {
-  "updatedAt": "2026-12-19 10:58 UTC",
+  "updatedAt": "2026-12-19 11:13 UTC",
   "profileId": "8106160",
   "ordersCount": 566,
-  "ordersCollected": 100,
+  "closedOrdersCount": 64,
+  "ordersCollected": 200,
   "ordersPartial": true,
   "reviewsCount": 566,
   "declaredReviewsCount": 566,
@@ -1052,6 +1053,806 @@
       "title": "150 звёзд, По username, xstasse",
       "status": "Закрыт",
       "price": "202.50 ₽"
+    },
+    {
+      "id": "S31DP1MF",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT)] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+2 ЧАСА ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., wasab1",
+      "status": "Оплачен",
+      "price": "1.98 ₽",
+      "state": "paid",
+      "isClosed": false
+    },
+    {
+      "id": "BYCD2W9U",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., iLazero777",
+      "status": "Возврат",
+      "price": "15.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "MHRUYE34",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., immortaL_guy777",
+      "status": "Возврат",
+      "price": "9.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "LL89AU2J",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., ca",
+      "status": "Возврат",
+      "price": "6.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "R89UZGNE",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵, VIP-сервер, 1 шт., DJsigma1x1x1x1Hacker",
+      "status": "Возврат",
+      "price": "60.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "P9ZGS2X3",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., MagBat",
+      "status": "Закрыт",
+      "price": "9.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "JQA2R4JY",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 12 шт., makso_525252",
+      "status": "Закрыт",
+      "price": "36.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "J218CUL5",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., sadskgojjnfdsoigf",
+      "status": "Закрыт",
+      "price": "3.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "QTS2B6AR",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "KVEBHUGW",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., makso_525252",
+      "status": "Закрыт",
+      "price": "3.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "XABS3EFN",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "QTSSLXKQ",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "AC1SP3HC",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "KV1EVK4B",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "YB1FNS9H",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "WLBTR382",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "RQPMDTGB",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "CC7ZUAXG",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "R1A72Z99",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "ZN1Z2S91",
+      "title": "🎀⭐ DISCORD NITRO FULL + 2 БУСТА ⭐ ПОДАРОЧНАЯ ССЫЛКА ⭐ 3 МЕСЯЦ ⭐🎀, Nitro, 3 месяца, Подарочная ссылка, 1 шт.",
+      "status": "Закрыт",
+      "price": "91.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "MNV1CZ3K",
+      "title": "🤤 BUNNY TRALALA 270К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
+      "status": "Возврат",
+      "price": "21.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "QA7WTR6V",
+      "title": "🤤 TRALALERO TRALALA 50К/S ❤️ ЛУЧШАЯ ЦЕНА 🤤, Предметы, Трейд, 1 шт., keksik67",
+      "status": "Возврат",
+      "price": "5.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "R6X8K5FC",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., SteeLABrianrot85",
+      "status": "Закрыт",
+      "price": "2.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "HMPRP512",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., eeee12_111",
+      "status": "Закрыт",
+      "price": "5.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "SEWWRUKJ",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 3 шт., лв",
+      "status": "Закрыт",
+      "price": "3.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "VLKB8WYY",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., MabiLa882",
+      "status": "Возврат",
+      "price": "2.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "YVQQ3LJV",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., georgii55557",
+      "status": "Возврат",
+      "price": "10.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "K74C56B2",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., pvp_motya",
+      "status": "Закрыт",
+      "price": "5.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "ALUFK5SV",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., Six seven",
+      "status": "Возврат",
+      "price": "10.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "Y36BJVX4",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 2 шт., dsawdq2214235",
+      "status": "Закрыт",
+      "price": "2.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "HP5R3A94",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁💵 [ЦЕНА ЗА 10 ЧАСОВ] 💵, VIP-сервер, 1 шт., makso_525252",
+      "status": "Закрыт",
+      "price": "10.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "PT9VU91A",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 12 шт., Mirm3035",
+      "status": "Закрыт",
+      "price": "12.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "GZTJWEAD",
+      "title": "💸ИГРОВАЯ ВАЛЮТА💸 ЦЕНА ЗА 100M$, Валюта, 5 шт., TeLegramstarshop",
+      "status": "Закрыт",
+      "price": "2.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "G7G53L15",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 24 ЧАСА] 💵, VIP-сервер, 1 шт., KiLer74386473",
+      "status": "Закрыт",
+      "price": "24.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "DA59V7BN",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., Лыдыдвдв",
+      "status": "Закрыт",
+      "price": "1.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "ZNK8FNJA",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., TeLegramstarshop",
+      "status": "Возврат",
+      "price": "1.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "HTT2K126",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., ProCLawVenom",
+      "status": "Возврат",
+      "price": "1.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "JDBLX6WT",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 6 шт., TeLegramstarshop",
+      "status": "Возврат",
+      "price": "6.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "GDVC7W11",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 5 шт., Magnat12_fupay",
+      "status": "Возврат",
+      "price": "5.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "MAJW2866",
+      "title": "🤖 [АВТО ВЫДАЧА 24/7 (МОЖНО НА EVENT) ] 🤖 🥷 [VIP СЕРВЕР] 🥷 🎁 [+1 ЧАС ЗА ОТЗЫВ]🎁 💵 [ЦЕНА ЗА 1 ЧАС] 💵, VIP-сервер, 1 шт., Magnat12_fupay",
+      "status": "Возврат",
+      "price": "10.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "E1ZB5N83",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "Закрыт",
+      "price": "100.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "XR2KC1TX",
+      "title": "RUB🔥, По логину🔥, 60 шт., mag_nat5",
+      "status": "Возврат",
+      "price": "65.40 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "ULYN7JSA",
+      "title": "RUB🔥, По логину🔥, 65 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "70.85 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "A2QZGVY2",
+      "title": "RUB🔥, По логину🔥, 80 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "87.20 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "HP16UCNW",
+      "title": "RUB🔥, По логину🔥, 50 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "54.50 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "MCAJHXD7",
+      "title": "RUB🔥, По логину🔥, 30 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "32.70 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "F6SZ597X",
+      "title": "RUB🔥, По логину🔥, 20 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "21.80 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "UETXYBGH",
+      "title": "RUB🔥, По логину🔥, 15 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "16.35 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "A9MLC34D",
+      "title": "RUB🔥, По логину🔥, 10 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "10.90 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "JZPZXJ7P",
+      "title": "RUB🔥, По логину🔥, 9 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "9.81 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "WS7GU1W6",
+      "title": "RUB🔥, По логину🔥, 1 шт., Mag_nat5",
+      "status": "Возврат",
+      "price": "1.09 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "CMK58JA6",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "Возврат",
+      "price": "100.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "F737LKAE",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "Возврат",
+      "price": "100.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "PNQP2CWS",
+      "title": "50 звёзд, По username, Mag_nat1",
+      "status": "Возврат",
+      "price": "100.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "X3XJMWPS",
+      "title": "150 звёзд, По username, @zanesenYirecviemom",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "DFPHTVPL",
+      "title": "Другое количество, 51 звёзд, По username, Mag_nat1",
+      "status": "Возврат",
+      "price": "100.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "D6NA2GVW",
+      "title": "Другое количество, 51 звёзд, По username, Mag_nat1",
+      "status": "Возврат",
+      "price": "100.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "CEKTM7KJ",
+      "title": "100 звёзд, По username, @Khimatow",
+      "status": "Закрыт",
+      "price": "135.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "GQ4FMC6S",
+      "title": "150 звёзд, По username, @zanecenYiRekviem",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "KGMJ7BKC",
+      "title": "250 звёзд, По username, arzik32",
+      "status": "Возврат",
+      "price": "337.50 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "WS58AKB2",
+      "title": "100 звёзд, По username, @wishe_dee",
+      "status": "Возврат",
+      "price": "135.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "EP27HNPZ",
+      "title": "100 звёзд, По username, @HGRWQS",
+      "status": "Закрыт",
+      "price": "135.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "HMS2KREX",
+      "title": "50 звёзд, По username, @mavr_vor",
+      "status": "Закрыт",
+      "price": "67.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "MTHA8ARR",
+      "title": "500 звёзд, По username, @mavr_vor",
+      "status": "Закрыт",
+      "price": "675.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "MWN64AVA",
+      "title": "250 звёзд, По username, @kr69099",
+      "status": "Закрыт",
+      "price": "337.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "EWDXDSRS",
+      "title": "150 звёзд, По username, nik_0990",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "P8V4DK8Q",
+      "title": "150 звёзд, По username, @TyLerderden200",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "B641SDB2",
+      "title": "150 звёзд, По username, @wicixai",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "H1J2MUB8",
+      "title": "150 звёзд, По username, @Ssswweq",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "ZBXW6VS7",
+      "title": "150 звёзд, По username, @saviikkk",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "W9JEJM1N",
+      "title": "150 звёзд, По username, @hahahahahapeLsinciki",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "G764GPDX",
+      "title": "150 звёзд, По username, @Simikvxkx",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "VWU74TPZ",
+      "title": "250 звёзд, По username, @bayerhosteL",
+      "status": "Закрыт",
+      "price": "337.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "WJCM7Z4A",
+      "title": "100 звёзд, По username, @HGRWQS",
+      "status": "Закрыт",
+      "price": "135.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "TNZDFW9K",
+      "title": "100 звёзд, По username, @erne77st",
+      "status": "Закрыт",
+      "price": "135.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "RY1JUBD6",
+      "title": "200 звёзд, По username, @niCEM3N",
+      "status": "Возврат",
+      "price": "270.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "CV65F6AD",
+      "title": "200 звёзд, По username, @Dokse1r",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "QUFHA1J7",
+      "title": "150 звёзд, По username, @rezpts190",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "A5E49WKV",
+      "title": "250 звёзд, По username, @esxda2",
+      "status": "Закрыт",
+      "price": "337.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "JY5B977X",
+      "title": "150 звёзд, По username, @AXYELA777",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "QY44XUQG",
+      "title": "150 звёзд, По username, @Bounty1352",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "K3P97VQZ",
+      "title": "300 звёзд, По username, @Gagunishe",
+      "status": "Возврат",
+      "price": "405.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "RXU43AQH",
+      "title": "200 звёзд, По username, @Ghost_Shadow_11",
+      "status": "Возврат",
+      "price": "270.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "NNAXT97R",
+      "title": "200 звёзд, По username, @a1m4888",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "N2Q4H5WW",
+      "title": "300 звёзд, По username, LportaLL",
+      "status": "Возврат",
+      "price": "405.00 ₽",
+      "state": "refunded",
+      "isClosed": false
+    },
+    {
+      "id": "Y23LK7NR",
+      "title": "150 звёзд, По username, @qiszcm",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "D9S3LS3B",
+      "title": "150 звёзд, По username, @mixsizq",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "DYLTNPWL",
+      "title": "200 звёзд, По username, Artyusha777",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "X2KGZDNJ",
+      "title": "250 звёзд, По username, mirir114",
+      "status": "Закрыт",
+      "price": "337.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "JWVTSEL2",
+      "title": "200 звёзд, По username, pimpachimpa",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "KLGJ8XTX",
+      "title": "200 звёзд, По username, @KCRUHSKA",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "L1DVESAD",
+      "title": "300 звёзд, По username, @NOGDiL",
+      "status": "Закрыт",
+      "price": "405.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "T9MT9AJX",
+      "title": "200 звёзд, По username, @erne77st",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "QWRZV6VE",
+      "title": "200 звёзд, По username, @Harumics",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "EFXUKQHD",
+      "title": "200 звёзд, По username, @s1mpLed1ma",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "V42MEP33",
+      "title": "200 звёзд, По username, @ALeksandriuss777",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "M7MK2EMB",
+      "title": "200 звёзд, По username, @Harumics",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "MBE4L8UC",
+      "title": "200 звёзд, По username, antibuka_ww",
+      "status": "Закрыт",
+      "price": "270.00 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "FYHSL9R7",
+      "title": "150 звёзд, По username, @MikLi567",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
+    },
+    {
+      "id": "TNK4RJ23",
+      "title": "150 звёзд, По username, xstasse",
+      "status": "Закрыт",
+      "price": "202.50 ₽",
+      "state": "closed",
+      "isClosed": true
     }
   ]
 }
