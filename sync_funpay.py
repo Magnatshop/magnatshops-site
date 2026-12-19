@@ -369,6 +369,30 @@ def extract_reviews_continuation(blob: str) -> str:
     return ""
 
 
+def post_reviews_page(user_id: str, cont: str, filter_val: str = "", referer: str = "") -> tuple[int, str]:
+    body = urllib.parse.urlencode({
+        "user_id": str(user_id),
+        "continue": str(cont),
+        "filter": str(filter_val),
+    }).encode("utf-8")
+    headers = {
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "X-Requested-With": "XMLHttpRequest",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    }
+    if referer:
+        headers["Referer"] = referer
+    req_obj = urllib.request.Request(f"{BASE_URL}/users/reviews", data=body, headers=headers, method="POST")
+    try:
+        with urllib.request.urlopen(req_obj, timeout=25) as resp:
+            raw_bytes = resp.read()
+            status = getattr(resp, "status", 200)
+    except urllib.error.HTTPError as exc:
+        raw_bytes = exc.read() if hasattr(exc, "read") else b""
+        status = exc.code
+    return status, raw_bytes.decode("utf-8", errors="replace")
+
+
 def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
     code, raw = req(f"{BASE_URL}/users/{PROFILE_ID}/", referer=BASE_URL)
     if code != 200 or not isinstance(raw, str) or not raw:
@@ -386,10 +410,13 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
     cont = html.unescape(cont_m.group(1)) if cont_m else ""
     partial = False
     batch = 1
-    while cont and batch < MAX_BATCHES:
+    seen_conts = set()
+    referer_url = f"{BASE_URL}/users/{PROFILE_ID}/"
+    while cont and cont not in seen_conts and batch < MAX_BATCHES:
+        seen_conts.add(cont)
         batch += 1
         time.sleep(REQUEST_DELAY)
-        st, chunk_raw = req(f"{BASE_URL}/users/reviews/?user_id={PROFILE_ID}&continue={urllib.parse.quote(cont)}")
+        st, chunk_raw = post_reviews_page(PROFILE_ID, cont, "", referer=referer_url)
         if st != 200 or not chunk_raw:
             partial = True
             break
@@ -402,10 +429,12 @@ def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
                 next_cont = str(payload.get("continuation") or "")
         except json.JSONDecodeError:
             pass
-        for r in parse_reviews_chunk(chunk):
+        parsed = parse_reviews_chunk(chunk)
+        if not parsed:
+            break
+        for r in parsed:
             reviews_by_id[r["id"]] = r
-        m = re.search(r'data-continuation=["\']([^"\']+)["\']', chunk)
-        cont = (html.unescape(m.group(1)) if m else "") or next_cont
+        cont = extract_reviews_continuation(chunk) or next_cont
     if declared and len(reviews_by_id) < declared:
         partial = True
     return rating, list(reviews_by_id.values()), declared, partial
