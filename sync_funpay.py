@@ -113,7 +113,8 @@ def _attr(block: str, name: str) -> str:
 def _class_content(block: str, class_name: str) -> str:
     m = re.search(
         rf'<(?:div|span)[^>]*class=["\'][^"\']*\b{re.escape(class_name)}\b[^"\']*["\'][^>]*>(.*?)</(?:div|span)>',
-        block, re.I | re.S
+        block,
+        re.I | re.S,
     )
     return clean_text(m.group(1)) if m else ""
 
@@ -126,13 +127,13 @@ def parse_reviews(page_html: str) -> list[dict]:
     for block in blocks:
         order_id = _attr(block, "data-order")
         if not order_id:
-            m = re.search(r'#?(\d+)', _class_content(block, "review-item-order"))
+            m = re.search(r"#?(\d+)", _class_content(block, "review-item-order"))
             order_id = m.group(1) if m else ""
         text = _class_content(block, "review-item-text")
         author = _class_content(block, "media-user-name") or "Покупатель FunPay"
         item = _class_content(block, "review-item-detail") or "Заказ FunPay"
         date = _class_content(block, "review-item-date") or "недавно"
-        rating_m = re.search(r'\brating([1-5])\b', block, re.I)
+        rating_m = re.search(r"\brating([1-5])\b", block, re.I)
         stars = int(rating_m.group(1)) if rating_m else None
         reply = _class_content(block, "review-compiled-reply")
         rid = order_id or _attr(block, "data-review-id") or _attr(block, "data-id")
@@ -140,9 +141,13 @@ def parse_reviews(page_html: str) -> list[dict]:
             rid = make_hash("rev", author, date, item, text, reply)
         if text or reply or order_id or stars:
             result.append({
-                "id": str(rid), "orderId": str(order_id) if order_id else None,
-                "author": author, "item": item[:180], "stars": stars,
-                "date": date, "text": (text or reply or item)[:600],
+                "id": str(rid),
+                "orderId": str(order_id) if order_id else None,
+                "author": author,
+                "item": item[:180],
+                "stars": stars,
+                "date": date,
+                "text": (text or reply or item)[:600],
                 "reply": reply[:600],
             })
     return result
@@ -152,9 +157,11 @@ def extract_reviews_cursor(page_html: str) -> tuple[str, str, str]:
     def hidden(name: str) -> str:
         m = re.search(
             rf'<input\b(?=[^>]*\bname=["\']{re.escape(name)}["\'])(?=[^>]*\bvalue=["\']([^"\']*)["\'])[^>]*>',
-            page_html, re.I
+            page_html,
+            re.I,
         )
         return html_lib.unescape(m.group(1)).strip() if m else ""
+
     return hidden("user_id"), hidden("filter"), hidden("continue")
 
 
@@ -181,11 +188,14 @@ def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, in
             form["filter"] = filter_value
         try:
             raw = http_request(
-                "https://funpay.com/users/reviews", golden_key, method="POST",
+                "https://funpay.com/users/reviews",
+                golden_key,
+                method="POST",
                 data=urlencode(form).encode("utf-8"),
                 extra_headers={
                     "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                    "X-Requested-With": "XMLHttpRequest", "Referer": profile_url,
+                    "X-Requested-With": "XMLHttpRequest",
+                    "Referer": profile_url,
                 },
             )
             chunk, next_cursor = raw, ""
@@ -214,18 +224,7 @@ def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, in
     return list(reviews_by_id.values()), rating, declared_reviews, partial
 
 
-def is_closed_status(status: str) -> bool:
-    s = status.lower()
-    return any(k in s for k in ("закрыт", "closed", "выполнен", "completed", "подтвержд"))
-
-
 def parse_orders_rows(chunk_html: str) -> list[dict]:
-    """
-    FunPay marks order state primarily with CSS classes on the outer
-    <a class="tc-item ..."> element:
-      warning -> refunded, info -> paid, otherwise -> closed.
-    Do not infer the state from the visible label alone.
-    """
     rows = re.findall(
         r'(<a\b(?=[^>]*\bclass=["\'][^"\']*\btc-item\b[^"\']*["\'])[^>]*>)(.*?)</a\s*>',
         chunk_html,
@@ -233,7 +232,6 @@ def parse_orders_rows(chunk_html: str) -> list[dict]:
     )
     orders: list[dict] = []
     for outer_tag, row in rows:
-        # FunPay encodes state in CSS classes on the outer order link.
         class_m = re.search(r'class=["\']([^"\']*)["\']', outer_tag, flags=re.I)
         outer_classes = class_m.group(1).lower() if class_m else ""
 
@@ -242,24 +240,18 @@ def parse_orders_rows(chunk_html: str) -> list[dict]:
         status_m = re.search(r'class=["\'][^"\']*\btc-status\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
         price_m = re.search(r'class=["\'][^"\']*\btc-price\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
 
-        oid = clean_text(oid_m.group(1)) if oid_m else ""
-        oid = oid.lstrip("#").strip()
+        oid = clean_text(oid_m.group(1)).lstrip("#").strip() if oid_m else ""
         title = clean_text(desc_m.group(1)) if desc_m else "Заказ FunPay"
         status = clean_text(status_m.group(1)) if status_m else ""
         price = clean_text(price_m.group(1)) if price_m else ""
 
         if "warning" in outer_classes:
-            state = "refunded"
-            is_closed = False
+            state, is_closed = "refunded", False
         elif "info" in outer_classes:
-            state = "paid"
-            is_closed = False
+            state, is_closed = "paid", False
         else:
-            state = "closed"
-            is_closed = True
+            state, is_closed = "closed", True
 
-        # A real order ID is the only safe deduplication key. Hashing title,
-        # status and price can collapse distinct purchases into one order.
         if not oid:
             print("ORDERS_DEBUG: skipped row without order ID")
             continue
@@ -299,7 +291,6 @@ def extract_next_cursor(page_html: str) -> tuple[str, str, str]:
 
 
 def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
-    """Return all orders and a flag indicating that pagination was incomplete."""
     if not golden_key:
         print("ORDERS_DEBUG: no golden_key")
         return [], True
@@ -313,8 +304,7 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
     if has_login:
         return [], True
 
-    first_batch = parse_orders_rows(first_html)
-    for order in first_batch:
+    for order in parse_orders_rows(first_html):
         orders_by_id[order["id"]] = order
 
     _, cursor_val, csrf = extract_next_cursor(first_html)
@@ -379,7 +369,6 @@ def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
 
         batch_orders = parse_orders_rows(chunk_html)
         if not batch_orders:
-            # Empty response with no next cursor means normal end of history.
             if next_cursor:
                 partial = True
             break
@@ -474,27 +463,24 @@ def main() -> None:
         reviews = old_reviews
 
     new_orders, orders_partial = fetch_all_orders(GOLDEN_KEY)
-    orders = merge_items(old_orders, new_orders, ("title", "status", "price")) or old_orders
+    orders = merge_items(old_orders, new_orders, ("id", "title", "status")) or old_orders
 
-    # Counts and sales breakdown are calculated from this complete fresh scan,
-    # never from accumulated old JSON data (which can preserve stale/duplicate rows).
     fresh_closed_orders = [o for o in new_orders if o.get("isClosed")]
     fresh_scoped_orders = fresh_closed_orders if ONLY_CLOSED else new_orders
     closed_orders = [o for o in orders if o.get("isClosed")]
 
-    sold_by_item, sales_summary = build_sales_stats(
-        fresh_scoped_orders if not orders_partial else [],
-        existing.get("soldByItem", []),
-    )
+    breakdown_source = fresh_scoped_orders or [o for o in orders if (o.get("isClosed") if ONLY_CLOSED else True)]
+    sold_by_item, sales_summary = build_sales_stats(breakdown_source, existing.get("soldByItem", []))
 
     reviews_count = len(reviews) if not reviews_partial else max(
         len(reviews), declared_reviews or 0, int(existing.get("reviewsCount") or 0)
     )
 
-    # Only publish a new total when the entire order history was fetched.
-    # Otherwise keep the previous verified total and mark the result partial.
     prev_orders_count = int(existing.get("ordersCount") or 0)
-    orders_count = None if orders_partial else len(fresh_scoped_orders)
+    if not orders_partial and new_orders:
+        orders_count = len(fresh_scoped_orders)
+    else:
+        orders_count = max(len(fresh_scoped_orders), len(closed_orders), prev_orders_count, reviews_count)
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
