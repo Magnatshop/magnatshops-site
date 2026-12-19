@@ -1,425 +1,370 @@
-import hashlib
-import html as html_lib
+import html
 import json
 import os
 import re
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
-from urllib.error import HTTPError
-from urllib.parse import urlencode
-from urllib.request import Request, urlopen
+from pathlib import Path
 
-PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160")
+
+PROFILE_ID = os.getenv("FUNPAY_PROFILE_ID", "8106160").strip()
 GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "").strip()
-OUT_PATH = os.getenv("FUNPAY_OUT_PATH", "funpay-stats.json")
+OUT_PATH = Path(os.getenv("FUNPAY_OUT_PATH", "funpay-stats.json"))
+PROXY_URL = os.getenv("FUNPAY_PROXY", "").strip()
 MAX_BATCHES = int(os.getenv("FUNPAY_MAX_BATCHES", "500"))
 REQUEST_DELAY = float(os.getenv("FUNPAY_REQUEST_DELAY", "2.5"))
-ONLY_CLOSED = os.getenv("FUNPAY_ONLY_CLOSED_ORDERS", "1").strip() not in ("0", "false", "False")
+ONLY_CLOSED_ORDERS = os.getenv("FUNPAY_ONLY_CLOSED_ORDERS", "1").strip() in ("1", "true", "yes")
+MAX_ORDERS_CAP = int(os.getenv("FUNPAY_MAX_ORDERS_CAP", "0"))  # 0 = без искусственного потолка
+MAX_REVIEWS_CAP = int(os.getenv("FUNPAY_MAX_REVIEWS_CAP", "0"))  # 0 = без искусственного потолка
+
+BASE_URL = "https://funpay.com"
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+
+def build_opener() -> urllib.request.OpenerDirector:
+    handlers = []
+    if PROXY_URL:
+        handlers.append(urllib.request.ProxyHandler({"http": PROXY_URL, "https": PROXY_URL}))
+    return urllib.request.build_opener(*handlers)
+
+
+OPENER = build_opener()
 
 
 def http_request(
     url: str,
-    golden_key: str,
     method: str = "GET",
-    data: bytes | None = None,
+    data: dict | None = None,
     extra_headers: dict | None = None,
-) -> str:
+    retries: int = 4,
+) -> tuple[int, str]:
     headers = {
-        "User-Agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/131.0.0.0 Safari/537.36"
-        ),
-        "Accept": "text/html,application/json,application/xhtml+xml,*/*;q=0.8",
-        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8",
-        "Referer": "https://funpay.com/orders/trade",
+        "User-Agent": USER_AGENT,
+        "Accept": "application/json, text/javascript, */*; q=0.01",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
+        "Referer": f"{BASE_URL}/users/{PROFILE_ID}/",
+        "X-Requested-With": "XMLHttpRequest",
     }
-    if golden_key:
-        headers["Cookie"] = f"golden_key={golden_key}"
+    if GOLDEN_KEY:
+        headers["Cookie"] = f"golden_key={GOLDEN_KEY}"
     if extra_headers:
         headers.update(extra_headers)
 
-    req = Request(url, data=data, headers=headers, method=method)
-    with urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    payload = None
+    if data is not None:
+        payload = urllib.parse.urlencode(data).encode("utf-8")
+        headers["Content-Type"] = "application/x-www-form-urlencoded; charset=UTF-8"
+
+    last_status = 0
+    for attempt in range(1, retries + 1):
+        req = urllib.request.Request(url, data=payload, headers=headers, method=method)
+        try:
+            with OPENER.open(req, timeout=30) as resp:
+                raw = resp.read().decode("utf-8", errors="replace")
+                return resp.getcode() or 200, raw
+        except urllib.error.HTTPError as e:
+            last_status = e.code
+            body = e.read().decode("utf-8", errors="replace")
+            if e.code in (428, 429, 500, 502, 503, 504) and attempt < retries:
+                sleep_s = min(60.0, REQUEST_DELAY * (2 ** attempt))
+                print(f"HTTP_RETRY: url={url} attempt={attempt} status={e.code} sleep={sleep_s:.1f}s")
+                time.sleep(sleep_s)
+                continue
+            return e.code, body
+        except Exception as e:
+            last_status = 0
+            if attempt < retries:
+                sleep_s = min(60.0, REQUEST_DELAY * (2 ** attempt))
+                print(f"NET_RETRY: url={url} attempt={attempt} err={e} sleep={sleep_s:.1f}s")
+                time.sleep(sleep_s)
+                continue
+            print(f"NET_ERROR: url={url} err={e}")
+            return last_status, ""
+    return last_status, ""
 
 
 def clean_text(raw: str) -> str:
-    text = html_lib.unescape(re.sub(r"<[^>]+>", " ", raw))
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    text = html.unescape(text)
     return re.sub(r"\s+", " ", text).strip()
 
 
-def make_hash(prefix: str, *parts: str) -> str:
-    raw = "|".join(p.strip() for p in parts if p)
-    return f"{prefix}_{hashlib.sha1(raw.encode('utf-8')).hexdigest()[:16]}"
+def load_existing_json(path: Path) -> dict:
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception as e:
+        print(f"WARN: failed to read existing {path}: {e}")
+        return {}
 
 
-def extract_balanced_divs(chunk_html: str, class_substr: str) -> list[str]:
-    blocks: list[str] = []
-    pattern = re.compile(rf'<div\b(?=[^>]*\bclass=["\'][^"\']*{re.escape(class_substr)}[^"\']*["\'])[^>]*>', re.I)
-    tag_re = re.compile(r"</?div\b[^>]*>", re.I)
+def parse_profile_page(page_html: str) -> dict:
+    rating_match = re.search(r'class="rating-value[^"]*"[^>]*>([^<]+)<', page_html)
+    rating = clean_text(rating_match.group(1)) if rating_match else "5.0"
 
-    pos = 0
-    while True:
-        m = pattern.search(chunk_html, pos)
-        if not m:
-            break
-        start = m.start()
-        depth = 1
-        scan = m.end()
-        while depth > 0:
-            tm = tag_re.search(chunk_html, scan)
-            if not tm:
-                break
-            if tm.group(0).startswith("</"):
-                depth -= 1
-            else:
-                depth += 1
-            scan = tm.end()
-        blocks.append(chunk_html[start:scan])
-        pos = scan
-    return blocks
-
-
-def extract_profile_counters(page_html: str) -> tuple[str, int | None]:
-    rating = "5.0"
-    rating_m = re.search(
-        r"(?:rating\d|review-rating|rating-value)[^>]*>(\d[.,]\d)|(\d[.,]\d)\s*/\s*5",
-        page_html,
-        flags=re.I,
-    )
-    if rating_m:
-        rating = (rating_m.group(1) or rating_m.group(2) or "5.0").replace(",", ".")
-
-    declared_reviews: int | None = None
+    # Пытаемся вытащить счётчик отзывов/заказов из шапки профиля, если есть
+    declared_reviews = None
     for pat in (
-        r'class="[^"]*reviews-count[^"]*"[^>]*>\s*(\d[\d\s]*)',
-        r"(\d[\d\s]*)\s*(?:отзыв(?:а|ов)?|reviews?)\b",
+        r'reviews-count[^>]*>\s*(\d+)',
+        r'Отзывы\s*<[^>]*>\s*(\d+)',
+        r'data-total["\']?\s*[:=]\s*["\']?(\d+)',
     ):
-        m = re.search(pat, page_html, flags=re.I)
+        m = re.search(pat, page_html, re.IGNORECASE)
         if m:
-            digits = re.sub(r"\D", "", m.group(1))
-            if digits and int(digits) >= 10:
-                declared_reviews = int(digits)
-                break
-    return rating, declared_reviews
+            declared_reviews = int(m.group(1))
+            break
+
+    reviews = parse_reviews_chunk(page_html)
+    cont_match = re.search(r'data-continuation=["\']([^"\']+)["\']', page_html)
+    continuation = html.unescape(cont_match.group(1)) if cont_match else ""
+    return {
+        "rating": rating or "5.0",
+        "declaredReviews": declared_reviews,
+        "reviews": reviews,
+        "continuation": continuation,
+    }
 
 
-def _attr(block: str, name: str) -> str:
-    m = re.search(rf'\b{re.escape(name)}=["\']([^"\']*)', block, re.I)
-    return html_lib.unescape(m.group(1)).strip() if m else ""
-
-
-def _class_content(block: str, class_name: str) -> str:
-    m = re.search(
-        rf'<(?:div|span)[^>]*class=["\'][^"\']*\b{re.escape(class_name)}\b[^"\']*["\'][^>]*>(.*?)</(?:div|span)>',
-        block,
-        re.I | re.S,
-    )
-    return clean_text(m.group(1)) if m else ""
-
-
-def parse_reviews(page_html: str) -> list[dict]:
-    blocks = extract_balanced_divs(page_html, "review-container")
+def parse_reviews_chunk(chunk_html: str) -> list[dict]:
+    items = []
+    blocks = re.findall(r'<div[^>]*class="[^"]*review-item[^"]*"[^>]*>.*?</div>\s*</div>', chunk_html, re.S)
     if not blocks:
-        blocks = extract_balanced_divs(page_html, "review-item")
-    result = []
-    for block in blocks:
-        order_id = _attr(block, "data-order")
-        if not order_id:
-            m = re.search(r"#?(\d+)", _class_content(block, "review-item-order"))
-            order_id = m.group(1) if m else ""
-        text = _class_content(block, "review-item-text")
-        author = _class_content(block, "media-user-name") or "Покупатель FunPay"
-        item = _class_content(block, "review-item-detail") or "Заказ FunPay"
-        date = _class_content(block, "review-item-date") or "недавно"
-        rating_m = re.search(r"\brating([1-5])\b", block, re.I)
-        stars = int(rating_m.group(1)) if rating_m else None
-        reply = _class_content(block, "review-compiled-reply")
-        rid = order_id or _attr(block, "data-review-id") or _attr(block, "data-id")
-        if not rid:
-            rid = make_hash("rev", author, date, item, text, reply)
-        if text or reply or order_id or stars:
-            result.append({
-                "id": str(rid),
-                "orderId": str(order_id) if order_id else None,
-                "author": author,
-                "item": item[:180],
+        blocks = re.findall(r'<div[^>]*class="[^"]*media-body[^"]*"[^>]*>.*?(?=<div[^>]*class="[^"]*media-body|$)', chunk_html, re.S)
+
+    for idx, block in enumerate(blocks):
+        author_m = re.search(r'class="[^"]*media-user-name[^"]*"[^>]*>(.*?)</a>', block, re.S)
+        author = clean_text(author_m.group(1)) if author_m else "Покупатель"
+
+        text_m = re.search(r'class="[^"]*review-item-text[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        if not text_m:
+            text_m = re.search(r'<p[^>]*>(.*?)</p>', block, re.S)
+        text = clean_text(text_m.group(1)) if text_m else ""
+
+        item_m = re.search(r'class="[^"]*review-item-detail[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        item = clean_text(item_m.group(1)) if item_m else "Заказ FunPay"
+
+        date_m = re.search(r'class="[^"]*review-item-date[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        date_str = clean_text(date_m.group(1)) if date_m else ""
+
+        stars = 5
+        star_m = re.search(r'rating-(\d)', block)
+        if star_m:
+            stars = max(1, min(5, int(star_m.group(1))))
+
+        rid_m = re.search(r'data-id=["\']?(\d+)', block)
+        rid = rid_m.group(1) if rid_m else f"{author}|{date_str}|{text[:40]}|{idx}"
+
+        if text or item:
+            items.append({
+                "id": rid,
+                "author": author or "Покупатель",
+                "item": item or "Заказ FunPay",
                 "stars": stars,
-                "date": date,
-                "text": (text or reply or item)[:600],
-                "reply": reply[:600],
+                "date": date_str,
+                "text": text,
             })
-    return result
+    return items
 
 
-def extract_reviews_cursor(page_html: str) -> tuple[str, str, str]:
-    def hidden(name: str) -> str:
-        m = re.search(
-            rf'<input\b(?=[^>]*\bname=["\']{re.escape(name)}["\'])(?=[^>]*\bvalue=["\']([^"\']*)["\'])[^>]*>',
-            page_html,
-            re.I,
-        )
-        return html_lib.unescape(m.group(1)).strip() if m else ""
+def fetch_all_reviews(profile_html: str) -> tuple[list[dict], int | None, bool]:
+    parsed = parse_profile_page(profile_html)
+    declared = parsed["declaredReviews"]
+    collected: dict[str, dict] = {}
+    for r in parsed["reviews"]:
+        collected[r["id"]] = r
 
-    return hidden("user_id"), hidden("filter"), hidden("continue")
-
-
-def fetch_reviews(profile_id: str, golden_key: str) -> tuple[list[dict], str, int | None, bool]:
-    profile_url = f"https://funpay.com/users/{profile_id}/"
-    page_html = http_request(profile_url, golden_key)
-    rating, declared_reviews = extract_profile_counters(page_html)
-    reviews_by_id = {r["id"]: r for r in parse_reviews(page_html)}
-    user_id, filter_value, cursor = extract_reviews_cursor(page_html)
-    user_id = user_id or profile_id
-    seen: set[str] = set()
+    continuation = parsed["continuation"]
     partial = False
     batch = 1
 
-    while cursor:
-        if batch >= MAX_BATCHES or cursor in seen:
-            partial = True
-            print("REVIEWS_DEBUG: pagination stopped (batch limit/repeated cursor)")
+    while continuation and batch < MAX_BATCHES:
+        if MAX_REVIEWS_CAP and len(collected) >= MAX_REVIEWS_CAP:
             break
-        seen.add(cursor)
+        batch += 1
         time.sleep(REQUEST_DELAY)
-        form = {"user_id": user_id, "continue": cursor}
-        if filter_value:
-            form["filter"] = filter_value
-        try:
-            raw = http_request(
-                "https://funpay.com/users/reviews",
-                golden_key,
-                method="POST",
-                data=urlencode(form).encode("utf-8"),
-                extra_headers={
-                    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                    "X-Requested-With": "XMLHttpRequest",
-                    "Referer": profile_url,
-                },
-            )
-            chunk, next_cursor = raw, ""
-            if raw.lstrip().startswith("{"):
-                data = json.loads(raw)
-                chunk = str(data.get("html") or data.get("content") or "")
-                next_cursor = str(data.get("continue") or "").strip()
-            page_reviews = parse_reviews(chunk)
-            for review in page_reviews:
-                reviews_by_id[review["id"]] = review
-            if not next_cursor:
-                _, _, next_cursor = extract_reviews_cursor(chunk)
-            print(f"REVIEWS_DEBUG: batch={batch + 1}, parsed={len(page_reviews)}, total={len(reviews_by_id)}")
-            if not next_cursor:
-                break
-            cursor = next_cursor
-            batch += 1
-        except Exception as exc:
-            partial = True
-            print(f"REVIEWS_DEBUG: batch error: {exc}")
-            break
-
-    if declared_reviews and len(reviews_by_id) < declared_reviews:
-        partial = True
-    print(f"REVIEWS_DEBUG: collected={len(reviews_by_id)}, declared={declared_reviews}, partial={partial}")
-    return list(reviews_by_id.values()), rating, declared_reviews, partial
-
-
-def parse_orders_rows(chunk_html: str) -> list[dict]:
-    rows = re.findall(
-        r'(<a\b(?=[^>]*\bclass=["\'][^"\']*\btc-item\b[^"\']*["\'])[^>]*>)(.*?)</a\s*>',
-        chunk_html,
-        flags=re.I | re.S,
-    )
-    orders: list[dict] = []
-    for outer_tag, row in rows:
-        class_m = re.search(r'class=["\']([^"\']*)["\']', outer_tag, flags=re.I)
-        outer_classes = class_m.group(1).lower() if class_m else ""
-
-        oid_m = re.search(r'class=["\'][^"\']*\btc-order\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
-        desc_m = re.search(r'class=["\'][^"\']*\border-desc\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
-        status_m = re.search(r'class=["\'][^"\']*\btc-status\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
-        price_m = re.search(r'class=["\'][^"\']*\btc-price\b[^"\']*["\'][^>]*>(.*?)</div>', row, flags=re.I | re.S)
-
-        oid = clean_text(oid_m.group(1)).lstrip("#").strip() if oid_m else ""
-        title = clean_text(desc_m.group(1)) if desc_m else "Заказ FunPay"
-        status = clean_text(status_m.group(1)) if status_m else ""
-        price = clean_text(price_m.group(1)) if price_m else ""
-
-        if "warning" in outer_classes:
-            state, is_closed = "refunded", False
-        elif "info" in outer_classes:
-            state, is_closed = "paid", False
-        else:
-            state, is_closed = "closed", True
-
-        if not oid:
-            print("ORDERS_DEBUG: skipped row without order ID")
-            continue
-
-        orders.append({
-            "id": oid,
-            "title": title[:180],
-            "status": status[:40] or state,
-            "price": price[:30],
-            "state": state,
-            "isClosed": is_closed,
-        })
-    return orders
-
-
-def extract_next_cursor(page_html: str) -> tuple[str, str, str]:
-    cursor_val = ""
-    for pattern in (
-        r'name=["\']continue["\'][^>]*value=["\']([^"\']+)',
-        r'value=["\']([^"\']+)["\'][^>]*name=["\']continue["\']',
-        r'data-continue=["\']([^"\']+)',
-        r'"continue"\s*:\s*"([^"]+)"',
-    ):
-        m = re.search(pattern, page_html, flags=re.I)
-        if m and m.group(1).strip():
-            cursor_val = html_lib.unescape(m.group(1)).strip()
-            break
-
-    csrf = ""
-    csrf_m = re.search(r'data-app-data=["\']([^"\']+)["\']', page_html, flags=re.I)
-    if csrf_m:
-        app_raw = html_lib.unescape(csrf_m.group(1))
-        cm = re.search(r'"csrf-token"\s*:\s*"([^"]+)"', app_raw)
-        if cm:
-            csrf = cm.group(1)
-    return "continue", cursor_val, csrf
-
-
-def fetch_all_orders(golden_key: str) -> tuple[list[dict], bool]:
-    if not golden_key:
-        print("ORDERS_DEBUG: no golden_key")
-        return [], True
-
-    orders_by_id: dict[str, dict] = {}
-    first_html = http_request("https://funpay.com/orders/trade", golden_key)
-    has_login = "auth/login" in first_html or (
-        "Вход" in first_html[:4000] and "tc-item" not in first_html[:4000]
-    )
-    print(f"ORDERS_DEBUG: first page len={len(first_html)}, login={has_login}")
-    if has_login:
-        return [], True
-
-    for order in parse_orders_rows(first_html):
-        orders_by_id[order["id"]] = order
-
-    _, cursor_val, csrf = extract_next_cursor(first_html)
-    seen_cursors: set[str] = set()
-    partial = False
-    batch = 2
-
-    while cursor_val:
-        if batch > MAX_BATCHES or cursor_val in seen_cursors:
-            partial = True
-            print("ORDERS_DEBUG: pagination stopped (batch limit or repeated cursor)")
-            break
-
-        seen_cursors.add(cursor_val)
-        wait = REQUEST_DELAY
-        raw = ""
-        success = False
-
-        for attempt in range(4):
-            time.sleep(wait)
-            form = {"continue": cursor_val}
-            if csrf:
-                form["csrf_token"] = csrf
-            try:
-                raw = http_request(
-                    "https://funpay.com/orders/trade",
-                    golden_key,
-                    method="POST",
-                    data=urlencode(form).encode("utf-8"),
-                    extra_headers={
-                        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                        "X-Requested-With": "XMLHttpRequest",
-                    },
-                )
-                success = True
-                break
-            except HTTPError as exc:
-                print(f"ORDERS_DEBUG: batch {batch} attempt {attempt + 1}: HTTP {exc.code}")
-                if exc.code in (428, 429):
-                    wait = min(wait * 2.5, 90.0)
-                    continue
-                break
-            except Exception as exc:
-                print(f"ORDERS_DEBUG: batch {batch} error: {exc}")
-                break
-
-        if not success:
+        url = f"{BASE_URL}/users/reviews/?user_id={PROFILE_ID}&continue={urllib.parse.quote(continuation)}"
+        status, raw = http_request(url)
+        if status != 200 or not raw.strip():
+            print(f"REVIEWS_DEBUG: batch={batch} HTTP {status}")
             partial = True
             break
 
         chunk_html = raw
-        next_cursor = ""
-        if raw.lstrip().startswith("{"):
-            try:
-                data = json.loads(raw)
-                chunk_html = str(data.get("html") or data.get("content") or "")
-                next_cursor = str(data.get("continue") or data.get("next") or "").strip()
-                csrf = str(data.get("csrf-token") or csrf)
-            except (TypeError, ValueError):
-                partial = True
-                break
+        next_cont = ""
+        try:
+            payload = json.loads(raw)
+            if isinstance(payload, dict):
+                chunk_html = payload.get("html") or payload.get("content") or ""
+                next_cont = str(payload.get("continuation") or payload.get("next") or "")
+        except json.JSONDecodeError:
+            m = re.search(r'data-continuation=["\']([^"\']+)["\']', raw)
+            next_cont = html.unescape(m.group(1)) if m else ""
 
-        batch_orders = parse_orders_rows(chunk_html)
-        if not batch_orders:
-            if next_cursor:
-                partial = True
+        rows = parse_reviews_chunk(chunk_html)
+        before = len(collected)
+        for r in rows:
+            collected[r["id"]] = r
+        added = len(collected) - before
+        print(f"REVIEWS_DEBUG: batch={batch}, parsed={len(rows)}, added={added}, total={len(collected)}")
+
+        if not next_cont or next_cont == continuation or (added == 0 and batch > 3):
+            break
+        continuation = next_cont
+
+    if declared and len(collected) < declared:
+        partial = True
+
+    reviews_list = list(collected.values())
+    if MAX_REVIEWS_CAP:
+        reviews_list = reviews_list[:MAX_REVIEWS_CAP]
+    return reviews_list, declared, partial
+
+
+def parse_orders_html(page_html: str) -> tuple[list[dict], str, int | None]:
+    total_found = None
+    m_total = re.search(r'(?:Всего|Найдено)[^0-9]{0,20}(\d[\d\s]{1,8})', page_html, re.IGNORECASE)
+    if m_total:
+        digits = re.sub(r"\s+", "", m_total.group(1))
+        if digits.isdigit():
+            total_found = int(digits)
+
+    orders = []
+    rows = re.findall(r'<a[^>]*class="[^"]*tc-item[^"]*"[^>]*>.*?</a>', page_html, re.S)
+    if not rows:
+        rows = re.findall(r'<tr[^>]*class="[^"]*order-row[^"]*"[^>]*>.*?</tr>', page_html, re.S)
+
+    for idx, row in enumerate(rows):
+        oid_m = re.search(r'class="[^"]*tc-order[^"]*"[^>]*>([^<]+)<', row)
+        oid = clean_text(oid_m.group(1)) if oid_m else f"row-{idx}"
+
+        title_m = re.search(r'class="[^"]*order-desc[^"]*"[^>]*>(.*?)</div>', row, re.S)
+        if not title_m:
+            title_m = re.search(r'class="[^"]*tc-desc[^"]*"[^>]*>(.*?)</div>', row, re.S)
+        title = clean_text(title_m.group(1)) if title_m else "Заказ FunPay"
+
+        status_m = re.search(r'class="[^"]*tc-status[^"]*"[^>]*>(.*?)</div>', row, re.S)
+        status_text = clean_text(status_m.group(1)) if status_m else ""
+        is_closed = any(k in status_text.lower() for k in ("закрыт", "выполнен", "closed", "completed"))
+
+        orders.append({
+            "id": oid,
+            "title": title,
+            "status": status_text,
+            "closed": is_closed,
+        })
+
+    cont_m = re.search(r'name=["\']continue["\'][^>]*value=["\']([^"\']*)["\']', page_html)
+    if not cont_m:
+        cont_m = re.search(r'data-continuation=["\']([^"\']*)["\']', page_html)
+    continuation = html.unescape(cont_m.group(1)) if cont_m else ""
+    return orders, continuation, total_found
+
+
+def fetch_all_orders() -> tuple[list[dict], int, int | None, bool]:
+    if not GOLDEN_KEY:
+        print("ORDERS_DEBUG: no FUNPAY_GOLDEN_KEY, skipping trade history")
+        return [], 0, None, True
+
+    status, first_html = http_request(f"{BASE_URL}/orders/trade/")
+    logged_in = ("golden_key" not in first_html.lower()) and ("orders" in first_html.lower() or "tc-item" in first_html.lower())
+    print(f"ORDERS_DEBUG: first page status={status} len={len(first_html)}, login={logged_in}")
+    if status != 200 or not first_html:
+        return [], 0, None, True
+
+    collected: dict[str, dict] = {}
+    orders, continuation, declared_total = parse_orders_html(first_html)
+    for o in orders:
+        collected[o["id"]] = o
+
+    partial = False
+    batch = 1
+
+    while continuation and batch < MAX_BATCHES:
+        if MAX_ORDERS_CAP and len(collected) >= MAX_ORDERS_CAP:
+            break
+        batch += 1
+        time.sleep(REQUEST_DELAY)
+        url = f"{BASE_URL}/orders/trade/?continue={urllib.parse.quote(continuation)}"
+        st, raw = http_request(url)
+        if st != 200 or not raw.strip():
+            print(f"ORDERS_DEBUG: batch {batch} HTTP {st}")
+            partial = True
             break
 
-        before = len(orders_by_id)
-        for order in batch_orders:
-            orders_by_id[order["id"]] = order
-        print(
-            f"ORDERS_DEBUG: batch {batch} parsed={len(batch_orders)}, "
-            f"added={len(orders_by_id) - before}, unique={len(orders_by_id)}"
-        )
+        chunk_html = raw
+        next_cont = ""
+        try:
+            payload = json.loads(raw)
+            if isinstance(payload, dict):
+                chunk_html = payload.get("html") or payload.get("content") or ""
+                next_cont = str(payload.get("continuation") or "")
+        except json.JSONDecodeError:
+            pass
 
-        if not next_cursor:
-            _, next_cursor, next_csrf = extract_next_cursor(chunk_html)
-            if next_csrf:
-                csrf = next_csrf
-        cursor_val = next_cursor
-        batch += 1
+        chunk_orders, parsed_cont, _ = parse_orders_html(chunk_html)
+        if parsed_cont:
+            next_cont = parsed_cont
 
-    print(
-        f"ORDERS_DEBUG: finished unique={len(orders_by_id)}, "
-        f"closed={sum(1 for x in orders_by_id.values() if x['isClosed'])}, partial={partial}"
-    )
-    return list(orders_by_id.values()), partial
+        before = len(collected)
+        for o in chunk_orders:
+            collected[o["id"]] = o
+        added = len(collected) - before
+        print(f"ORDERS_DEBUG: batch={batch}, parsed={len(chunk_orders)}, added={added}, unique={len(collected)}")
+
+        if not next_cont or next_cont == continuation or (added == 0 and batch > 3):
+            break
+        continuation = next_cont
+
+    all_orders = list(collected.values())
+    if ONLY_CLOSED_ORDERS:
+        closed_orders = [o for o in all_orders if o.get("closed")]
+        orders_for_stats = closed_orders if closed_orders else all_orders
+    else:
+        orders_for_stats = all_orders
+
+    closed_count = sum(1 for o in all_orders if o.get("closed"))
+    if declared_total and len(all_orders) < declared_total:
+        partial = True
+
+    print(f"ORDERS_DEBUG: finished unique={len(all_orders)}, closed={closed_count}, partial={partial}")
+    return orders_for_stats, closed_count, declared_total, partial
 
 
-def merge_items(old_list: list[dict], new_list: list[dict], keys: tuple[str, ...]) -> list[dict]:
+def merge_by_id(old_items: list[dict], new_items: list[dict]) -> list[dict]:
     merged: dict[str, dict] = {}
-    for item in old_list:
-        k = str(item.get("id") or make_hash("it", *(str(item.get(x, "")) for x in keys)))
-        merged[k] = {**item, "id": k}
-    for item in new_list:
-        k = str(item.get("id") or make_hash("it", *(str(item.get(x, "")) for x in keys)))
-        merged[k] = {**merged.get(k, {}), **item, "id": k}
+    for idx, item in enumerate(old_items or []):
+        key = str(item.get("id") or f"old-{idx}")
+        merged[key] = item
+    for idx, item in enumerate(new_items or []):
+        key = str(item.get("id") or f"new-{idx}")
+        merged[key] = item
     return list(merged.values())
 
 
-def build_sales_stats(orders: list[dict], fallback_sold: list[dict]) -> tuple[list[dict], dict]:
-    if not orders:
-        return fallback_sold, {}
+def build_sales_stats(
+    orders: list[dict],
+    reviews: list[dict],
+    fallback_sold: list[dict],
+    orders_partial: bool,
+) -> tuple[list[dict], dict]:
+    source = orders if (orders and not orders_partial) else (reviews or orders)
+    if not source:
+        return fallback_sold, {"source": "cache", "totalAnalyzed": 0, "topItems": []}
 
-    by_title: dict[str, int] = {}
-    by_status: dict[str, int] = {}
     buckets = {"Telegram Stars": 0, "Discord Boost": 0, "Прочие товары": 0}
+    by_title: dict[str, int] = {}
 
-    for o in orders:
-        title = (o.get("title") or "Заказ FunPay").strip()
-        status = (o.get("status") or "unknown").strip()
+    for row in source:
+        title = (row.get("title") or row.get("item") or "Заказ FunPay").strip()
         by_title[title] = by_title.get(title, 0) + 1
-        by_status[status] = by_status.get(status, 0) + 1
-
         low = title.lower()
         if any(k in low for k in ("star", "звёзд", "звезд", "tg stars", "telegram")):
             buckets["Telegram Stars"] += 1
@@ -433,79 +378,80 @@ def build_sales_stats(orders: list[dict], fallback_sold: list[dict]) -> tuple[li
         {"title": k, "count": v, "share": f"{round(v * 100 / total)}%"}
         for k, v in buckets.items()
     ]
-    top_items = [
-        {"title": k, "count": v}
-        for k, v in sorted(by_title.items(), key=lambda x: x[1], reverse=True)[:30]
-    ]
     summary = {
-        "totalCollectedOrders": len(orders),
-        "byStatus": by_status,
-        "topItems": top_items,
+        "source": "orders" if (orders and not orders_partial) else "reviews_fallback",
+        "totalAnalyzed": len(source),
+        "topItems": [
+            {"title": k, "count": v}
+            for k, v in sorted(by_title.items(), key=lambda x: x[1], reverse=True)[:40]
+        ],
     }
     return sold_by_item, summary
 
 
 def main() -> None:
-    existing: dict = {}
-    if os.path.exists(OUT_PATH):
-        try:
-            with open(OUT_PATH, "r", encoding="utf-8") as f:
-                existing = json.load(f)
-        except Exception:
-            existing = {}
+    existing = load_existing_json(OUT_PATH)
 
-    old_reviews = existing.get("reviews", []) if isinstance(existing.get("reviews"), list) else []
-    old_orders = existing.get("orders", []) if isinstance(existing.get("orders"), list) else []
+    status, profile_html = http_request(f"{BASE_URL}/users/{PROFILE_ID}/")
+    if status != 200 or not profile_html:
+        raise RuntimeError(f"Failed to fetch profile #{PROFILE_ID}: HTTP {status}")
 
-    new_reviews, rating, declared_reviews, reviews_partial = fetch_reviews(PROFILE_ID, GOLDEN_KEY)
-    reviews = merge_items(old_reviews, new_reviews, ("author", "date", "text")) if reviews_partial else new_reviews
-    if reviews_partial and not reviews:
-        reviews = old_reviews
+    new_reviews, declared_reviews, reviews_partial = fetch_all_reviews(profile_html)
+    merged_reviews = merge_by_id(existing.get("reviews") or [], new_reviews)
 
-    new_orders, orders_partial = fetch_all_orders(GOLDEN_KEY)
-    orders = merge_items(old_orders, new_orders, ("id", "title", "status")) or old_orders
+    new_orders, closed_orders_count, declared_orders, orders_partial = fetch_all_orders()
+    merged_orders = merge_by_id(existing.get("orders") or [], new_orders)
 
-    fresh_closed_orders = [o for o in new_orders if o.get("isClosed")]
-    fresh_scoped_orders = fresh_closed_orders if ONLY_CLOSED else new_orders
-    closed_orders = [o for o in orders if o.get("isClosed")]
+    profile_parsed = parse_profile_page(profile_html)
+    rating = profile_parsed["rating"] or existing.get("rating") or "5.0"
 
-    breakdown_source = fresh_scoped_orders or [o for o in orders if (o.get("isClosed") if ONLY_CLOSED else True)]
-    sold_by_item, sales_summary = build_sales_stats(breakdown_source, existing.get("soldByItem", []))
-
-    reviews_count = len(reviews) if not reviews_partial else max(
-        len(reviews), declared_reviews or 0, int(existing.get("reviewsCount") or 0)
+    prev_reviews_count = int(existing.get("reviewsCount") or 0)
+    reviews_count = max(
+        declared_reviews or 0,
+        len(merged_reviews),
+        prev_reviews_count,
     )
 
     prev_orders_count = int(existing.get("ordersCount") or 0)
-    if not orders_partial and new_orders:
-        orders_count = len(fresh_scoped_orders)
-    else:
-        orders_count = max(len(fresh_scoped_orders), len(closed_orders), prev_orders_count, reviews_count)
+    orders_count = max(
+        declared_orders or 0,
+        len(merged_orders),
+        reviews_count,
+        prev_orders_count,
+    )
 
-    payload = {
-        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+    effective_closed = max(closed_orders_count, int(existing.get("closedOrdersCount") or 0))
+    effective_orders_partial = bool(orders_partial and len(merged_orders) < (declared_orders or orders_count))
+    effective_reviews_partial = bool(reviews_partial and len(merged_reviews) < (declared_reviews or reviews_count))
+
+    sold_by_item, sales_summary = build_sales_stats(
+        orders=merged_orders,
+        reviews=merged_reviews,
+        fallback_sold=existing.get("soldByItem") or [],
+        orders_partial=effective_orders_partial,
+    )
+
+    out_data = {
         "profileId": PROFILE_ID,
+        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "rating": rating,
         "ordersCount": orders_count,
-        "closedOrdersCount": len(closed_orders),
-        "ordersCollected": len(orders),
-        "ordersPartial": bool(orders_partial),
+        "closedOrdersCount": effective_closed,
+        "ordersCollected": len(merged_orders),
         "reviewsCount": reviews_count,
-        "declaredReviewsCount": declared_reviews,
-        "reviewsPartial": bool(reviews_partial),
-        "rating": rating or existing.get("rating", "5.0"),
+        "ordersPartial": effective_orders_partial,
+        "reviewsPartial": effective_reviews_partial,
         "soldByItem": sold_by_item,
-        "salesSummary": sales_summary or existing.get("salesSummary", {}),
-        "reviews": reviews,
-        "orders": orders,
+        "salesSummary": sales_summary,
+        "orders": merged_orders,
+        "reviews": merged_reviews,
     }
 
-    with open(OUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
-
+    OUT_PATH.write_text(json.dumps(out_data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(
-        f"Updated {OUT_PATH}: reviews={len(reviews)} (count={reviews_count}, partial={reviews_partial}), "
-        f"closed_orders={len(closed_orders)}, orders_collected={len(orders)}, "
-        f"orders_count={orders_count}, partial={orders_partial}"
+        f"Updated {OUT_PATH}: reviews={len(merged_reviews)} (count={reviews_count}, partial={effective_reviews_partial}), "
+        f"closed_orders={effective_closed}, orders_collected={len(merged_orders)}, orders_count={orders_count}, "
+        f"partial={effective_orders_partial}"
     )
 
 
