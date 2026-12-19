@@ -23,7 +23,7 @@
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.filter-btn{padding:9px 15px;border-radius:11px;border:1px solid #2e2e2e;background:#141414;color:#b5b5b5;font-size:13px;font-weight:650;transition:background .2s,color .2s,border-color .2s}.filter-btn:hover{background:#222;color:#fff}.filter-btn.active{background:#f5f5f5;color:#080808;border-color:#f5f5f5}
 .reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:#111;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}.meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);flex-wrap:wrap}.card p{margin:0;font-size:14px;line-height:1.6;color:#ececec;white-space:pre-wrap;word-break:break-word}
 .reply-box{border-left:2px solid #444;padding:8px 12px;background:#151515;border-radius:0 10px 10px 0;font-size:13px;line-height:1.5;color:#c9c9c9;white-space:pre-wrap;word-break:break-word}.reply-box strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#8e8e8e;margin-bottom:3px}
-.card-footer{margin-top:auto;padding-top:8px;border-top:1px solid #ffffff0d;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#9b9b9b}.subtag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:8px;background:#181818;border:1px solid #2c2c2c;color:#e2e2e2;font-weight:600}
+.card-footer{margin-top:auto;padding-top:8px;border-top:1px solid #ffffff0d;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#9b9b9b}.badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.subtag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:8px;background:#181818;border:1px solid #2c2c2c;color:#e2e2e2;font-weight:600}.price-tag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:8px;background:#1d1d1d;border:1px solid #3a3a3a;color:#f5f5f5;font-weight:700}
 .pager-wrap{margin-top:16px;display:flex;justify-content:center}
 .footer{border-top:1px solid #ffffff10;padding:25px 0 36px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:24px}.footer .brand-logo{width:34px;height:34px;border-radius:10px}.footer .brand-logo .icon{width:19px;height:19px}.footer .brand-name{font-size:15px}.footer p{font-size:12px;color:#868686;margin:0}.footer .header-socials{gap:7px}.footer .social-icon{width:34px;height:34px}.footer .social-icon .icon{width:17px;height:17px}
 .mobile-nav{display:none}
@@ -121,19 +121,16 @@
       snow.appendChild(f);
     }
   }
-  const BASE_CATEGORIES=["Telegram","Discord"];
+  const BASE_CATEGORIES=["Telegram","Discord","Roblox"];
   const PAGE_SIZE=50;
+  const MAX_REVIEWS=null; // поставь 300, если нужен лимит на последние 300 отзывов
   const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
   const fmtNum=(val,partial)=>val===null||val===undefined||val===""?"—":`${val}${partial?"+":""}`;
 
   const cleanText=val=>String(val??"").replace(/[\u200b-\u200f\u2060-\u2064\ufeff]/g,"").replace(/\s+/g," ").trim();
-
   const isBrokenLabel=s=>{
     const t=cleanText(s);
-    if(!t)return true;
-    if(/^[?\uFFFD\s]+$/.test(t))return true;
-    if(/\?{2,}/.test(t))return true;
-    return false;
+    return !t||/^[?\uFFFD\s]+$/.test(t)||/\?{2,}/.test(t);
   };
 
   const pickReply=r=>cleanText(
@@ -161,48 +158,37 @@
     return "Прочее";
   };
 
-  const detectSubtag=r=>{
+  const detectProductName=r=>{
     const raw=pickRawItem(r);
     const hint=`${raw} ${r?.text||""} ${pickReply(r)}`.toLowerCase();
-    if(/(stars|звёзд|звезд)/i.test(hint))return "Звёзды";
-    if(/(аккаунт|account|accs|акк)/i.test(hint))return "Аккаунты";
-    if(/(premium|премиум)/i.test(hint))return "Premium";
     if(/(nitro|нитро)/i.test(hint))return "Nitro";
     if(/(boost|буст)/i.test(hint))return "Буст";
+    if(/(stars|звёзд|звезд)/i.test(hint))return "Звёзды";
+    if(/(premium|премиум)/i.test(hint))return "Premium";
+    if(/(аккаунт|account|accs|акк)/i.test(hint))return "Аккаунты";
     if(raw.includes(",")){
       const tail=raw.split(",").slice(1).join(",").trim();
-      if(tail)return tail;
+      if(tail&&!/^\d[\d\s]*(?:[.,]\d+)?\s*(₽|руб\.?|р\.?|\$|usd|€)?$/i.test(tail))return tail;
     }
     return raw||"Товар FunPay";
   };
 
-  const groupSoldByPlatform=sold=>{
-    const map=new Map();
-    let total=0;
-    for(const x of Array.isArray(sold)?sold:[]){
-      const cnt=Number(x?.count||0);
-      total+=cnt;
-      const title=detectPlatform({item:x?.title,text:x?.title});
-      map.set(title,(map.get(title)||0)+cnt);
+  const detectPrice=r=>{
+    const direct=cleanText(r?.price??r?.amount??r?.lotPrice??"");
+    if(direct&&direct!=="0"){
+      return /(₽|руб|р|\$|usd|eur|€)/i.test(direct)?direct:`${direct} ₽`;
     }
-    const ordered=[];
-    for(const base of BASE_CATEGORIES){
-      if(map.has(base)){
-        ordered.push({title:base,count:map.get(base)});
-        map.delete(base);
-      }
-    }
-    for(const [title,count] of [...map.entries()].sort((a,b)=>b[1]-a[1])){
-      ordered.push({title,count});
-    }
-    return ordered.map(x=>({
-      ...x,
-      share:total?`${Math.round((x.count/total)*100)}%`:"—"
-    }));
+    const raw=pickRawItem(r);
+    const mRaw=raw.match(/(\d[\d\s]*(?:[.,]\d+)?)\s*(₽|руб\.?|р\.?|\$|usd|€)/i);
+    if(mRaw)return `${mRaw[1].replace(/\s+/g," ")} ₽`;
+    const reply=pickReply(r);
+    const mReply=reply.match(/цена(?:\s+за\s+1\s*час)?[:\s-]*(\d[\d\s]*(?:[.,]\d+)?)\s*(₽|руб\.?|р\.?|\$|usd|€)?/i);
+    if(mReply)return `${mReply[1].replace(/\s+/g," ")} ₽`;
+    return "По лоту";
   };
 
   const pickAuthor=r=>{
-    const raw=cleanText(r?.author??r?.user??r?.username??r?.buyer??r?.nick??r?.name??"");
+    const raw=cleanText(r?.author??r?.buyer??r?.user??r?.username??r?.nick??r?.name??"");
     return isBrokenLabel(raw)?"Покупатель":raw;
   };
 
@@ -253,18 +239,43 @@
     })
     .map(x=>x.r);
 
-  const dedupeReviews=list=>{
+  const dedupeById=list=>{
     const seen=new Set();
     const out=[];
     for(const r of list){
       const text=cleanText(r?.text);
       if(!text)continue;
-      const key=`${pickAuthor(r).toLowerCase()}|${cleanText(r?.date).toLowerCase()}|${text.toLowerCase()}|${pickReply(r).toLowerCase()}`;
+      const key=cleanText(r?.id)||`${pickAuthor(r)}|${cleanText(r?.date)}|${text}|${pickReply(r)}`;
       if(seen.has(key))continue;
       seen.add(key);
       out.push(r);
     }
     return out;
+  };
+
+  const groupSoldByPlatform=sold=>{
+    const map=new Map();
+    let total=0;
+    for(const x of Array.isArray(sold)?sold:[]){
+      const cnt=Number(x?.count||0);
+      total+=cnt;
+      const title=detectPlatform({item:x?.title,text:x?.title});
+      map.set(title,(map.get(title)||0)+cnt);
+    }
+    const ordered=[];
+    for(const base of ["Telegram","Discord"]){
+      if(map.has(base)){
+        ordered.push({title:base,count:map.get(base)});
+        map.delete(base);
+      }
+    }
+    for(const [title,count] of [...map.entries()].sort((a,b)=>b[1]-a[1])){
+      ordered.push({title,count});
+    }
+    return ordered.map(x=>({
+      ...x,
+      share:total?`${Math.round((x.count/total)*100)}%`:"—"
+    }));
   };
 
   let allReviews=[],activeItem="Все",visibleCount=PAGE_SIZE;
@@ -278,7 +289,7 @@
 
   const renderFilters=()=>{
     const fEl=document.getElementById("filters");
-    const counts={"Telegram":0,"Discord":0};
+    const counts={"Telegram":0,"Discord":0,"Roblox":0};
     for(const r of allReviews){
       const cat=detectPlatform(r);
       counts[cat]=(counts[cat]||0)+1;
@@ -306,7 +317,8 @@
     document.getElementById("reviews").innerHTML=slice.length
       ?slice.map(r=>{
         const cat=detectPlatform(r);
-        const subtag=detectSubtag(r);
+        const product=detectProductName(r);
+        const price=detectPrice(r);
         const reply=pickReply(r);
         const stars="★".repeat(Math.min(5,Math.max(1,Number(r.stars)||5)));
         const datePart=r.date?` • ${esc(r.date)}`:"";
@@ -317,7 +329,13 @@
           <div class="meta"><span>${esc(pickAuthor(r))} • ${esc(cat)}</span><span>${stars}${datePart}</span></div>
           <p>${esc(cleanText(r.text||""))}</p>
           ${replyHtml}
-          <div class="card-footer"><span>Категория: ${esc(cat)}</span><span class="subtag">${esc(subtag)}</span></div>
+          <div class="card-footer">
+            <span>Категория: ${esc(cat)}</span>
+            <div class="badges">
+              <span class="subtag">${esc(product)}</span>
+              <span class="price-tag">${esc(price)}</span>
+            </div>
+          </div>
         </article>`;
       }).join("")
       :`<article class="card"><p>Текстовых отзывов в категории «${esc(activeItem)}» пока нет.</p></article>`;
@@ -340,7 +358,6 @@
     if(!d)throw new Error("no json");
     const ordersVal=d.closedOrdersCount??d.ordersCount??d.ordersCollected??0;
     const rawReviews=Array.isArray(d.reviews)?d.reviews:[];
-    const cleanList=dedupeReviews(rawReviews);
     const reviewsVal=d.reviewsCount??rawReviews.length??0;
     document.getElementById("orders").textContent=fmtNum(ordersVal,Boolean(d.ordersPartial));
     document.getElementById("reviewsCount").textContent=fmtNum(reviewsVal,Boolean(d.reviewsPartial));
@@ -355,7 +372,8 @@
     document.getElementById("itemsSub").textContent=soldSum?`По выборке из ${soldSum} заказов`:`Разбивка из кэша`;
     document.getElementById("items").innerHTML=sold.map(x=>`<div class="item"><strong>${esc(x.title)}</strong><div class="count">${esc(x.count)} шт.</div><div class="share">Доля: ${esc(x.share||"—")}</div></div>`).join("");
 
-    allReviews=sortNewestFirst(cleanList);
+    const sorted=sortNewestFirst(dedupeById(rawReviews));
+    allReviews=typeof MAX_REVIEWS==="number"?sorted.slice(0,MAX_REVIEWS):sorted;
     renderFilters();
     renderReviews();
   }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить /funpay-stats.json";});
