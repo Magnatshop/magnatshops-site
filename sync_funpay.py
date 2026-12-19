@@ -291,7 +291,7 @@ def is_closed_order(status: str) -> bool:
 
 
 def parse_reviews_chunk(chunk_html: str) -> list[dict]:
-    invisible_re = re.compile(r"[​-‏⁠-⁤﻿]")
+    invisible_re = re.compile(r"[\u200b-\u200f\u2060-\u2064\ufeff]")
     reviews = []
     for idx, m in enumerate(re.finditer(r'class="[^"]*review-item[^"]*"', chunk_html)):
         block = chunk_html[m.start() : m.start() + 3500]
@@ -315,7 +315,7 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
         rid_m = re.search(r'data-id=["\']?(\d+)', block)
 
         raw_author = invisible_re.sub("", clean(author_m.group(1))) if author_m else ""
-        if not raw_author or set(raw_author) <= {"?", "\ufffd"}:
+        if not raw_author or re.fullmatch(r"[?\ufffd\s]+", raw_author):
             author = "??????????"
         else:
             author = raw_author
@@ -328,7 +328,16 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
         stars = max(1, min(5, int(star_m.group(1)))) if star_m else 5
         rid = rid_m.group(1) if rid_m else f"{author}|{date_str}|{text[:40]}|{idx}"
 
-        if text or item:
+        if author == "??????????" and reply:
+            prefix = reply.split(",", 1)[0]
+            for marker in ("??????? ?? ??????? ", "thank you for your purchase "):
+                idx_m = prefix.lower().find(marker.lower())
+                if idx_m != -1:
+                    cand = invisible_re.sub("", clean(prefix[idx_m + len(marker):]))
+                    if cand and not re.fullmatch(r"[?\ufffd\s]+", cand):
+                        author = cand
+                    break
+
             reviews.append({
                 "id": rid,
                 "author": author,
@@ -340,6 +349,24 @@ def parse_reviews_chunk(chunk_html: str) -> list[dict]:
             })
     return reviews
 
+
+def extract_reviews_continuation(blob: str) -> str:
+    if not blob:
+        return ""
+    m = re.search(r'data-continuation=["\']([^"\']+)["\']', blob)
+    if m:
+        return html.unescape(m.group(1)).strip()
+    form_m = re.search(r'<form[^>]*users/reviews[^>]*>.*?</form>', blob, re.S | re.I)
+    scope = form_m.group(0) if form_m else blob
+    inp_m = re.search(
+        r'<input[^>]*name=["\']continue["\'][^>]*value=["\']([^"\']*)["\']|'
+        r'<input[^>]*value=["\']([^"\']*)["\'][^>]*name=["\']continue["\']',
+        scope,
+        re.S | re.I,
+    )
+    if inp_m:
+        return html.unescape((inp_m.group(1) or inp_m.group(2) or "")).strip()
+    return ""
 
 
 def fetch_profile_and_reviews() -> tuple[str, list[dict], int, bool]:
