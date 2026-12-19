@@ -21,6 +21,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Diag export
+        env:
+          FUNPAY_GOLDEN_KEY: ${{ secrets.FUNPAY_GOLDEN_KEY }}
+        run: python diag_export.py
       - name: Run sync_funpay.py
         env:
           FUNPAY_PROFILE_ID: "8106160"
