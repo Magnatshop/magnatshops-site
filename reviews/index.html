@@ -129,6 +129,28 @@
     if(v==="discord boost"||v==="буст discord")return "Discord Boost";
     return "Прочие товары";
   };
+  const parseDateScore=raw=>{
+    if(!raw)return null;
+    const s=String(raw).trim();
+    const iso=Date.parse(s);
+    if(!Number.isNaN(iso))return iso;
+    const m=s.match(/^(\d{1,2})[./](\d{1,2})[./](\d{2,4})(?:\s+(\d{1,2}):(\d{2}))?/);
+    if(m){
+      const year=m[3].length===2?Number("20"+m[3]):Number(m[3]);
+      return new Date(year,Number(m[2])-1,Number(m[1]),Number(m[4]||0),Number(m[5]||0)).getTime();
+    }
+    return null;
+  };
+  const sortNewestFirst=list=>list
+    .map((r,idx)=>({r,idx,ts:parseDateScore(r.date)}))
+    .sort((a,b)=>{
+      if(a.ts!==null&&b.ts!==null&&b.ts!==a.ts)return b.ts-a.ts;
+      if(a.ts!==null&&b.ts===null)return -1;
+      if(a.ts===null&&b.ts!==null)return 1;
+      return a.idx-b.idx;
+    })
+    .map(x=>x.r);
+
   let allReviews=[],activeItem="Все",visibleCount=PAGE_SIZE;
 
   const renderFilters=()=>{
@@ -156,7 +178,11 @@
       ?`Показано ${slice.length} из ${list.length} текстовых отзывов`
       :"В этой категории пока нет текстовых отзывов";
     document.getElementById("reviews").innerHTML=slice.length
-      ?slice.map(r=>`<article class="card"><div class="meta"><span>${esc(r.author||"Покупатель")} • ${esc(normCat(r.item))}</span><span>${"★".repeat(Math.min(5,Math.max(1,Number(r.stars)||5)))}${r.date?` • ${esc(r.date)}`:""} • ${esc(r.date||"")}</span></div><p>${esc(r.text||"")}</p></article>`).join("")
+      ?slice.map(r=>{
+        const stars="★".repeat(Math.min(5,Math.max(1,Number(r.stars)||5)));
+        const datePart=r.date?` • ${esc(r.date)}`:"";
+        return `<article class="card"><div class="meta"><span>${esc(r.author||"Покупатель")} • ${esc(normCat(r.item))}</span><span>${stars}${datePart}</span></div><p>${esc(r.text||"")}</p></article>`;
+      }).join("")
       :`<article class="card"><p>Текстовых отзывов в категории «${esc(activeItem)}» пока нет.</p></article>`;
 
     const pager=document.getElementById("pager");
@@ -190,7 +216,9 @@
     document.getElementById("itemsSub").textContent=soldSum?`По выборке из ${soldSum} заказов`:`Разбивка из кэша`;
     document.getElementById("items").innerHTML=sold.map(x=>`<div class="item"><strong>${esc(x.title)}</strong><div class="count">${esc(x.count)} шт.</div><div class="share">Доля: ${esc(x.share||"—")}</div></div>`).join("");
 
-    allReviews=(Array.isArray(d.reviews)?d.reviews:[]).filter(r=>r&&String(r.text||"").trim().length>0);
+    allReviews=sortNewestFirst(
+      (Array.isArray(d.reviews)?d.reviews:[]).filter(r=>r&&String(r.text||"").trim().length>0)
+    );
     renderFilters();
     renderReviews();
   }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить /funpay-stats.json";});
@@ -202,7 +230,7 @@
   <div class="drawer-head"><strong>Навигация</strong><button class="drawer-close" id="drawerClose" type="button" aria-label="Закрыть меню">×</button></div>
   <nav class="drawer-links">
     <a href="/">Главная</a><a href="/#calculator-section">Калькулятор звёзд</a><a href="/#funpay-live">FunPay витрина</a>
-    <a href="/reviews">Отзывы и статистика *вы тут*</a><a href="/infoown">О владельце</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
+    <a href="/reviews">Отзывы и статистика</a><a href="/infoown">О владельце</a><a href="/#faq">FAQ</a><a href="/#community">Сообщество</a>
   </nav>
 </aside>
 
